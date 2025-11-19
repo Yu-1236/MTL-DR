@@ -1,0 +1,1579 @@
+Now we training LandBench product in 1 spatial resolution
+1 step:-----------------------------------------------------------------------------------------------------------------
+[ATAI LandBench work ] Make & load inputs
+ [ATAI LandBench work ] loading input data
+2 step:-----------------------------------------------------------------------------------------------------------------
+[ATAI LandBench work ] Train & load FAMLSTM Model
+[ATAI LandBench work ] Wandb info
+[ATAI LandBench work ] training FAMLSTM model
+the device is cuda:1
+y type is float32
+static type is float32
+x_train shape is (2630, 180, 360, 10)
+y_train shape is (2630, 180, 360, 4)
+static_train shape is (180, 360, 5)
+mask shape is (180, 360, 4)
+yt.shape =  (658, 64800)
+yt.shape =  (658, 64800)
+yt.shape =  (658, 64800)
+yt.shape =  (658, 64800)
+yt.shape =  (2630, 64800)
+yt.shape =  (2630, 64800)
+yt.shape =  (2630, 64800)
+yt.shape =  (2630, 64800)
+  0%|          | 0/500 [00:00<?, ?it/s]FAMLSTM 0:   0%|          | 0/500 [00:00<?, ?it/s]FAMLSTM 0:   0%|          | 1/500 [00:19<2:44:04, 19.73s/it]FAMLSTM 0:   0%|          | 1/500 [00:19<2:44:04, 19.73s/it]FAMLSTM 0:   0%|          | 2/500 [00:39<2:41:48, 19.50s/it]FAMLSTM 0:   0%|          | 2/500 [00:39<2:41:48, 19.50s/it]FAMLSTM 0:   1%|          | 3/500 [00:58<2:40:30, 19.38s/it]FAMLSTM 0:   1%|          | 3/500 [00:58<2:40:30, 19.38s/it]FAMLSTM 0:   1%|          | 4/500 [01:17<2:39:01, 19.24s/it]FAMLSTM 0:   1%|          | 4/500 [01:17<2:39:01, 19.24s/it]FAMLSTM 0:   1%|          | 5/500 [01:36<2:37:05, 19.04s/it]FAMLSTM 0:   1%|          | 5/500 [01:36<2:37:05, 19.04s/it]FAMLSTM 0:   1%|          | 6/500 [01:54<2:34:14, 18.73s/it]FAMLSTM 0:   1%|          | 6/500 [01:54<2:34:14, 18.73s/it]FAMLSTM 0:   1%|▏         | 7/500 [02:12<2:32:18, 18.54s/it]FAMLSTM 0:   1%|▏         | 7/500 [02:12<2:32:18, 18.54s/it]FAMLSTM 0:   2%|▏         | 8/500 [02:29<2:28:54, 18.16s/it]FAMLSTM 0:   2%|▏         | 8/500 [02:29<2:28:54, 18.16s/it]FAMLSTM 0:   2%|▏         | 9/500 [02:47<2:27:53, 18.07s/it]FAMLSTM 0:   2%|▏         | 9/500 [02:47<2:27:53, 18.07s/it]FAMLSTM 0:   2%|▏         | 10/500 [03:08<2:35:27, 19.04s/it]FAMLSTM 0:   2%|▏         | 10/500 [03:08<2:35:27, 19.04s/it]FAMLSTM 0:   2%|▏         | 11/500 [03:29<2:40:09, 19.65s/it]FAMLSTM 0:   2%|▏         | 11/500 [03:29<2:40:09, 19.65s/it]FAMLSTM 0:   2%|▏         | 12/500 [03:52<2:47:41, 20.62s/it]FAMLSTM 0:   2%|▏         | 12/500 [03:52<2:47:41, 20.62s/it]FAMLSTM 0:   3%|▎         | 13/500 [04:13<2:47:10, 20.60s/it]FAMLSTM 0:   3%|▎         | 13/500 [04:13<2:47:10, 20.60s/it]FAMLSTM 0:   3%|▎         | 14/500 [04:35<2:51:12, 21.14s/it]FAMLSTM 0:   3%|▎         | 14/500 [04:35<2:51:12, 21.14s/it]FAMLSTM 0:   3%|▎         | 15/500 [04:55<2:47:47, 20.76s/it]FAMLSTM 0:   3%|▎         | 15/500 [04:55<2:47:47, 20.76s/it]FAMLSTM 0:   3%|▎         | 16/500 [05:15<2:45:32, 20.52s/it]FAMLSTM 0:   3%|▎         | 16/500 [05:15<2:45:32, 20.52s/it]FAMLSTM 0:   3%|▎         | 17/500 [05:35<2:43:52, 20.36s/it]FAMLSTM 0:   3%|▎         | 17/500 [05:35<2:43:52, 20.36s/it]FAMLSTM 0:   4%|▎         | 18/500 [05:56<2:45:30, 20.60s/it]FAMLSTM 0:   4%|▎         | 18/500 [05:56<2:45:30, 20.60s/it]FAMLSTM 0:   4%|▍         | 19/500 [06:15<2:42:24, 20.26s/it]FAMLSTM 0:   4%|▍         | 19/500 [06:15<2:42:24, 20.26s/it]FAMLSTM 0:   4%|▍         | 20/500 [06:38<2:46:33, 20.82s/it]FAMLSTM 0:   4%|▍         | 20/500 [06:38<2:46:33, 20.82s/it]FAMLSTM 0:   4%|▍         | 21/500 [06:58<2:46:19, 20.83s/it]FAMLSTM 0:   4%|▍         | 21/500 [06:58<2:46:19, 20.83s/it]FAMLSTM 0:   4%|▍         | 22/500 [07:18<2:43:04, 20.47s/it]FAMLSTM 0:   4%|▍         | 22/500 [07:18<2:43:04, 20.47s/it]FAMLSTM 0:   5%|▍         | 23/500 [07:37<2:39:55, 20.12s/it]FAMLSTM 0:   5%|▍         | 23/500 [07:37<2:39:55, 20.12s/it]FAMLSTM 0:   5%|▍         | 24/500 [07:56<2:35:14, 19.57s/it]FAMLSTM 0:   5%|▍         | 24/500 [07:56<2:35:14, 19.57s/it]FAMLSTM 0:   5%|▌         | 25/500 [08:14<2:33:05, 19.34s/it]FAMLSTM 0:   5%|▌         | 25/500 [08:14<2:33:05, 19.34s/it]FAMLSTM 0:   5%|▌         | 26/500 [08:33<2:30:10, 19.01s/it]FAMLSTM 0:   5%|▌         | 26/500 [08:33<2:30:10, 19.01s/it]FAMLSTM 0:   5%|▌         | 27/500 [08:52<2:29:47, 19.00s/it]FAMLSTM 0:   5%|▌         | 27/500 [08:52<2:29:47, 19.00s/it]FAMLSTM 0:   6%|▌         | 28/500 [09:10<2:27:47, 18.79s/it]FAMLSTM 0:   6%|▌         | 28/500 [09:10<2:27:47, 18.79s/it]FAMLSTM 0:   6%|▌         | 29/500 [09:28<2:26:15, 18.63s/it]FAMLSTM 0:   6%|▌         | 29/500 [09:28<2:26:15, 18.63s/it]FAMLSTM 0:   6%|▌         | 30/500 [09:49<2:31:47, 19.38s/it]FAMLSTM 0:   6%|▌         | 30/500 [09:49<2:31:47, 19.38s/it]FAMLSTM 0:   6%|▌         | 31/500 [10:08<2:30:21, 19.24s/it]FAMLSTM 0:   6%|▌         | 31/500 [10:08<2:30:21, 19.24s/it]FAMLSTM 0:   6%|▋         | 32/500 [10:26<2:26:44, 18.81s/it]FAMLSTM 0:   6%|▋         | 32/500 [10:26<2:26:44, 18.81s/it]FAMLSTM 0:   7%|▋         | 33/500 [10:44<2:24:40, 18.59s/it]FAMLSTM 0:   7%|▋         | 33/500 [10:44<2:24:40, 18.59s/it]FAMLSTM 0:   7%|▋         | 34/500 [11:02<2:23:07, 18.43s/it]FAMLSTM 0:   7%|▋         | 34/500 [11:02<2:23:07, 18.43s/it]FAMLSTM 0:   7%|▋         | 35/500 [11:20<2:20:25, 18.12s/it]FAMLSTM 0:   7%|▋         | 35/500 [11:20<2:20:25, 18.12s/it]FAMLSTM 0:   7%|▋         | 36/500 [11:39<2:22:03, 18.37s/it]FAMLSTM 0:   7%|▋         | 36/500 [11:39<2:22:03, 18.37s/it]FAMLSTM 0:   7%|▋         | 37/500 [11:56<2:19:40, 18.10s/it]FAMLSTM 0:   7%|▋         | 37/500 [11:56<2:19:40, 18.10s/it]FAMLSTM 0:   8%|▊         | 38/500 [12:14<2:19:37, 18.13s/it]FAMLSTM 0:   8%|▊         | 38/500 [12:14<2:19:37, 18.13s/it]FAMLSTM 0:   8%|▊         | 39/500 [12:33<2:20:14, 18.25s/it]FAMLSTM 0:   8%|▊         | 39/500 [12:33<2:20:14, 18.25s/it]FAMLSTM 0:   8%|▊         | 40/500 [12:53<2:25:13, 18.94s/it]FAMLSTM 0:   8%|▊         | 40/500 [12:53<2:25:13, 18.94s/it]FAMLSTM 0:   8%|▊         | 41/500 [13:11<2:22:17, 18.60s/it]FAMLSTM 0:   8%|▊         | 41/500 [13:11<2:22:17, 18.60s/it]FAMLSTM 0:   8%|▊         | 42/500 [13:29<2:20:23, 18.39s/it]FAMLSTM 0:   8%|▊         | 42/500 [13:29<2:20:23, 18.39s/it]FAMLSTM 0:   9%|▊         | 43/500 [13:49<2:23:41, 18.87s/it]FAMLSTM 0:   9%|▊         | 43/500 [13:49<2:23:41, 18.87s/it]Epoch 2, Losses: Task 1: 0.2572 | Task 2: 0.2393 | Task 3: 0.2375 | Task 4: 0.1665 | Time: -19.73 seconds
+Epoch 3, Losses: Task 1: 0.2160 | Task 2: 0.1847 | Task 3: 0.2046 | Task 4: 0.1419 | Time: -19.33 seconds
+Epoch 4, Losses: Task 1: 0.2186 | Task 2: 0.1977 | Task 3: 0.2145 | Task 4: 0.1665 | Time: -19.24 seconds
+Epoch 5, Losses: Task 1: 0.1973 | Task 2: 0.2199 | Task 3: 0.2137 | Task 4: 0.1369 | Time: -19.02 seconds
+Epoch 6, Losses: Task 1: 0.1805 | Task 2: 0.1921 | Task 3: 0.2566 | Task 4: 0.1277 | Time: -18.70 seconds
+Epoch 7, Losses: Task 1: 0.1384 | Task 2: 0.1920 | Task 3: 0.2594 | Task 4: 0.1433 | Time: -18.14 seconds
+Epoch 8, Losses: Task 1: 0.1722 | Task 2: 0.1573 | Task 3: 0.1939 | Task 4: 0.1467 | Time: -18.13 seconds
+Epoch 9, Losses: Task 1: 0.2128 | Task 2: 0.2071 | Task 3: 0.2274 | Task 4: 0.1122 | Time: -17.35 seconds
+Epoch 10, Losses: Task 1: 0.1375 | Task 2: 0.1772 | Task 3: 0.1947 | Task 4: 0.1286 | Time: -17.88 seconds
+Epoch 11, Losses: Task 1: 0.1830 | Task 2: 0.2028 | Task 3: 0.2127 | Task 4: 0.1209 | Time: -18.71 seconds
+after_mse_valid_loss tensor(0.1809, device='cuda:1')
+after_mse_valid_loss tensor(0.1852, device='cuda:1')
+after_mse_valid_loss tensor(0.1813, device='cuda:1')
+after_mse_valid_loss tensor(0.1810, device='cuda:1')
+after_mse_valid_loss tensor(0.1819, device='cuda:1')
+after_mse_valid_loss tensor(0.1895, device='cuda:1')
+after_mse_valid_loss tensor(0.1887, device='cuda:1')
+after_mse_valid_loss tensor(0.1912, device='cuda:1')
+after_mse_valid_loss tensor(0.1886, device='cuda:1')
+after_mse_valid_loss tensor(0.1844, device='cuda:1')
+after_mse_valid_loss tensor(0.1921, device='cuda:1')
+after_mse_valid_loss tensor(0.1942, device='cuda:1')
+after_mse_valid_loss tensor(0.1849, device='cuda:1')
+after_mse_valid_loss tensor(0.1920, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.17439568638801575
+[1;31mSave Epoch 10 Model[0m
+Epoch 12, Losses: Task 1: 0.1778 | Task 2: 0.2366 | Task 3: 0.2039 | Task 4: 0.1374 | Time: -21.05 seconds
+Epoch 13, Losses: Task 1: 0.1501 | Task 2: 0.1608 | Task 3: 0.2102 | Task 4: 0.1454 | Time: -22.83 seconds
+Epoch 14, Losses: Task 1: 0.1957 | Task 2: 0.2320 | Task 3: 0.1933 | Task 4: 0.1144 | Time: -20.55 seconds
+Epoch 15, Losses: Task 1: 0.1542 | Task 2: 0.1795 | Task 3: 0.2167 | Task 4: 0.1552 | Time: -22.38 seconds
+Epoch 16, Losses: Task 1: 0.2120 | Task 2: 0.2091 | Task 3: 0.2520 | Task 4: 0.1354 | Time: -19.88 seconds
+Epoch 17, Losses: Task 1: 0.1766 | Task 2: 0.2276 | Task 3: 0.2199 | Task 4: 0.1272 | Time: -19.97 seconds
+Epoch 18, Losses: Task 1: 0.1183 | Task 2: 0.1429 | Task 3: 0.2553 | Task 4: 0.1576 | Time: -19.98 seconds
+Epoch 19, Losses: Task 1: 0.1517 | Task 2: 0.1871 | Task 3: 0.2269 | Task 4: 0.1567 | Time: -21.18 seconds
+Epoch 20, Losses: Task 1: 0.1654 | Task 2: 0.2302 | Task 3: 0.2196 | Task 4: 0.1356 | Time: -19.45 seconds
+Epoch 21, Losses: Task 1: 0.2041 | Task 2: 0.2189 | Task 3: 0.2332 | Task 4: 0.1418 | Time: -19.19 seconds
+after_mse_valid_loss tensor(0.1691, device='cuda:1')
+after_mse_valid_loss tensor(0.1757, device='cuda:1')
+after_mse_valid_loss tensor(0.1738, device='cuda:1')
+after_mse_valid_loss tensor(0.1667, device='cuda:1')
+after_mse_valid_loss tensor(0.1712, device='cuda:1')
+after_mse_valid_loss tensor(0.1692, device='cuda:1')
+after_mse_valid_loss tensor(0.1731, device='cuda:1')
+after_mse_valid_loss tensor(0.1741, device='cuda:1')
+after_mse_valid_loss tensor(0.1731, device='cuda:1')
+after_mse_valid_loss tensor(0.1699, device='cuda:1')
+after_mse_valid_loss tensor(0.1716, device='cuda:1')
+after_mse_valid_loss tensor(0.1732, device='cuda:1')
+after_mse_valid_loss tensor(0.1687, device='cuda:1')
+after_mse_valid_loss tensor(0.1754, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.16032735407352447
+[1;31mSave Epoch 20 Model[0m
+Epoch 22, Losses: Task 1: 0.1210 | Task 2: 0.1976 | Task 3: 0.1856 | Task 4: 0.1310 | Time: -20.87 seconds
+Epoch 23, Losses: Task 1: 0.1441 | Task 2: 0.1343 | Task 3: 0.2004 | Task 4: 0.1468 | Time: -19.62 seconds
+Epoch 24, Losses: Task 1: 0.0866 | Task 2: 0.0951 | Task 3: 0.1980 | Task 4: 0.1403 | Time: -19.29 seconds
+Epoch 25, Losses: Task 1: 0.1067 | Task 2: 0.1177 | Task 3: 0.1748 | Task 4: 0.1284 | Time: -18.29 seconds
+Epoch 26, Losses: Task 1: 0.1385 | Task 2: 0.2156 | Task 3: 0.1971 | Task 4: 0.1019 | Time: -18.80 seconds
+Epoch 27, Losses: Task 1: 0.1951 | Task 2: 0.2117 | Task 3: 0.2413 | Task 4: 0.1359 | Time: -18.25 seconds
+Epoch 28, Losses: Task 1: 0.1075 | Task 2: 0.1136 | Task 3: 0.1644 | Task 4: 0.1176 | Time: -18.98 seconds
+Epoch 29, Losses: Task 1: 0.1450 | Task 2: 0.1776 | Task 3: 0.1959 | Task 4: 0.1373 | Time: -18.29 seconds
+Epoch 30, Losses: Task 1: 0.1246 | Task 2: 0.1308 | Task 3: 0.1924 | Task 4: 0.1157 | Time: -18.27 seconds
+Epoch 31, Losses: Task 1: 0.1233 | Task 2: 0.1137 | Task 3: 0.1730 | Task 4: 0.1228 | Time: -18.15 seconds
+after_mse_valid_loss tensor(0.1567, device='cuda:1')
+after_mse_valid_loss tensor(0.1532, device='cuda:1')
+after_mse_valid_loss tensor(0.1518, device='cuda:1')
+after_mse_valid_loss tensor(0.1606, device='cuda:1')
+after_mse_valid_loss tensor(0.1565, device='cuda:1')
+after_mse_valid_loss tensor(0.1616, device='cuda:1')
+after_mse_valid_loss tensor(0.1583, device='cuda:1')
+after_mse_valid_loss tensor(0.1631, device='cuda:1')
+after_mse_valid_loss tensor(0.1493, device='cuda:1')
+after_mse_valid_loss tensor(0.1507, device='cuda:1')
+after_mse_valid_loss tensor(0.1604, device='cuda:1')
+after_mse_valid_loss tensor(0.1520, device='cuda:1')
+after_mse_valid_loss tensor(0.1622, device='cuda:1')
+after_mse_valid_loss tensor(0.1547, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.14607793192068735
+[1;31mSave Epoch 30 Model[0m
+Epoch 32, Losses: Task 1: 0.0917 | Task 2: 0.0891 | Task 3: 0.1640 | Task 4: 0.1434 | Time: -18.91 seconds
+Epoch 33, Losses: Task 1: 0.0991 | Task 2: 0.1202 | Task 3: 0.1529 | Task 4: 0.1000 | Time: -17.83 seconds
+Epoch 34, Losses: Task 1: 0.1253 | Task 2: 0.1493 | Task 3: 0.1950 | Task 4: 0.1121 | Time: -18.06 seconds
+Epoch 35, Losses: Task 1: 0.1239 | Task 2: 0.1429 | Task 3: 0.1605 | Task 4: 0.1272 | Time: -18.06 seconds
+Epoch 36, Losses: Task 1: 0.1590 | Task 2: 0.1791 | Task 3: 0.1867 | Task 4: 0.1172 | Time: -17.40 seconds
+Epoch 37, Losses: Task 1: 0.1051 | Task 2: 0.1288 | Task 3: 0.1641 | Task 4: 0.1121 | Time: -18.95 seconds
+Epoch 38, Losses: Task 1: 0.1285 | Task 2: 0.1378 | Task 3: 0.1789 | Task 4: 0.1603 | Time: -17.47 seconds
+Epoch 39, Losses: Task 1: 0.1209 | Task 2: 0.1318 | Task 3: 0.1926 | Task 4: 0.1141 | Time: -18.21 seconds
+Epoch 40, Losses: Task 1: 0.1095 | Task 2: 0.1412 | Task 3: 0.1968 | Task 4: 0.1112 | Time: -18.53 seconds
+Epoch 41, Losses: Task 1: 0.0937 | Task 2: 0.1130 | Task 3: 0.2080 | Task 4: 0.1022 | Time: -18.13 seconds
+after_mse_valid_loss tensor(0.1531, device='cuda:1')
+after_mse_valid_loss tensor(0.1460, device='cuda:1')
+after_mse_valid_loss tensor(0.1409, device='cuda:1')
+after_mse_valid_loss tensor(0.1557, device='cuda:1')
+after_mse_valid_loss tensor(0.1473, device='cuda:1')
+after_mse_valid_loss tensor(0.1467, device='cuda:1')
+after_mse_valid_loss tensor(0.1510, device='cuda:1')
+after_mse_valid_loss tensor(0.1611, device='cuda:1')
+after_mse_valid_loss tensor(0.1611, device='cuda:1')
+after_mse_valid_loss tensor(0.1594, device='cuda:1')
+after_mse_valid_loss tensor(0.1581, device='cuda:1')
+after_mse_valid_loss tensor(0.1531, device='cuda:1')
+after_mse_valid_loss tensor(0.1611, device='cuda:1')
+after_mse_valid_loss tensor(0.1605, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.14366414348284404
+[1;31mSave Epoch 40 Model[0m
+Epoch 42, Losses: Task 1: 0.1284 | Task 2: 0.1521 | Task 3: 0.1745 | Task 4: 0.1229 | Time: -17.80 seconds
+Epoch 43, Losses: Task 1: 0.1243 | Task 2: 0.1058 | Task 3: 0.2328 | Task 4: 0.1030 | Time: -17.90 seconds
+Epoch 44, Losses: Task 1: 0.1132 | Task 2: 0.1723 | Task 3: 0.2298 | Task 4: 0.1219 | Time: -19.97 seconds
+Epoch 45, Losses: Task 1: 0.0827 | Task 2: 0.1078FAMLSTM 0:   9%|▉         | 44/500 [14:07<2:22:00, 18.69s/it]FAMLSTM 0:   9%|▉         | 44/500 [14:07<2:22:00, 18.69s/it]FAMLSTM 0:   9%|▉         | 45/500 [14:25<2:19:38, 18.42s/it]FAMLSTM 0:   9%|▉         | 45/500 [14:25<2:19:38, 18.42s/it]FAMLSTM 0:   9%|▉         | 46/500 [14:43<2:17:52, 18.22s/it]FAMLSTM 0:   9%|▉         | 46/500 [14:43<2:17:52, 18.22s/it]FAMLSTM 0:   9%|▉         | 47/500 [15:01<2:17:04, 18.16s/it]FAMLSTM 0:   9%|▉         | 47/500 [15:01<2:17:04, 18.16s/it]FAMLSTM 0:  10%|▉         | 48/500 [15:19<2:16:04, 18.06s/it]FAMLSTM 0:  10%|▉         | 48/500 [15:19<2:16:04, 18.06s/it]FAMLSTM 0:  10%|▉         | 49/500 [15:36<2:14:45, 17.93s/it]FAMLSTM 0:  10%|▉         | 49/500 [15:36<2:14:45, 17.93s/it]FAMLSTM 0:  10%|█         | 50/500 [15:56<2:19:18, 18.58s/it]FAMLSTM 0:  10%|█         | 50/500 [15:56<2:19:18, 18.58s/it]FAMLSTM 0:  10%|█         | 51/500 [16:14<2:17:34, 18.38s/it]FAMLSTM 0:  10%|█         | 51/500 [16:14<2:17:34, 18.38s/it]FAMLSTM 0:  10%|█         | 52/500 [16:35<2:22:29, 19.08s/it]FAMLSTM 0:  10%|█         | 52/500 [16:35<2:22:29, 19.08s/it]FAMLSTM 0:  11%|█         | 53/500 [16:54<2:21:58, 19.06s/it]FAMLSTM 0:  11%|█         | 53/500 [16:54<2:21:58, 19.06s/it]FAMLSTM 0:  11%|█         | 54/500 [17:13<2:20:45, 18.94s/it]FAMLSTM 0:  11%|█         | 54/500 [17:13<2:20:45, 18.94s/it]FAMLSTM 0:  11%|█         | 55/500 [17:31<2:18:16, 18.64s/it]FAMLSTM 0:  11%|█         | 55/500 [17:31<2:18:16, 18.64s/it]FAMLSTM 0:  11%|█         | 56/500 [17:49<2:16:35, 18.46s/it]FAMLSTM 0:  11%|█         | 56/500 [17:49<2:16:35, 18.46s/it]FAMLSTM 0:  11%|█▏        | 57/500 [18:05<2:11:09, 17.77s/it]FAMLSTM 0:  11%|█▏        | 57/500 [18:05<2:11:09, 17.77s/it]FAMLSTM 0:  12%|█▏        | 58/500 [18:19<2:03:01, 16.70s/it]FAMLSTM 0:  12%|█▏        | 58/500 [18:19<2:03:01, 16.70s/it]FAMLSTM 0:  12%|█▏        | 59/500 [18:37<2:05:03, 17.01s/it]FAMLSTM 0:  12%|█▏        | 59/500 [18:37<2:05:03, 17.01s/it]FAMLSTM 0:  12%|█▏        | 60/500 [18:57<2:11:31, 17.93s/it]FAMLSTM 0:  12%|█▏        | 60/500 [18:57<2:11:31, 17.93s/it]FAMLSTM 0:  12%|█▏        | 61/500 [19:15<2:12:29, 18.11s/it]FAMLSTM 0:  12%|█▏        | 61/500 [19:15<2:12:29, 18.11s/it]FAMLSTM 0:  12%|█▏        | 62/500 [19:34<2:13:12, 18.25s/it]FAMLSTM 0:  12%|█▏        | 62/500 [19:34<2:13:12, 18.25s/it]FAMLSTM 0:  13%|█▎        | 63/500 [19:52<2:11:55, 18.11s/it]FAMLSTM 0:  13%|█▎        | 63/500 [19:52<2:11:55, 18.11s/it]FAMLSTM 0:  13%|█▎        | 64/500 [20:10<2:12:14, 18.20s/it]FAMLSTM 0:  13%|█▎        | 64/500 [20:10<2:12:14, 18.20s/it]FAMLSTM 0:  13%|█▎        | 65/500 [20:28<2:11:56, 18.20s/it]FAMLSTM 0:  13%|█▎        | 65/500 [20:28<2:11:56, 18.20s/it]FAMLSTM 0:  13%|█▎        | 66/500 [20:46<2:10:55, 18.10s/it]FAMLSTM 0:  13%|█▎        | 66/500 [20:46<2:10:55, 18.10s/it]FAMLSTM 0:  13%|█▎        | 67/500 [21:04<2:09:24, 17.93s/it]FAMLSTM 0:  13%|█▎        | 67/500 [21:04<2:09:24, 17.93s/it]FAMLSTM 0:  14%|█▎        | 68/500 [21:21<2:08:13, 17.81s/it]FAMLSTM 0:  14%|█▎        | 68/500 [21:21<2:08:13, 17.81s/it]FAMLSTM 0:  14%|█▍        | 69/500 [21:40<2:09:01, 17.96s/it]FAMLSTM 0:  14%|█▍        | 69/500 [21:40<2:09:01, 17.96s/it]FAMLSTM 0:  14%|█▍        | 70/500 [22:00<2:14:33, 18.78s/it]FAMLSTM 0:  14%|█▍        | 70/500 [22:00<2:14:33, 18.78s/it]FAMLSTM 0:  14%|█▍        | 71/500 [22:18<2:12:25, 18.52s/it]FAMLSTM 0:  14%|█▍        | 71/500 [22:18<2:12:25, 18.52s/it]FAMLSTM 0:  14%|█▍        | 72/500 [22:36<2:10:41, 18.32s/it]FAMLSTM 0:  14%|█▍        | 72/500 [22:36<2:10:41, 18.32s/it]FAMLSTM 0:  15%|█▍        | 73/500 [22:54<2:08:49, 18.10s/it]FAMLSTM 0:  15%|█▍        | 73/500 [22:54<2:08:49, 18.10s/it]FAMLSTM 0:  15%|█▍        | 74/500 [23:12<2:08:19, 18.07s/it]FAMLSTM 0:  15%|█▍        | 74/500 [23:12<2:08:19, 18.07s/it]FAMLSTM 0:  15%|█▌        | 75/500 [23:29<2:05:44, 17.75s/it]FAMLSTM 0:  15%|█▌        | 75/500 [23:29<2:05:44, 17.75s/it]FAMLSTM 0:  15%|█▌        | 76/500 [23:47<2:06:05, 17.84s/it]FAMLSTM 0:  15%|█▌        | 76/500 [23:47<2:06:05, 17.84s/it]FAMLSTM 0:  15%|█▌        | 77/500 [24:05<2:06:16, 17.91s/it]FAMLSTM 0:  15%|█▌        | 77/500 [24:05<2:06:16, 17.91s/it]FAMLSTM 0:  16%|█▌        | 78/500 [24:23<2:05:33, 17.85s/it]FAMLSTM 0:  16%|█▌        | 78/500 [24:23<2:05:33, 17.85s/it]FAMLSTM 0:  16%|█▌        | 79/500 [24:40<2:05:10, 17.84s/it]FAMLSTM 0:  16%|█▌        | 79/500 [24:40<2:05:10, 17.84s/it]FAMLSTM 0:  16%|█▌        | 80/500 [25:00<2:09:37, 18.52s/it]FAMLSTM 0:  16%|█▌        | 80/500 [25:00<2:09:37, 18.52s/it]FAMLSTM 0:  16%|█▌        | 81/500 [25:18<2:08:07, 18.35s/it]FAMLSTM 0:  16%|█▌        | 81/500 [25:18<2:08:07, 18.35s/it]FAMLSTM 0:  16%|█▋        | 82/500 [25:38<2:10:02, 18.67s/it]FAMLSTM 0:  16%|█▋        | 82/500 [25:38<2:10:02, 18.67s/it]FAMLSTM 0:  17%|█▋        | 83/500 [25:56<2:08:46, 18.53s/it]FAMLSTM 0:  17%|█▋        | 83/500 [25:56<2:08:46, 18.53s/it]FAMLSTM 0:  17%|█▋        | 84/500 [26:14<2:07:23, 18.37s/it]FAMLSTM 0:  17%|█▋        | 84/500 [26:14<2:07:23, 18.37s/it]FAMLSTM 0:  17%|█▋        | 85/500 [26:32<2:06:25, 18.28s/it]FAMLSTM 0:  17%|█▋        | 85/500 [26:32<2:06:25, 18.28s/it]FAMLSTM 0:  17%|█▋        | 86/500 [26:50<2:05:07, 18.13s/it]FAMLSTM 0:  17%|█▋        | 86/500 [26:50<2:05:07, 18.13s/it] | Task 3: 0.1811 | Task 4: 0.1115 | Time: -18.27 seconds
+Epoch 46, Losses: Task 1: 0.1108 | Task 2: 0.0912 | Task 3: 0.1535 | Task 4: 0.1146 | Time: -17.78 seconds
+Epoch 47, Losses: Task 1: 0.1050 | Task 2: 0.1393 | Task 3: 0.1706 | Task 4: 0.1345 | Time: -17.77 seconds
+Epoch 48, Losses: Task 1: 0.1244 | Task 2: 0.1603 | Task 3: 0.1472 | Task 4: 0.1411 | Time: -18.00 seconds
+Epoch 49, Losses: Task 1: 0.0921 | Task 2: 0.1287 | Task 3: 0.1973 | Task 4: 0.1164 | Time: -17.85 seconds
+Epoch 50, Losses: Task 1: 0.1015 | Task 2: 0.1279 | Task 3: 0.1644 | Task 4: 0.1345 | Time: -17.61 seconds
+Epoch 51, Losses: Task 1: 0.1233 | Task 2: 0.1336 | Task 3: 0.1930 | Task 4: 0.1242 | Time: -17.70 seconds
+after_mse_valid_loss tensor(0.1509, device='cuda:1')
+after_mse_valid_loss tensor(0.1387, device='cuda:1')
+after_mse_valid_loss tensor(0.1482, device='cuda:1')
+after_mse_valid_loss tensor(0.1472, device='cuda:1')
+after_mse_valid_loss tensor(0.1449, device='cuda:1')
+after_mse_valid_loss tensor(0.1526, device='cuda:1')
+after_mse_valid_loss tensor(0.1461, device='cuda:1')
+after_mse_valid_loss tensor(0.1497, device='cuda:1')
+after_mse_valid_loss tensor(0.1558, device='cuda:1')
+after_mse_valid_loss tensor(0.1545, device='cuda:1')
+after_mse_valid_loss tensor(0.1470, device='cuda:1')
+after_mse_valid_loss tensor(0.1474, device='cuda:1')
+after_mse_valid_loss tensor(0.1487, device='cuda:1')
+after_mse_valid_loss tensor(0.1604, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.13946660260359448
+[1;31mSave Epoch 50 Model[0m
+Epoch 52, Losses: Task 1: 0.1245 | Task 2: 0.1390 | Task 3: 0.1959 | Task 4: 0.0981 | Time: -17.94 seconds
+Epoch 53, Losses: Task 1: 0.1169 | Task 2: 0.1227 | Task 3: 0.1727 | Task 4: 0.1357 | Time: -20.71 seconds
+Epoch 54, Losses: Task 1: 0.1057 | Task 2: 0.1298 | Task 3: 0.1679 | Task 4: 0.1525 | Time: -19.00 seconds
+Epoch 55, Losses: Task 1: 0.1205 | Task 2: 0.1390 | Task 3: 0.1837 | Task 4: 0.1197 | Time: -18.65 seconds
+Epoch 56, Losses: Task 1: 0.0954 | Task 2: 0.1360 | Task 3: 0.1703 | Task 4: 0.1332 | Time: -17.96 seconds
+Epoch 57, Losses: Task 1: 0.1351 | Task 2: 0.1714 | Task 3: 0.2039 | Task 4: 0.1318 | Time: -18.03 seconds
+Epoch 58, Losses: Task 1: 0.1100 | Task 2: 0.1312 | Task 3: 0.2019 | Task 4: 0.0992 | Time: -16.15 seconds
+Epoch 59, Losses: Task 1: 0.1503 | Task 2: 0.1482 | Task 3: 0.2367 | Task 4: 0.1064 | Time: -14.21 seconds
+Epoch 60, Losses: Task 1: 0.1038 | Task 2: 0.1508 | Task 3: 0.2252 | Task 4: 0.1341 | Time: -17.75 seconds
+Epoch 61, Losses: Task 1: 0.1154 | Task 2: 0.1117 | Task 3: 0.2377 | Task 4: 0.1165 | Time: -17.37 seconds
+after_mse_valid_loss tensor(0.1397, device='cuda:1')
+after_mse_valid_loss tensor(0.1411, device='cuda:1')
+after_mse_valid_loss tensor(0.1372, device='cuda:1')
+after_mse_valid_loss tensor(0.1541, device='cuda:1')
+after_mse_valid_loss tensor(0.1402, device='cuda:1')
+after_mse_valid_loss tensor(0.1437, device='cuda:1')
+after_mse_valid_loss tensor(0.1402, device='cuda:1')
+after_mse_valid_loss tensor(0.1459, device='cuda:1')
+after_mse_valid_loss tensor(0.1458, device='cuda:1')
+after_mse_valid_loss tensor(0.1463, device='cuda:1')
+after_mse_valid_loss tensor(0.1393, device='cuda:1')
+after_mse_valid_loss tensor(0.1386, device='cuda:1')
+after_mse_valid_loss tensor(0.1427, device='cuda:1')
+after_mse_valid_loss tensor(0.1396, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.13296443025271099
+[1;31mSave Epoch 60 Model[0m
+Epoch 62, Losses: Task 1: 0.0858 | Task 2: 0.1868 | Task 3: 0.1922 | Task 4: 0.1293 | Time: -18.51 seconds
+Epoch 63, Losses: Task 1: 0.0954 | Task 2: 0.1202 | Task 3: 0.1637 | Task 4: 0.1228 | Time: -18.57 seconds
+Epoch 64, Losses: Task 1: 0.1236 | Task 2: 0.1292 | Task 3: 0.1697 | Task 4: 0.1079 | Time: -17.80 seconds
+Epoch 65, Losses: Task 1: 0.0885 | Task 2: 0.1805 | Task 3: 0.2541 | Task 4: 0.1123 | Time: -18.40 seconds
+Epoch 66, Losses: Task 1: 0.1252 | Task 2: 0.1392 | Task 3: 0.1739 | Task 4: 0.1445 | Time: -18.20 seconds
+Epoch 67, Losses: Task 1: 0.1376 | Task 2: 0.0976 | Task 3: 0.1780 | Task 4: 0.1424 | Time: -17.87 seconds
+Epoch 68, Losses: Task 1: 0.1176 | Task 2: 0.1163 | Task 3: 0.1310 | Task 4: 0.1297 | Time: -17.54 seconds
+Epoch 69, Losses: Task 1: 0.0780 | Task 2: 0.1032 | Task 3: 0.1744 | Task 4: 0.1402 | Time: -17.52 seconds
+Epoch 70, Losses: Task 1: 0.0871 | Task 2: 0.1679 | Task 3: 0.1414 | Task 4: 0.1223 | Time: -18.32 seconds
+Epoch 71, Losses: Task 1: 0.1344 | Task 2: 0.1724 | Task 3: 0.1885 | Task 4: 0.1134 | Time: -18.23 seconds
+after_mse_valid_loss tensor(0.1379, device='cuda:1')
+after_mse_valid_loss tensor(0.1281, device='cuda:1')
+after_mse_valid_loss tensor(0.1320, device='cuda:1')
+after_mse_valid_loss tensor(0.1321, device='cuda:1')
+after_mse_valid_loss tensor(0.1393, device='cuda:1')
+after_mse_valid_loss tensor(0.1402, device='cuda:1')
+after_mse_valid_loss tensor(0.1357, device='cuda:1')
+after_mse_valid_loss tensor(0.1370, device='cuda:1')
+after_mse_valid_loss tensor(0.1463, device='cuda:1')
+after_mse_valid_loss tensor(0.1390, device='cuda:1')
+after_mse_valid_loss tensor(0.1401, device='cuda:1')
+after_mse_valid_loss tensor(0.1334, device='cuda:1')
+after_mse_valid_loss tensor(0.1332, device='cuda:1')
+after_mse_valid_loss tensor(0.1347, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.1272608329852422
+[1;31mSave Epoch 70 Model[0m
+Epoch 72, Losses: Task 1: 0.1115 | Task 2: 0.1202 | Task 3: 0.1968 | Task 4: 0.1049 | Time: -17.93 seconds
+Epoch 73, Losses: Task 1: 0.1104 | Task 2: 0.0950 | Task 3: 0.1473 | Task 4: 0.1265 | Time: -17.86 seconds
+Epoch 74, Losses: Task 1: 0.1768 | Task 2: 0.1303 | Task 3: 0.2134 | Task 4: 0.0871 | Time: -17.59 seconds
+Epoch 75, Losses: Task 1: 0.1067 | Task 2: 0.1195 | Task 3: 0.1334 | Task 4: 0.1128 | Time: -18.01 seconds
+Epoch 76, Losses: Task 1: 0.1019 | Task 2: 0.1162 | Task 3: 0.1342 | Task 4: 0.1125 | Time: -17.00 seconds
+Epoch 77, Losses: Task 1: 0.0822 | Task 2: 0.0875 | Task 3: 0.1083 | Task 4: 0.1122 | Time: -18.05 seconds
+Epoch 78, Losses: Task 1: 0.0698 | Task 2: 0.1054 | Task 3: 0.1893 | Task 4: 0.1133 | Time: -18.07 seconds
+Epoch 79, Losses: Task 1: 0.1787 | Task 2: 0.1362 | Task 3: 0.1824 | Task 4: 0.1306 | Time: -17.71 seconds
+Epoch 80, Losses: Task 1: 0.1408 | Task 2: 0.0907 | Task 3: 0.2056 | Task 4: 0.1065 | Time: -17.82 seconds
+Epoch 81, Losses: Task 1: 0.1049 | Task 2: 0.1738 | Task 3: 0.2002 | Task 4: 0.1093 | Time: -17.63 seconds
+after_mse_valid_loss tensor(0.1342, device='cuda:1')
+after_mse_valid_loss tensor(0.1375, device='cuda:1')
+after_mse_valid_loss tensor(0.1329, device='cuda:1')
+after_mse_valid_loss tensor(0.1380, device='cuda:1')
+after_mse_valid_loss tensor(0.1342, device='cuda:1')
+after_mse_valid_loss tensor(0.1423, device='cuda:1')
+after_mse_valid_loss tensor(0.1324, device='cuda:1')
+after_mse_valid_loss tensor(0.1429, device='cuda:1')
+after_mse_valid_loss tensor(0.1384, device='cuda:1')
+after_mse_valid_loss tensor(0.1339, device='cuda:1')
+after_mse_valid_loss tensor(0.1284, device='cuda:1')
+after_mse_valid_loss tensor(0.1359, device='cuda:1')
+after_mse_valid_loss tensor(0.1284, device='cuda:1')
+after_mse_valid_loss tensor(0.1369, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.12641769051551818
+[1;31mSave Epoch 80 Model[0m
+Epoch 82, Losses: Task 1: 0.0989 | Task 2: 0.1985 | Task 3: 0.1794 | Task 4: 0.1292 | Time: -17.95 seconds
+Epoch 83, Losses: Task 1: 0.0821 | Task 2: 0.1989 | Task 3: 0.1651 | Task 4: 0.1092 | Time: -19.41 seconds
+Epoch 84, Losses: Task 1: 0.1645 | Task 2: 0.2157 | Task 3: 0.1606 | Task 4: 0.1136 | Time: -18.21 seconds
+Epoch 85, Losses: Task 1: 0.0865 | Task 2: 0.0955 | Task 3: 0.1344 | Task 4: 0.1142 | Time: -18.01 seconds
+Epoch 86, Losses: Task 1: 0.1326 | Task 2: 0.1526 | Task 3: 0.1736 | Task 4: 0.1255 | Time: -18.06 seconds
+Epoch 87, Losses: Task 1: 0.1125 | Task 2: 0.1400 | Task 3: 0.1853 | Task 4: 0.1373 | Time: -17.80 seconds
+Epoch 88, Losses: Task 1: 0.1088 | Task 2: 0.1280 | Task 3: 0.1877 | Task 4: 0.1115 | Time: -17.67 secondsFAMLSTM 0:  17%|█▋        | 87/500 [27:08<2:03:51, 17.99s/it]FAMLSTM 0:  17%|█▋        | 87/500 [27:08<2:03:51, 17.99s/it]FAMLSTM 0:  18%|█▊        | 88/500 [27:25<2:02:16, 17.81s/it]FAMLSTM 0:  18%|█▊        | 88/500 [27:25<2:02:16, 17.81s/it]FAMLSTM 0:  18%|█▊        | 89/500 [27:42<2:00:03, 17.53s/it]FAMLSTM 0:  18%|█▊        | 89/500 [27:42<2:00:03, 17.53s/it]FAMLSTM 0:  18%|█▊        | 90/500 [28:01<2:03:53, 18.13s/it]FAMLSTM 0:  18%|█▊        | 90/500 [28:01<2:03:53, 18.13s/it]FAMLSTM 0:  18%|█▊        | 91/500 [28:19<2:03:05, 18.06s/it]FAMLSTM 0:  18%|█▊        | 91/500 [28:19<2:03:05, 18.06s/it]FAMLSTM 0:  18%|█▊        | 92/500 [28:37<2:01:30, 17.87s/it]FAMLSTM 0:  18%|█▊        | 92/500 [28:37<2:01:30, 17.87s/it]FAMLSTM 0:  19%|█▊        | 93/500 [28:54<2:00:58, 17.83s/it]FAMLSTM 0:  19%|█▊        | 93/500 [28:54<2:00:58, 17.83s/it]FAMLSTM 0:  19%|█▉        | 94/500 [29:12<2:00:44, 17.84s/it]FAMLSTM 0:  19%|█▉        | 94/500 [29:12<2:00:44, 17.84s/it]FAMLSTM 0:  19%|█▉        | 95/500 [29:32<2:03:29, 18.29s/it]FAMLSTM 0:  19%|█▉        | 95/500 [29:32<2:03:29, 18.29s/it]FAMLSTM 0:  19%|█▉        | 96/500 [29:50<2:03:38, 18.36s/it]FAMLSTM 0:  19%|█▉        | 96/500 [29:50<2:03:38, 18.36s/it]FAMLSTM 0:  19%|█▉        | 97/500 [30:09<2:03:50, 18.44s/it]FAMLSTM 0:  19%|█▉        | 97/500 [30:09<2:03:50, 18.44s/it]FAMLSTM 0:  20%|█▉        | 98/500 [30:26<2:01:49, 18.18s/it]FAMLSTM 0:  20%|█▉        | 98/500 [30:26<2:01:49, 18.18s/it]FAMLSTM 0:  20%|█▉        | 99/500 [30:44<2:00:37, 18.05s/it]FAMLSTM 0:  20%|█▉        | 99/500 [30:44<2:00:37, 18.05s/it]FAMLSTM 0:  20%|██        | 100/500 [31:06<2:07:32, 19.13s/it]FAMLSTM 0:  20%|██        | 100/500 [31:06<2:07:32, 19.13s/it]FAMLSTM 0:  20%|██        | 101/500 [31:23<2:03:53, 18.63s/it]FAMLSTM 0:  20%|██        | 101/500 [31:23<2:03:53, 18.63s/it]FAMLSTM 0:  20%|██        | 102/500 [31:41<2:01:49, 18.36s/it]FAMLSTM 0:  20%|██        | 102/500 [31:41<2:01:49, 18.36s/it]FAMLSTM 0:  21%|██        | 103/500 [31:59<2:00:23, 18.20s/it]FAMLSTM 0:  21%|██        | 103/500 [31:59<2:00:23, 18.20s/it]FAMLSTM 0:  21%|██        | 104/500 [32:16<1:57:58, 17.87s/it]FAMLSTM 0:  21%|██        | 104/500 [32:16<1:57:58, 17.87s/it]FAMLSTM 0:  21%|██        | 105/500 [32:34<1:57:38, 17.87s/it]FAMLSTM 0:  21%|██        | 105/500 [32:34<1:57:38, 17.87s/it]FAMLSTM 0:  21%|██        | 106/500 [32:54<2:01:14, 18.46s/it]FAMLSTM 0:  21%|██        | 106/500 [32:54<2:01:14, 18.46s/it]FAMLSTM 0:  21%|██▏       | 107/500 [33:12<2:01:43, 18.58s/it]FAMLSTM 0:  21%|██▏       | 107/500 [33:12<2:01:43, 18.58s/it]FAMLSTM 0:  22%|██▏       | 108/500 [33:31<2:01:31, 18.60s/it]FAMLSTM 0:  22%|██▏       | 108/500 [33:31<2:01:31, 18.60s/it]FAMLSTM 0:  22%|██▏       | 109/500 [33:49<2:00:28, 18.49s/it]FAMLSTM 0:  22%|██▏       | 109/500 [33:49<2:00:28, 18.49s/it]FAMLSTM 0:  22%|██▏       | 110/500 [34:04<1:53:16, 17.43s/it]FAMLSTM 0:  22%|██▏       | 110/500 [34:04<1:53:16, 17.43s/it]FAMLSTM 0:  22%|██▏       | 111/500 [34:17<1:44:22, 16.10s/it]FAMLSTM 0:  22%|██▏       | 111/500 [34:17<1:44:22, 16.10s/it]FAMLSTM 0:  22%|██▏       | 112/500 [34:31<1:39:21, 15.37s/it]FAMLSTM 0:  22%|██▏       | 112/500 [34:31<1:39:21, 15.37s/it]FAMLSTM 0:  23%|██▎       | 113/500 [34:40<1:27:48, 13.61s/it]FAMLSTM 0:  23%|██▎       | 113/500 [34:40<1:27:48, 13.61s/it]FAMLSTM 0:  23%|██▎       | 114/500 [34:52<1:23:21, 12.96s/it]FAMLSTM 0:  23%|██▎       | 114/500 [34:52<1:23:21, 12.96s/it]FAMLSTM 0:  23%|██▎       | 115/500 [35:05<1:22:55, 12.92s/it]FAMLSTM 0:  23%|██▎       | 115/500 [35:05<1:22:55, 12.92s/it]FAMLSTM 0:  23%|██▎       | 116/500 [35:18<1:22:45, 12.93s/it]FAMLSTM 0:  23%|██▎       | 116/500 [35:18<1:22:45, 12.93s/it]FAMLSTM 0:  23%|██▎       | 117/500 [35:31<1:22:53, 12.99s/it]FAMLSTM 0:  23%|██▎       | 117/500 [35:31<1:22:53, 12.99s/it]FAMLSTM 0:  24%|██▎       | 118/500 [35:43<1:21:15, 12.76s/it]FAMLSTM 0:  24%|██▎       | 118/500 [35:43<1:21:15, 12.76s/it]FAMLSTM 0:  24%|██▍       | 119/500 [35:55<1:20:01, 12.60s/it]FAMLSTM 0:  24%|██▍       | 119/500 [35:55<1:20:01, 12.60s/it]FAMLSTM 0:  24%|██▍       | 120/500 [36:10<1:23:47, 13.23s/it]FAMLSTM 0:  24%|██▍       | 120/500 [36:10<1:23:47, 13.23s/it]FAMLSTM 0:  24%|██▍       | 121/500 [36:23<1:23:07, 13.16s/it]FAMLSTM 0:  24%|██▍       | 121/500 [36:23<1:23:07, 13.16s/it]FAMLSTM 0:  24%|██▍       | 122/500 [36:35<1:21:45, 12.98s/it]FAMLSTM 0:  24%|██▍       | 122/500 [36:35<1:21:45, 12.98s/it]FAMLSTM 0:  25%|██▍       | 123/500 [36:48<1:20:10, 12.76s/it]FAMLSTM 0:  25%|██▍       | 123/500 [36:48<1:20:10, 12.76s/it]FAMLSTM 0:  25%|██▍       | 124/500 [37:00<1:19:44, 12.72s/it]FAMLSTM 0:  25%|██▍       | 124/500 [37:00<1:19:44, 12.72s/it]FAMLSTM 0:  25%|██▌       | 125/500 [37:13<1:19:48, 12.77s/it]FAMLSTM 0:  25%|██▌       | 125/500 [37:13<1:19:48, 12.77s/it]FAMLSTM 0:  25%|██▌       | 126/500 [37:26<1:19:46, 12.80s/it]FAMLSTM 0:  25%|██▌       | 126/500 [37:26<1:19:46, 12.80s/it]FAMLSTM 0:  25%|██▌       | 127/500 [37:39<1:19:23, 12.77s/it]FAMLSTM 0:  25%|██▌       | 127/500 [37:39<1:19:23, 12.77s/it]FAMLSTM 0:  26%|██▌       | 128/500 [37:51<1:18:26, 12.65s/it]FAMLSTM 0:  26%|██▌       | 128/500 [37:51<1:18:26, 12.65s/it]FAMLSTM 0:  26%|██▌       | 129/500 [38:04<1:18:34, 12.71s/it]FAMLSTM 0:  26%|██▌       | 129/500 [38:04<1:18:34, 12.71s/it]
+Epoch 89, Losses: Task 1: 0.1024 | Task 2: 0.1485 | Task 3: 0.2091 | Task 4: 0.1429 | Time: -17.37 seconds
+Epoch 90, Losses: Task 1: 0.0671 | Task 2: 0.0846 | Task 3: 0.1223 | Task 4: 0.0859 | Time: -16.87 seconds
+Epoch 91, Losses: Task 1: 0.0906 | Task 2: 0.1006 | Task 3: 0.1581 | Task 4: 0.1009 | Time: -17.30 seconds
+after_mse_valid_loss tensor(0.1338, device='cuda:1')
+after_mse_valid_loss tensor(0.1266, device='cuda:1')
+after_mse_valid_loss tensor(0.1285, device='cuda:1')
+after_mse_valid_loss tensor(0.1302, device='cuda:1')
+after_mse_valid_loss tensor(0.1273, device='cuda:1')
+after_mse_valid_loss tensor(0.1352, device='cuda:1')
+after_mse_valid_loss tensor(0.1273, device='cuda:1')
+after_mse_valid_loss tensor(0.1321, device='cuda:1')
+after_mse_valid_loss tensor(0.1392, device='cuda:1')
+after_mse_valid_loss tensor(0.1300, device='cuda:1')
+after_mse_valid_loss tensor(0.1317, device='cuda:1')
+after_mse_valid_loss tensor(0.1348, device='cuda:1')
+after_mse_valid_loss tensor(0.1315, device='cuda:1')
+after_mse_valid_loss tensor(0.1490, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.12382624745368957
+[1;31mSave Epoch 90 Model[0m
+Epoch 92, Losses: Task 1: 0.1162 | Task 2: 0.0930 | Task 3: 0.1471 | Task 4: 0.1138 | Time: -17.89 seconds
+Epoch 93, Losses: Task 1: 0.0831 | Task 2: 0.1019 | Task 3: 0.1702 | Task 4: 0.1301 | Time: -17.43 seconds
+Epoch 94, Losses: Task 1: 0.1307 | Task 2: 0.1333 | Task 3: 0.1381 | Task 4: 0.1118 | Time: -17.76 seconds
+Epoch 95, Losses: Task 1: 0.0941 | Task 2: 0.1274 | Task 3: 0.1961 | Task 4: 0.1140 | Time: -17.86 seconds
+Epoch 96, Losses: Task 1: 0.1119 | Task 2: 0.1563 | Task 3: 0.1637 | Task 4: 0.1136 | Time: -19.35 seconds
+Epoch 97, Losses: Task 1: 0.0951 | Task 2: 0.1054 | Task 3: 0.1921 | Task 4: 0.1186 | Time: -18.52 seconds
+Epoch 98, Losses: Task 1: 0.0880 | Task 2: 0.1368 | Task 3: 0.1684 | Task 4: 0.1272 | Time: -18.61 seconds
+Epoch 99, Losses: Task 1: 0.0906 | Task 2: 0.1153 | Task 3: 0.1747 | Task 4: 0.1090 | Time: -17.59 seconds
+Epoch 100, Losses: Task 1: 0.1411 | Task 2: 0.1417 | Task 3: 0.1745 | Task 4: 0.1111 | Time: -17.73 seconds
+Epoch 101, Losses: Task 1: 0.1055 | Task 2: 0.1410 | Task 3: 0.1905 | Task 4: 0.1362 | Time: -17.90 seconds
+after_mse_valid_loss tensor(0.1260, device='cuda:1')
+after_mse_valid_loss tensor(0.1349, device='cuda:1')
+after_mse_valid_loss tensor(0.1230, device='cuda:1')
+after_mse_valid_loss tensor(0.1308, device='cuda:1')
+after_mse_valid_loss tensor(0.1287, device='cuda:1')
+after_mse_valid_loss tensor(0.1322, device='cuda:1')
+after_mse_valid_loss tensor(0.1290, device='cuda:1')
+after_mse_valid_loss tensor(0.1292, device='cuda:1')
+after_mse_valid_loss tensor(0.1327, device='cuda:1')
+after_mse_valid_loss tensor(0.1289, device='cuda:1')
+after_mse_valid_loss tensor(0.1341, device='cuda:1')
+after_mse_valid_loss tensor(0.1356, device='cuda:1')
+after_mse_valid_loss tensor(0.1321, device='cuda:1')
+after_mse_valid_loss tensor(0.1332, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.12203347583611807
+[1;31mSave Epoch 100 Model[0m
+Epoch 102, Losses: Task 1: 0.0779 | Task 2: 0.1336 | Task 3: 0.1934 | Task 4: 0.0963 | Time: -17.46 seconds
+Epoch 103, Losses: Task 1: 0.1083 | Task 2: 0.1502 | Task 3: 0.1437 | Task 4: 0.1236 | Time: -17.74 seconds
+Epoch 104, Losses: Task 1: 0.0935 | Task 2: 0.1352 | Task 3: 0.1797 | Task 4: 0.1159 | Time: -17.80 seconds
+Epoch 105, Losses: Task 1: 0.0934 | Task 2: 0.0875 | Task 3: 0.1795 | Task 4: 0.1076 | Time: -17.13 seconds
+Epoch 106, Losses: Task 1: 0.0875 | Task 2: 0.0988 | Task 3: 0.1775 | Task 4: 0.1131 | Time: -17.86 seconds
+Epoch 107, Losses: Task 1: 0.0701 | Task 2: 0.1729 | Task 3: 0.1800 | Task 4: 0.1071 | Time: -19.85 seconds
+Epoch 108, Losses: Task 1: 0.0747 | Task 2: 0.1030 | Task 3: 0.1765 | Task 4: 0.1314 | Time: -18.87 seconds
+Epoch 109, Losses: Task 1: 0.1178 | Task 2: 0.1183 | Task 3: 0.1520 | Task 4: 0.1094 | Time: -18.64 seconds
+Epoch 110, Losses: Task 1: 0.0748 | Task 2: 0.1282 | Task 3: 0.1579 | Task 4: 0.1472 | Time: -18.22 seconds
+Epoch 111, Losses: Task 1: 0.1000 | Task 2: 0.1025 | Task 3: 0.1530 | Task 4: 0.1263 | Time: -12.95 seconds
+after_mse_valid_loss tensor(0.1342, device='cuda:1')
+after_mse_valid_loss tensor(0.1284, device='cuda:1')
+after_mse_valid_loss tensor(0.1312, device='cuda:1')
+after_mse_valid_loss tensor(0.1261, device='cuda:1')
+after_mse_valid_loss tensor(0.1371, device='cuda:1')
+after_mse_valid_loss tensor(0.1257, device='cuda:1')
+after_mse_valid_loss tensor(0.1328, device='cuda:1')
+after_mse_valid_loss tensor(0.1316, device='cuda:1')
+after_mse_valid_loss tensor(0.1459, device='cuda:1')
+after_mse_valid_loss tensor(0.1380, device='cuda:1')
+after_mse_valid_loss tensor(0.1281, device='cuda:1')
+after_mse_valid_loss tensor(0.1312, device='cuda:1')
+after_mse_valid_loss tensor(0.1338, device='cuda:1')
+after_mse_valid_loss tensor(0.1444, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.12456700205802917
+it is wait 1
+Epoch 112, Losses: Task 1: 0.1139 | Task 2: 0.1593 | Task 3: 0.1692 | Task 4: 0.1015 | Time: -13.01 seconds
+Epoch 113, Losses: Task 1: 0.1161 | Task 2: 0.1472 | Task 3: 0.1562 | Task 4: 0.1590 | Time: -13.65 seconds
+Epoch 114, Losses: Task 1: 0.0624 | Task 2: 0.1349 | Task 3: 0.2077 | Task 4: 0.1058 | Time: -9.53 seconds
+Epoch 115, Losses: Task 1: 0.1573 | Task 2: 0.1194 | Task 3: 0.1471 | Task 4: 0.1289 | Time: -11.43 seconds
+Epoch 116, Losses: Task 1: 0.1107 | Task 2: 0.1036 | Task 3: 0.1049 | Task 4: 0.0891 | Time: -12.84 seconds
+Epoch 117, Losses: Task 1: 0.0904 | Task 2: 0.1213 | Task 3: 0.1908 | Task 4: 0.1266 | Time: -12.95 seconds
+Epoch 118, Losses: Task 1: 0.0821 | Task 2: 0.1280 | Task 3: 0.1698 | Task 4: 0.1180 | Time: -13.11 seconds
+Epoch 119, Losses: Task 1: 0.1136 | Task 2: 0.1608 | Task 3: 0.1733 | Task 4: 0.1068 | Time: -12.24 seconds
+Epoch 120, Losses: Task 1: 0.1246 | Task 2: 0.1585 | Task 3: 0.1576 | Task 4: 0.1165 | Time: -12.23 seconds
+Epoch 121, Losses: Task 1: 0.1248 | Task 2: 0.1448 | Task 3: 0.2226 | Task 4: 0.1213 | Time: -12.69 seconds
+after_mse_valid_loss tensor(0.1302, device='cuda:1')
+after_mse_valid_loss tensor(0.1321, device='cuda:1')
+after_mse_valid_loss tensor(0.1291, device='cuda:1')
+after_mse_valid_loss tensor(0.1289, device='cuda:1')
+after_mse_valid_loss tensor(0.1255, device='cuda:1')
+after_mse_valid_loss tensor(0.1370, device='cuda:1')
+after_mse_valid_loss tensor(0.1387, device='cuda:1')
+after_mse_valid_loss tensor(0.1313, device='cuda:1')
+after_mse_valid_loss tensor(0.1327, device='cuda:1')
+after_mse_valid_loss tensor(0.1344, device='cuda:1')
+after_mse_valid_loss tensor(0.1350, device='cuda:1')
+after_mse_valid_loss tensor(0.1239, device='cuda:1')
+after_mse_valid_loss tensor(0.1239, device='cuda:1')
+after_mse_valid_loss tensor(0.1355, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.12254583140214284
+it is wait 2
+Epoch 122, Losses: Task 1: 0.1163 | Task 2: 0.1338 | Task 3: 0.2219 | Task 4: 0.1194 | Time: -12.99 seconds
+Epoch 123, Losses: Task 1: 0.0810 | Task 2: 0.0932 | Task 3: 0.1152 | Task 4: 0.1114 | Time: -12.55 seconds
+Epoch 124, Losses: Task 1: 0.1298 | Task 2: 0.1160 | Task 3: 0.1119 | Task 4: 0.1060 | Time: -12.25 seconds
+Epoch 125, Losses: Task 1: 0.1021 | Task 2: 0.1426 | Task 3: 0.1776 | Task 4: 0.0964 | Time: -12.64 seconds
+Epoch 126, Losses: Task 1: 0.1580 | Task 2: 0.0949 | Task 3: 0.2269 | Task 4: 0.1056 | Time: -12.87 seconds
+Epoch 127, Losses: Task 1: 0.1745 | Task 2: 0.1190 | Task 3: 0.1725 | Task 4: 0.1063 | Time: -12.86 seconds
+Epoch 128, Losses: Task 1: 0.1233 | Task 2: 0.0898 | Task 3: 0.1249 | Task 4: 0.1371 | Time: -12.71 seconds
+Epoch 129, Losses: Task 1: 0.0790 | Task 2: 0.1101 | Task 3: 0.1710 | Task 4: 0.1006 | Time: -12.37 seconds
+Epoch 130, Losses: Task 1: 0.1414 | Task 2: 0.1070 | Task 3: 0.1604 | Task 4: 0.0901 | Time: -12.84 seconds
+Epoch 131, Losses: Task 1: 0.1089 | Task 2: 0.1177 | Task 3: 0.1761 | Task 4: 0.1014 | Time: -12.78 seconds
+after_mse_valid_loss tensor(0.1314, device='cuda:1')FAMLSTM 0:  26%|██▌       | 130/500 [38:19<1:22:30, 13.38s/it]FAMLSTM 0:  26%|██▌       | 130/500 [38:19<1:22:30, 13.38s/it]FAMLSTM 0:  26%|██▌       | 131/500 [38:32<1:21:29, 13.25s/it]FAMLSTM 0:  26%|██▌       | 131/500 [38:32<1:21:29, 13.25s/it]FAMLSTM 0:  26%|██▋       | 132/500 [38:44<1:19:41, 12.99s/it]FAMLSTM 0:  26%|██▋       | 132/500 [38:44<1:19:41, 12.99s/it]FAMLSTM 0:  27%|██▋       | 133/500 [38:56<1:17:45, 12.71s/it]FAMLSTM 0:  27%|██▋       | 133/500 [38:56<1:17:45, 12.71s/it]FAMLSTM 0:  27%|██▋       | 134/500 [39:09<1:17:37, 12.73s/it]FAMLSTM 0:  27%|██▋       | 134/500 [39:09<1:17:37, 12.73s/it]FAMLSTM 0:  27%|██▋       | 135/500 [39:22<1:17:06, 12.67s/it]FAMLSTM 0:  27%|██▋       | 135/500 [39:22<1:17:06, 12.67s/it]FAMLSTM 0:  27%|██▋       | 136/500 [39:34<1:16:55, 12.68s/it]FAMLSTM 0:  27%|██▋       | 136/500 [39:34<1:16:55, 12.68s/it]FAMLSTM 0:  27%|██▋       | 137/500 [39:47<1:15:55, 12.55s/it]FAMLSTM 0:  27%|██▋       | 137/500 [39:47<1:15:55, 12.55s/it]FAMLSTM 0:  28%|██▊       | 138/500 [40:00<1:16:23, 12.66s/it]FAMLSTM 0:  28%|██▊       | 138/500 [40:00<1:16:23, 12.66s/it]FAMLSTM 0:  28%|██▊       | 139/500 [40:12<1:16:21, 12.69s/it]FAMLSTM 0:  28%|██▊       | 139/500 [40:12<1:16:21, 12.69s/it]FAMLSTM 0:  28%|██▊       | 140/500 [40:27<1:20:20, 13.39s/it]FAMLSTM 0:  28%|██▊       | 140/500 [40:27<1:20:20, 13.39s/it]FAMLSTM 0:  28%|██▊       | 141/500 [40:40<1:18:31, 13.12s/it]FAMLSTM 0:  28%|██▊       | 141/500 [40:40<1:18:31, 13.12s/it]FAMLSTM 0:  28%|██▊       | 142/500 [40:52<1:16:48, 12.87s/it]FAMLSTM 0:  28%|██▊       | 142/500 [40:52<1:16:48, 12.87s/it]FAMLSTM 0:  29%|██▊       | 143/500 [41:05<1:16:09, 12.80s/it]FAMLSTM 0:  29%|██▊       | 143/500 [41:05<1:16:09, 12.80s/it]FAMLSTM 0:  29%|██▉       | 144/500 [41:17<1:15:24, 12.71s/it]FAMLSTM 0:  29%|██▉       | 144/500 [41:17<1:15:24, 12.71s/it]FAMLSTM 0:  29%|██▉       | 145/500 [41:30<1:15:16, 12.72s/it]FAMLSTM 0:  29%|██▉       | 145/500 [41:30<1:15:16, 12.72s/it]FAMLSTM 0:  29%|██▉       | 146/500 [41:43<1:14:58, 12.71s/it]FAMLSTM 0:  29%|██▉       | 146/500 [41:43<1:14:58, 12.71s/it]FAMLSTM 0:  29%|██▉       | 147/500 [41:55<1:14:10, 12.61s/it]FAMLSTM 0:  29%|██▉       | 147/500 [41:55<1:14:10, 12.61s/it]FAMLSTM 0:  30%|██▉       | 148/500 [42:08<1:14:52, 12.76s/it]FAMLSTM 0:  30%|██▉       | 148/500 [42:08<1:14:52, 12.76s/it]FAMLSTM 0:  30%|██▉       | 149/500 [42:21<1:14:57, 12.81s/it]FAMLSTM 0:  30%|██▉       | 149/500 [42:21<1:14:57, 12.81s/it]FAMLSTM 0:  30%|███       | 150/500 [42:36<1:18:07, 13.39s/it]FAMLSTM 0:  30%|███       | 150/500 [42:36<1:18:07, 13.39s/it]FAMLSTM 0:  30%|███       | 151/500 [42:48<1:16:17, 13.12s/it]FAMLSTM 0:  30%|███       | 151/500 [42:48<1:16:17, 13.12s/it]FAMLSTM 0:  30%|███       | 152/500 [43:01<1:14:55, 12.92s/it]FAMLSTM 0:  30%|███       | 152/500 [43:01<1:14:55, 12.92s/it]FAMLSTM 0:  31%|███       | 153/500 [43:13<1:13:54, 12.78s/it]FAMLSTM 0:  31%|███       | 153/500 [43:13<1:13:54, 12.78s/it]FAMLSTM 0:  31%|███       | 154/500 [43:26<1:13:19, 12.72s/it]FAMLSTM 0:  31%|███       | 154/500 [43:26<1:13:19, 12.72s/it]FAMLSTM 0:  31%|███       | 155/500 [43:38<1:12:58, 12.69s/it]FAMLSTM 0:  31%|███       | 155/500 [43:38<1:12:58, 12.69s/it]FAMLSTM 0:  31%|███       | 156/500 [43:51<1:12:22, 12.62s/it]FAMLSTM 0:  31%|███       | 156/500 [43:51<1:12:22, 12.62s/it]FAMLSTM 0:  31%|███▏      | 157/500 [44:04<1:12:22, 12.66s/it]FAMLSTM 0:  31%|███▏      | 157/500 [44:04<1:12:22, 12.66s/it]FAMLSTM 0:  32%|███▏      | 158/500 [44:17<1:12:36, 12.74s/it]FAMLSTM 0:  32%|███▏      | 158/500 [44:17<1:12:36, 12.74s/it]FAMLSTM 0:  32%|███▏      | 159/500 [44:29<1:12:25, 12.74s/it]FAMLSTM 0:  32%|███▏      | 159/500 [44:29<1:12:25, 12.74s/it]FAMLSTM 0:  32%|███▏      | 160/500 [44:44<1:15:16, 13.28s/it]FAMLSTM 0:  32%|███▏      | 160/500 [44:44<1:15:16, 13.28s/it]FAMLSTM 0:  32%|███▏      | 161/500 [44:57<1:14:12, 13.13s/it]FAMLSTM 0:  32%|███▏      | 161/500 [44:57<1:14:12, 13.13s/it]FAMLSTM 0:  32%|███▏      | 162/500 [45:10<1:13:38, 13.07s/it]FAMLSTM 0:  32%|███▏      | 162/500 [45:10<1:13:38, 13.07s/it]FAMLSTM 0:  33%|███▎      | 163/500 [45:22<1:12:20, 12.88s/it]FAMLSTM 0:  33%|███▎      | 163/500 [45:22<1:12:20, 12.88s/it]FAMLSTM 0:  33%|███▎      | 164/500 [45:35<1:11:57, 12.85s/it]FAMLSTM 0:  33%|███▎      | 164/500 [45:35<1:11:57, 12.85s/it]FAMLSTM 0:  33%|███▎      | 165/500 [45:47<1:10:57, 12.71s/it]FAMLSTM 0:  33%|███▎      | 165/500 [45:47<1:10:57, 12.71s/it]FAMLSTM 0:  33%|███▎      | 166/500 [46:00<1:10:40, 12.70s/it]FAMLSTM 0:  33%|███▎      | 166/500 [46:00<1:10:40, 12.70s/it]FAMLSTM 0:  33%|███▎      | 167/500 [46:13<1:10:45, 12.75s/it]FAMLSTM 0:  33%|███▎      | 167/500 [46:13<1:10:45, 12.75s/it]FAMLSTM 0:  34%|███▎      | 168/500 [46:25<1:10:27, 12.73s/it]FAMLSTM 0:  34%|███▎      | 168/500 [46:25<1:10:27, 12.73s/it]FAMLSTM 0:  34%|███▍      | 169/500 [46:38<1:10:22, 12.76s/it]FAMLSTM 0:  34%|███▍      | 169/500 [46:38<1:10:22, 12.76s/it]
+after_mse_valid_loss tensor(0.1356, device='cuda:1')
+after_mse_valid_loss tensor(0.1292, device='cuda:1')
+after_mse_valid_loss tensor(0.1327, device='cuda:1')
+after_mse_valid_loss tensor(0.1323, device='cuda:1')
+after_mse_valid_loss tensor(0.1350, device='cuda:1')
+after_mse_valid_loss tensor(0.1340, device='cuda:1')
+after_mse_valid_loss tensor(0.1345, device='cuda:1')
+after_mse_valid_loss tensor(0.1413, device='cuda:1')
+after_mse_valid_loss tensor(0.1396, device='cuda:1')
+after_mse_valid_loss tensor(0.1273, device='cuda:1')
+after_mse_valid_loss tensor(0.1344, device='cuda:1')
+after_mse_valid_loss tensor(0.1262, device='cuda:1')
+after_mse_valid_loss tensor(0.1272, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.12405069271723429
+it is wait 3
+Epoch 132, Losses: Task 1: 0.0808 | Task 2: 0.0940 | Task 3: 0.1097 | Task 4: 0.1182 | Time: -12.95 seconds
+Epoch 133, Losses: Task 1: 0.1118 | Task 2: 0.0926 | Task 3: 0.2090 | Task 4: 0.1446 | Time: -12.39 seconds
+Epoch 134, Losses: Task 1: 0.1073 | Task 2: 0.1139 | Task 3: 0.1465 | Task 4: 0.1415 | Time: -12.06 seconds
+Epoch 135, Losses: Task 1: 0.1195 | Task 2: 0.1360 | Task 3: 0.1352 | Task 4: 0.1219 | Time: -12.76 seconds
+Epoch 136, Losses: Task 1: 0.1007 | Task 2: 0.1228 | Task 3: 0.1758 | Task 4: 0.0859 | Time: -12.56 seconds
+Epoch 137, Losses: Task 1: 0.0979 | Task 2: 0.1097 | Task 3: 0.1511 | Task 4: 0.1131 | Time: -12.69 seconds
+Epoch 138, Losses: Task 1: 0.0718 | Task 2: 0.1704 | Task 3: 0.1412 | Task 4: 0.1169 | Time: -12.25 seconds
+Epoch 139, Losses: Task 1: 0.1041 | Task 2: 0.1096 | Task 3: 0.1456 | Task 4: 0.1061 | Time: -12.92 seconds
+Epoch 140, Losses: Task 1: 0.1001 | Task 2: 0.1341 | Task 3: 0.1896 | Task 4: 0.1291 | Time: -12.76 seconds
+Epoch 141, Losses: Task 1: 0.0700 | Task 2: 0.0768 | Task 3: 0.1629 | Task 4: 0.0961 | Time: -12.92 seconds
+after_mse_valid_loss tensor(0.1293, device='cuda:1')
+after_mse_valid_loss tensor(0.1306, device='cuda:1')
+after_mse_valid_loss tensor(0.1288, device='cuda:1')
+after_mse_valid_loss tensor(0.1294, device='cuda:1')
+after_mse_valid_loss tensor(0.1341, device='cuda:1')
+after_mse_valid_loss tensor(0.1263, device='cuda:1')
+after_mse_valid_loss tensor(0.1342, device='cuda:1')
+after_mse_valid_loss tensor(0.1350, device='cuda:1')
+after_mse_valid_loss tensor(0.1302, device='cuda:1')
+after_mse_valid_loss tensor(0.1261, device='cuda:1')
+after_mse_valid_loss tensor(0.1308, device='cuda:1')
+after_mse_valid_loss tensor(0.1278, device='cuda:1')
+after_mse_valid_loss tensor(0.1309, device='cuda:1')
+after_mse_valid_loss tensor(0.1387, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.1221579760313034
+it is wait 4
+Epoch 142, Losses: Task 1: 0.0974 | Task 2: 0.1483 | Task 3: 0.1525 | Task 4: 0.0940 | Time: -12.50 seconds
+Epoch 143, Losses: Task 1: 0.0624 | Task 2: 0.1372 | Task 3: 0.2064 | Task 4: 0.1324 | Time: -12.29 seconds
+Epoch 144, Losses: Task 1: 0.1292 | Task 2: 0.1028 | Task 3: 0.1608 | Task 4: 0.1135 | Time: -12.63 seconds
+Epoch 145, Losses: Task 1: 0.0886 | Task 2: 0.1271 | Task 3: 0.1301 | Task 4: 0.0917 | Time: -12.50 seconds
+Epoch 146, Losses: Task 1: 0.0945 | Task 2: 0.1094 | Task 3: 0.1505 | Task 4: 0.1131 | Time: -12.75 seconds
+Epoch 147, Losses: Task 1: 0.1043 | Task 2: 0.1169 | Task 3: 0.1743 | Task 4: 0.1223 | Time: -12.67 seconds
+Epoch 148, Losses: Task 1: 0.1330 | Task 2: 0.0919 | Task 3: 0.1393 | Task 4: 0.0998 | Time: -12.37 seconds
+Epoch 149, Losses: Task 1: 0.1161 | Task 2: 0.0852 | Task 3: 0.1948 | Task 4: 0.1321 | Time: -13.12 seconds
+Epoch 150, Losses: Task 1: 0.0814 | Task 2: 0.0795 | Task 3: 0.1683 | Task 4: 0.1318 | Time: -12.93 seconds
+Epoch 151, Losses: Task 1: 0.0763 | Task 2: 0.0578 | Task 3: 0.1166 | Task 4: 0.0943 | Time: -12.74 seconds
+after_mse_valid_loss tensor(0.1204, device='cuda:1')
+after_mse_valid_loss tensor(0.1230, device='cuda:1')
+after_mse_valid_loss tensor(0.1238, device='cuda:1')
+after_mse_valid_loss tensor(0.1283, device='cuda:1')
+after_mse_valid_loss tensor(0.1302, device='cuda:1')
+after_mse_valid_loss tensor(0.1210, device='cuda:1')
+after_mse_valid_loss tensor(0.1294, device='cuda:1')
+after_mse_valid_loss tensor(0.1288, device='cuda:1')
+after_mse_valid_loss tensor(0.1286, device='cuda:1')
+after_mse_valid_loss tensor(0.1304, device='cuda:1')
+after_mse_valid_loss tensor(0.1269, device='cuda:1')
+after_mse_valid_loss tensor(0.1294, device='cuda:1')
+after_mse_valid_loss tensor(0.1279, device='cuda:1')
+after_mse_valid_loss tensor(0.1256, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11825363288323085
+[1;31mSave Epoch 150 Model[0m
+Epoch 152, Losses: Task 1: 0.1162 | Task 2: 0.1163 | Task 3: 0.2036 | Task 4: 0.0909 | Time: -12.47 seconds
+Epoch 153, Losses: Task 1: 0.0775 | Task 2: 0.1102 | Task 3: 0.1329 | Task 4: 0.1056 | Time: -12.45 seconds
+Epoch 154, Losses: Task 1: 0.0741 | Task 2: 0.0958 | Task 3: 0.1446 | Task 4: 0.1061 | Time: -12.46 seconds
+Epoch 155, Losses: Task 1: 0.1577 | Task 2: 0.1539 | Task 3: 0.1866 | Task 4: 0.1162 | Time: -12.56 seconds
+Epoch 156, Losses: Task 1: 0.0678 | Task 2: 0.0900 | Task 3: 0.1197 | Task 4: 0.0876 | Time: -12.63 seconds
+Epoch 157, Losses: Task 1: 0.0732 | Task 2: 0.1297 | Task 3: 0.1658 | Task 4: 0.1177 | Time: -12.47 seconds
+Epoch 158, Losses: Task 1: 0.1400 | Task 2: 0.1485 | Task 3: 0.1851 | Task 4: 0.1044 | Time: -12.74 seconds
+Epoch 159, Losses: Task 1: 0.1103 | Task 2: 0.1320 | Task 3: 0.1755 | Task 4: 0.1351 | Time: -12.92 seconds
+Epoch 160, Losses: Task 1: 0.0843 | Task 2: 0.1055 | Task 3: 0.1405 | Task 4: 0.0970 | Time: -12.76 seconds
+Epoch 161, Losses: Task 1: 0.1064 | Task 2: 0.1067 | Task 3: 0.1503 | Task 4: 0.0902 | Time: -12.55 seconds
+after_mse_valid_loss tensor(0.1238, device='cuda:1')
+after_mse_valid_loss tensor(0.1241, device='cuda:1')
+after_mse_valid_loss tensor(0.1305, device='cuda:1')
+after_mse_valid_loss tensor(0.1331, device='cuda:1')
+after_mse_valid_loss tensor(0.1307, device='cuda:1')
+after_mse_valid_loss tensor(0.1251, device='cuda:1')
+after_mse_valid_loss tensor(0.1329, device='cuda:1')
+after_mse_valid_loss tensor(0.1312, device='cuda:1')
+after_mse_valid_loss tensor(0.1304, device='cuda:1')
+after_mse_valid_loss tensor(0.1333, device='cuda:1')
+after_mse_valid_loss tensor(0.1280, device='cuda:1')
+after_mse_valid_loss tensor(0.1298, device='cuda:1')
+after_mse_valid_loss tensor(0.1299, device='cuda:1')
+after_mse_valid_loss tensor(0.1272, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.1206617424885432
+it is wait 1
+Epoch 162, Losses: Task 1: 0.1061 | Task 2: 0.1141 | Task 3: 0.1778 | Task 4: 0.1162 | Time: -12.78 seconds
+Epoch 163, Losses: Task 1: 0.0945 | Task 2: 0.0978 | Task 3: 0.1243 | Task 4: 0.0992 | Time: -12.93 seconds
+Epoch 164, Losses: Task 1: 0.1038 | Task 2: 0.1321 | Task 3: 0.1859 | Task 4: 0.1144 | Time: -12.42 seconds
+Epoch 165, Losses: Task 1: 0.0794 | Task 2: 0.1110 | Task 3: 0.1405 | Task 4: 0.1026 | Time: -12.78 seconds
+Epoch 166, Losses: Task 1: 0.0925 | Task 2: 0.0861 | Task 3: 0.1430 | Task 4: 0.0879 | Time: -12.38 seconds
+Epoch 167, Losses: Task 1: 0.0831 | Task 2: 0.0892 | Task 3: 0.2094 | Task 4: 0.1009 | Time: -12.66 seconds
+Epoch 168, Losses: Task 1: 0.0976 | Task 2: 0.1024 | Task 3: 0.1709 | Task 4: 0.1074 | Time: -12.87 seconds
+Epoch 169, Losses: Task 1: 0.0739 | Task 2: 0.0786 | Task 3: 0.1958 | Task 4: 0.1111 | Time: -12.70 seconds
+Epoch 170, Losses: Task 1: 0.0813 | Task 2: 0.1148 | Task 3: 0.1684 | Task 4: 0.0950 | Time: -12.81 seconds
+Epoch 171, Losses: Task 1: 0.1326 | Task 2: 0.0809 | Task 3: 0.1385 | Task 4: 0.1121 | Time: -12.71 seconds
+after_mse_valid_loss tensor(0.1261, device='cuda:1')
+after_mse_valid_loss tensor(0.1265, device='cuda:1')
+after_mse_valid_loss tensor(0.1216, device='cuda:1')
+after_mse_valid_loss tensor(0.1236, device='cuda:1')
+after_mse_valid_loss tensor(0.1214, device='cuda:1')
+after_mse_valid_loss tensor(0.1272, device='cuda:1')
+after_mse_valid_loss tensor(0.4226, device='cuda:1')
+after_mse_valid_loss tensor(0.1281, device='cuda:1')
+after_mse_valid_lossFAMLSTM 0:  34%|███▍      | 170/500 [46:53<1:13:31, 13.37s/it]FAMLSTM 0:  34%|███▍      | 170/500 [46:53<1:13:31, 13.37s/it]FAMLSTM 0:  34%|███▍      | 171/500 [47:06<1:12:09, 13.16s/it]FAMLSTM 0:  34%|███▍      | 171/500 [47:06<1:12:09, 13.16s/it]FAMLSTM 0:  34%|███▍      | 172/500 [47:19<1:11:31, 13.09s/it]FAMLSTM 0:  34%|███▍      | 172/500 [47:19<1:11:31, 13.09s/it]FAMLSTM 0:  35%|███▍      | 173/500 [47:32<1:11:05, 13.04s/it]FAMLSTM 0:  35%|███▍      | 173/500 [47:32<1:11:05, 13.04s/it]FAMLSTM 0:  35%|███▍      | 174/500 [47:44<1:10:12, 12.92s/it]FAMLSTM 0:  35%|███▍      | 174/500 [47:44<1:10:12, 12.92s/it]FAMLSTM 0:  35%|███▌      | 175/500 [47:57<1:10:02, 12.93s/it]FAMLSTM 0:  35%|███▌      | 175/500 [47:57<1:10:02, 12.93s/it]FAMLSTM 0:  35%|███▌      | 176/500 [48:11<1:10:41, 13.09s/it]FAMLSTM 0:  35%|███▌      | 176/500 [48:11<1:10:41, 13.09s/it]FAMLSTM 0:  35%|███▌      | 177/500 [48:25<1:12:01, 13.38s/it]FAMLSTM 0:  35%|███▌      | 177/500 [48:25<1:12:01, 13.38s/it]FAMLSTM 0:  36%|███▌      | 178/500 [48:38<1:12:22, 13.49s/it]FAMLSTM 0:  36%|███▌      | 178/500 [48:38<1:12:22, 13.49s/it]FAMLSTM 0:  36%|███▌      | 179/500 [48:50<1:09:20, 12.96s/it]FAMLSTM 0:  36%|███▌      | 179/500 [48:50<1:09:20, 12.96s/it]FAMLSTM 0:  36%|███▌      | 180/500 [49:03<1:08:42, 12.88s/it]FAMLSTM 0:  36%|███▌      | 180/500 [49:03<1:08:42, 12.88s/it]FAMLSTM 0:  36%|███▌      | 181/500 [49:13<1:04:16, 12.09s/it]FAMLSTM 0:  36%|███▌      | 181/500 [49:13<1:04:16, 12.09s/it]FAMLSTM 0:  36%|███▋      | 182/500 [49:24<1:02:02, 11.71s/it]FAMLSTM 0:  36%|███▋      | 182/500 [49:24<1:02:02, 11.71s/it]FAMLSTM 0:  37%|███▋      | 183/500 [49:34<1:00:04, 11.37s/it]FAMLSTM 0:  37%|███▋      | 183/500 [49:34<1:00:04, 11.37s/it]FAMLSTM 0:  37%|███▋      | 184/500 [49:45<58:19, 11.07s/it]  FAMLSTM 0:  37%|███▋      | 184/500 [49:45<58:19, 11.07s/it]FAMLSTM 0:  37%|███▋      | 185/500 [49:55<56:19, 10.73s/it]FAMLSTM 0:  37%|███▋      | 185/500 [49:55<56:19, 10.73s/it]FAMLSTM 0:  37%|███▋      | 186/500 [50:05<54:52, 10.48s/it]FAMLSTM 0:  37%|███▋      | 186/500 [50:05<54:52, 10.48s/it]FAMLSTM 0:  37%|███▋      | 187/500 [50:16<55:27, 10.63s/it]FAMLSTM 0:  37%|███▋      | 187/500 [50:16<55:27, 10.63s/it]FAMLSTM 0:  38%|███▊      | 188/500 [50:26<55:33, 10.68s/it]FAMLSTM 0:  38%|███▊      | 188/500 [50:26<55:33, 10.68s/it]FAMLSTM 0:  38%|███▊      | 189/500 [50:39<57:49, 11.16s/it]FAMLSTM 0:  38%|███▊      | 189/500 [50:39<57:49, 11.16s/it]FAMLSTM 0:  38%|███▊      | 190/500 [50:52<1:00:59, 11.81s/it]FAMLSTM 0:  38%|███▊      | 190/500 [50:52<1:00:59, 11.81s/it]FAMLSTM 0:  38%|███▊      | 191/500 [51:04<1:01:51, 12.01s/it]FAMLSTM 0:  38%|███▊      | 191/500 [51:04<1:01:51, 12.01s/it]FAMLSTM 0:  38%|███▊      | 192/500 [51:16<1:01:11, 11.92s/it]FAMLSTM 0:  38%|███▊      | 192/500 [51:16<1:01:11, 11.92s/it]FAMLSTM 0:  39%|███▊      | 193/500 [51:27<59:32, 11.64s/it]  FAMLSTM 0:  39%|███▊      | 193/500 [51:27<59:32, 11.64s/it]FAMLSTM 0:  39%|███▉      | 194/500 [51:37<56:43, 11.12s/it]FAMLSTM 0:  39%|███▉      | 194/500 [51:37<56:43, 11.12s/it]FAMLSTM 0:  39%|███▉      | 195/500 [51:47<54:55, 10.81s/it]FAMLSTM 0:  39%|███▉      | 195/500 [51:47<54:55, 10.81s/it]FAMLSTM 0:  39%|███▉      | 196/500 [51:57<53:06, 10.48s/it]FAMLSTM 0:  39%|███▉      | 196/500 [51:57<53:06, 10.48s/it]FAMLSTM 0:  39%|███▉      | 197/500 [52:06<51:29, 10.20s/it]FAMLSTM 0:  39%|███▉      | 197/500 [52:06<51:29, 10.20s/it]FAMLSTM 0:  40%|███▉      | 198/500 [52:16<50:45, 10.08s/it]FAMLSTM 0:  40%|███▉      | 198/500 [52:16<50:45, 10.08s/it]FAMLSTM 0:  40%|███▉      | 199/500 [52:26<50:05,  9.99s/it]FAMLSTM 0:  40%|███▉      | 199/500 [52:26<50:05,  9.99s/it]FAMLSTM 0:  40%|████      | 200/500 [52:37<52:12, 10.44s/it]FAMLSTM 0:  40%|████      | 200/500 [52:38<52:12, 10.44s/it]FAMLSTM 0:  40%|████      | 201/500 [52:47<50:26, 10.12s/it]FAMLSTM 0:  40%|████      | 201/500 [52:47<50:26, 10.12s/it]FAMLSTM 0:  40%|████      | 202/500 [52:59<52:46, 10.63s/it]FAMLSTM 0:  40%|████      | 202/500 [52:59<52:46, 10.63s/it]FAMLSTM 0:  41%|████      | 203/500 [53:09<52:48, 10.67s/it]FAMLSTM 0:  41%|████      | 203/500 [53:09<52:48, 10.67s/it]FAMLSTM 0:  41%|████      | 204/500 [53:20<52:50, 10.71s/it]FAMLSTM 0:  41%|████      | 204/500 [53:20<52:50, 10.71s/it]FAMLSTM 0:  41%|████      | 205/500 [53:30<51:48, 10.54s/it]FAMLSTM 0:  41%|████      | 205/500 [53:30<51:48, 10.54s/it]FAMLSTM 0:  41%|████      | 206/500 [53:40<50:52, 10.38s/it]FAMLSTM 0:  41%|████      | 206/500 [53:40<50:52, 10.38s/it]FAMLSTM 0:  41%|████▏     | 207/500 [53:50<50:03, 10.25s/it]FAMLSTM 0:  41%|████▏     | 207/500 [53:50<50:03, 10.25s/it]FAMLSTM 0:  42%|████▏     | 208/500 [54:00<49:23, 10.15s/it]FAMLSTM 0:  42%|████▏     | 208/500 [54:00<49:23, 10.15s/it]FAMLSTM 0:  42%|████▏     | 209/500 [54:10<48:18,  9.96s/it]FAMLSTM 0:  42%|████▏     | 209/500 [54:10<48:18,  9.96s/it] tensor(0.1360, device='cuda:1')
+after_mse_valid_loss tensor(0.1341, device='cuda:1')
+after_mse_valid_loss tensor(0.1229, device='cuda:1')
+after_mse_valid_loss tensor(0.5041, device='cuda:1')
+after_mse_valid_loss tensor(0.1321, device='cuda:1')
+after_mse_valid_loss tensor(0.1188, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.16300149460633595
+it is wait 2
+Epoch 172, Losses: Task 1: 0.0814 | Task 2: 0.1086 | Task 3: 0.1365 | Task 4: 0.1066 | Time: -12.67 seconds
+Epoch 173, Losses: Task 1: 0.0943 | Task 2: 0.0995 | Task 3: 0.1523 | Task 4: 0.1109 | Time: -12.91 seconds
+Epoch 174, Losses: Task 1: 0.1098 | Task 2: 0.1415 | Task 3: 0.1521 | Task 4: 0.1246 | Time: -12.95 seconds
+Epoch 175, Losses: Task 1: 0.0930 | Task 2: 0.1763 | Task 3: 0.1473 | Task 4: 0.1533 | Time: -12.64 seconds
+Epoch 176, Losses: Task 1: 0.1218 | Task 2: 0.1477 | Task 3: 0.1524 | Task 4: 0.1170 | Time: -12.95 seconds
+Epoch 177, Losses: Task 1: 0.0891 | Task 2: 0.0861 | Task 3: 0.1140 | Task 4: 0.1121 | Time: -13.46 seconds
+Epoch 178, Losses: Task 1: 0.0876 | Task 2: 0.1054 | Task 3: 0.2626 | Task 4: 0.1376 | Time: -14.05 seconds
+Epoch 179, Losses: Task 1: 0.0747 | Task 2: 0.0877 | Task 3: 0.1713 | Task 4: 0.1168 | Time: -13.74 seconds
+Epoch 180, Losses: Task 1: 0.1125 | Task 2: 0.0932 | Task 3: 0.1281 | Task 4: 0.0828 | Time: -11.74 seconds
+Epoch 181, Losses: Task 1: 0.0664 | Task 2: 0.1404 | Task 3: 0.1620 | Task 4: 0.1306 | Time: -10.10 seconds
+after_mse_valid_loss tensor(0.1168, device='cuda:1')
+after_mse_valid_loss tensor(0.1238, device='cuda:1')
+after_mse_valid_loss tensor(0.1164, device='cuda:1')
+after_mse_valid_loss tensor(0.1242, device='cuda:1')
+after_mse_valid_loss tensor(0.1205, device='cuda:1')
+after_mse_valid_loss tensor(0.1259, device='cuda:1')
+after_mse_valid_loss tensor(0.1198, device='cuda:1')
+after_mse_valid_loss tensor(0.1232, device='cuda:1')
+after_mse_valid_loss tensor(0.1345, device='cuda:1')
+after_mse_valid_loss tensor(0.1247, device='cuda:1')
+after_mse_valid_loss tensor(0.1242, device='cuda:1')
+after_mse_valid_loss tensor(0.1260, device='cuda:1')
+after_mse_valid_loss tensor(0.1226, device='cuda:1')
+after_mse_valid_loss tensor(0.1241, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11511196543773015
+[1;31mSave Epoch 180 Model[0m
+Epoch 182, Losses: Task 1: 0.0968 | Task 2: 0.1786 | Task 3: 0.1879 | Task 4: 0.1014 | Time: -10.23 seconds
+Epoch 183, Losses: Task 1: 0.1330 | Task 2: 0.0991 | Task 3: 0.1601 | Task 4: 0.1378 | Time: -10.82 seconds
+Epoch 184, Losses: Task 1: 0.1033 | Task 2: 0.0899 | Task 3: 0.1406 | Task 4: 0.1180 | Time: -10.59 seconds
+Epoch 185, Losses: Task 1: 0.0657 | Task 2: 0.1225 | Task 3: 0.1685 | Task 4: 0.0953 | Time: -10.38 seconds
+Epoch 186, Losses: Task 1: 0.0763 | Task 2: 0.0917 | Task 3: 0.1849 | Task 4: 0.1170 | Time: -9.92 seconds
+Epoch 187, Losses: Task 1: 0.0712 | Task 2: 0.0998 | Task 3: 0.1502 | Task 4: 0.0899 | Time: -9.92 seconds
+Epoch 188, Losses: Task 1: 0.0634 | Task 2: 0.1275 | Task 3: 0.1918 | Task 4: 0.1242 | Time: -10.97 seconds
+Epoch 189, Losses: Task 1: 0.0971 | Task 2: 0.0979 | Task 3: 0.1571 | Task 4: 0.1065 | Time: -10.79 seconds
+Epoch 190, Losses: Task 1: 0.1759 | Task 2: 0.1151 | Task 3: 0.1182 | Task 4: 0.1134 | Time: -12.26 seconds
+Epoch 191, Losses: Task 1: 0.0858 | Task 2: 0.0896 | Task 3: 0.1037 | Task 4: 0.0883 | Time: -11.55 seconds
+after_mse_valid_loss tensor(0.1199, device='cuda:1')
+after_mse_valid_loss tensor(0.1213, device='cuda:1')
+after_mse_valid_loss tensor(0.1219, device='cuda:1')
+after_mse_valid_loss tensor(0.1177, device='cuda:1')
+after_mse_valid_loss tensor(0.1259, device='cuda:1')
+after_mse_valid_loss tensor(0.1204, device='cuda:1')
+after_mse_valid_loss tensor(0.1177, device='cuda:1')
+after_mse_valid_loss tensor(0.1251, device='cuda:1')
+after_mse_valid_loss tensor(0.1251, device='cuda:1')
+after_mse_valid_loss tensor(0.1285, device='cuda:1')
+after_mse_valid_loss tensor(0.1318, device='cuda:1')
+after_mse_valid_loss tensor(0.1266, device='cuda:1')
+after_mse_valid_loss tensor(0.1329, device='cuda:1')
+after_mse_valid_loss tensor(0.1209, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11570962071418762
+it is wait 1
+Epoch 192, Losses: Task 1: 0.0793 | Task 2: 0.0666 | Task 3: 0.1385 | Task 4: 0.1327 | Time: -12.49 seconds
+Epoch 193, Losses: Task 1: 0.1190 | Task 2: 0.0996 | Task 3: 0.1563 | Task 4: 0.1064 | Time: -11.71 seconds
+Epoch 194, Losses: Task 1: 0.0660 | Task 2: 0.0748 | Task 3: 0.1563 | Task 4: 0.0893 | Time: -10.97 seconds
+Epoch 195, Losses: Task 1: 0.0840 | Task 2: 0.1230 | Task 3: 0.1956 | Task 4: 0.0878 | Time: -9.93 seconds
+Epoch 196, Losses: Task 1: 0.0715 | Task 2: 0.0933 | Task 3: 0.1731 | Task 4: 0.1193 | Time: -10.06 seconds
+Epoch 197, Losses: Task 1: 0.0546 | Task 2: 0.0783 | Task 3: 0.1748 | Task 4: 0.0904 | Time: -9.73 seconds
+Epoch 198, Losses: Task 1: 0.0899 | Task 2: 0.1173 | Task 3: 0.1821 | Task 4: 0.1066 | Time: -9.53 seconds
+Epoch 199, Losses: Task 1: 0.0582 | Task 2: 0.0790 | Task 3: 0.1889 | Task 4: 0.1046 | Time: -9.82 seconds
+Epoch 200, Losses: Task 1: 0.0992 | Task 2: 0.1160 | Task 3: 0.1827 | Task 4: 0.1098 | Time: -9.76 seconds
+Epoch 201, Losses: Task 1: 0.0955 | Task 2: 0.0892 | Task 3: 0.1379 | Task 4: 0.1031 | Time: -9.81 seconds
+after_mse_valid_loss tensor(0.1182, device='cuda:1')
+after_mse_valid_loss tensor(0.1165, device='cuda:1')
+after_mse_valid_loss tensor(0.1211, device='cuda:1')
+after_mse_valid_loss tensor(0.1223, device='cuda:1')
+after_mse_valid_loss tensor(0.1146, device='cuda:1')
+after_mse_valid_loss tensor(0.1305, device='cuda:1')
+after_mse_valid_loss tensor(0.1197, device='cuda:1')
+after_mse_valid_loss tensor(0.1297, device='cuda:1')
+after_mse_valid_loss tensor(0.1247, device='cuda:1')
+after_mse_valid_loss tensor(0.1203, device='cuda:1')
+after_mse_valid_loss tensor(0.1223, device='cuda:1')
+after_mse_valid_loss tensor(0.1236, device='cuda:1')
+after_mse_valid_loss tensor(0.1263, device='cuda:1')
+after_mse_valid_loss tensor(0.1315, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11475558330615361
+[1;31mSave Epoch 200 Model[0m
+Epoch 202, Losses: Task 1: 0.1068 | Task 2: 0.1185 | Task 3: 0.1800 | Task 4: 0.1110 | Time: -9.37 seconds
+Epoch 203, Losses: Task 1: 0.0873 | Task 2: 0.0936 | Task 3: 0.1626 | Task 4: 0.0956 | Time: -11.80 seconds
+Epoch 204, Losses: Task 1: 0.0737 | Task 2: 0.0833 | Task 3: 0.1029 | Task 4: 0.0990 | Time: -10.77 seconds
+Epoch 205, Losses: Task 1: 0.1362 | Task 2: 0.1104 | Task 3: 0.1487 | Task 4: 0.1183 | Time: -10.80 seconds
+Epoch 206, Losses: Task 1: 0.0876 | Task 2: 0.1522 | Task 3: 0.1458 | Task 4: 0.0950 | Time: -10.13 seconds
+Epoch 207, Losses: Task 1: 0.0924 | Task 2: 0.0983 | Task 3: 0.1317 | Task 4: 0.1094 | Time: -10.02 seconds
+Epoch 208, Losses: Task 1: 0.0798 | Task 2: 0.1752 | Task 3: 0.1141 | Task 4: 0.1142 | Time: -9.95 seconds
+Epoch 209, Losses: Task 1: 0.1107 | Task 2: 0.1131 | Task 3: 0.2103 | Task 4: 0.0936 | Time: -9.90 seconds
+Epoch 210, Losses: Task 1: 0.0728 | Task 2: 0.0835 | Task 3: 0.0997 | Task 4: 0.0935 | Time: -9.53 seconds
+Epoch 211, Losses: Task 1: 0.1277 | Task 2: 0.1276 | Task 3: 0.1358 | Task 4: 0.0739 | Time: -9.75 seconds
+after_mse_valid_loss tensor(0.1199, device='cuda:1')
+after_mse_valid_loss tensor(0.1141, device='cuda:1')
+after_mse_valid_loss tensor(0.1277, device='cuda:1')
+after_mse_valid_loss tensor(0.1244, device='cuda:1')
+after_mse_valid_loss tensor(0.1135, device='cuda:1')
+after_mse_valid_loss tensor(0.1141, device='cuda:1')
+after_mse_valid_loss tensor(0.1200, device='cuda:1')
+after_mse_valid_loss tensor(0.1178, device='cuda:1')
+after_mse_valid_loss tensor(0.1275, device='cuda:1')
+after_mse_valid_loss tensor(0.1213, device='cuda:1')
+after_mse_valid_loss tensor(0.1290, device='cuda:1')
+after_mse_valid_loss tensor(0.1178, device='cuda:1')
+after_mse_valid_loss tensor(0.1213, device='cuda:1')
+after_mse_valid_loss tensor(0.1190, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]FAMLSTM 0:  42%|████▏     | 210/500 [54:22<51:04, 10.57s/it]FAMLSTM 0:  42%|████▏     | 210/500 [54:22<51:04, 10.57s/it]FAMLSTM 0:  42%|████▏     | 211/500 [54:33<51:48, 10.76s/it]FAMLSTM 0:  42%|████▏     | 211/500 [54:33<51:48, 10.76s/it]FAMLSTM 0:  42%|████▏     | 212/500 [54:43<50:26, 10.51s/it]FAMLSTM 0:  42%|████▏     | 212/500 [54:43<50:26, 10.51s/it]FAMLSTM 0:  43%|████▎     | 213/500 [54:53<50:01, 10.46s/it]FAMLSTM 0:  43%|████▎     | 213/500 [54:53<50:01, 10.46s/it]FAMLSTM 0:  43%|████▎     | 214/500 [55:03<48:26, 10.16s/it]FAMLSTM 0:  43%|████▎     | 214/500 [55:03<48:26, 10.16s/it]FAMLSTM 0:  43%|████▎     | 215/500 [55:13<47:50, 10.07s/it]FAMLSTM 0:  43%|████▎     | 215/500 [55:13<47:50, 10.07s/it]FAMLSTM 0:  43%|████▎     | 216/500 [55:23<47:39, 10.07s/it]FAMLSTM 0:  43%|████▎     | 216/500 [55:23<47:39, 10.07s/it]FAMLSTM 0:  43%|████▎     | 217/500 [55:32<47:11, 10.01s/it]FAMLSTM 0:  43%|████▎     | 217/500 [55:32<47:11, 10.01s/it]FAMLSTM 0:  44%|████▎     | 218/500 [55:42<46:18,  9.85s/it]FAMLSTM 0:  44%|████▎     | 218/500 [55:42<46:18,  9.85s/it]FAMLSTM 0:  44%|████▍     | 219/500 [55:52<45:43,  9.76s/it]FAMLSTM 0:  44%|████▍     | 219/500 [55:52<45:43,  9.76s/it]FAMLSTM 0:  44%|████▍     | 220/500 [56:03<48:15, 10.34s/it]FAMLSTM 0:  44%|████▍     | 220/500 [56:03<48:15, 10.34s/it]FAMLSTM 0:  44%|████▍     | 221/500 [56:13<47:18, 10.17s/it]FAMLSTM 0:  44%|████▍     | 221/500 [56:13<47:18, 10.17s/it]FAMLSTM 0:  44%|████▍     | 222/500 [56:23<46:40, 10.07s/it]FAMLSTM 0:  44%|████▍     | 222/500 [56:23<46:40, 10.07s/it]FAMLSTM 0:  45%|████▍     | 223/500 [56:32<45:54,  9.94s/it]FAMLSTM 0:  45%|████▍     | 223/500 [56:32<45:54,  9.94s/it]FAMLSTM 0:  45%|████▍     | 224/500 [56:42<45:07,  9.81s/it]FAMLSTM 0:  45%|████▍     | 224/500 [56:42<45:07,  9.81s/it]FAMLSTM 0:  45%|████▌     | 225/500 [56:52<44:33,  9.72s/it]FAMLSTM 0:  45%|████▌     | 225/500 [56:52<44:33,  9.72s/it]FAMLSTM 0:  45%|████▌     | 226/500 [57:01<44:10,  9.67s/it]FAMLSTM 0:  45%|████▌     | 226/500 [57:01<44:10,  9.67s/it]FAMLSTM 0:  45%|████▌     | 227/500 [57:11<44:12,  9.72s/it]FAMLSTM 0:  45%|████▌     | 227/500 [57:11<44:12,  9.72s/it]FAMLSTM 0:  46%|████▌     | 228/500 [57:21<43:56,  9.69s/it]FAMLSTM 0:  46%|████▌     | 228/500 [57:21<43:56,  9.69s/it]FAMLSTM 0:  46%|████▌     | 229/500 [57:30<43:44,  9.68s/it]FAMLSTM 0:  46%|████▌     | 229/500 [57:30<43:44,  9.68s/it]FAMLSTM 0:  46%|████▌     | 230/500 [57:42<46:05, 10.24s/it]FAMLSTM 0:  46%|████▌     | 230/500 [57:42<46:05, 10.24s/it]FAMLSTM 0:  46%|████▌     | 231/500 [57:51<44:52, 10.01s/it]FAMLSTM 0:  46%|████▌     | 231/500 [57:51<44:52, 10.01s/it]FAMLSTM 0:  46%|████▋     | 232/500 [58:01<44:11,  9.89s/it]FAMLSTM 0:  46%|████▋     | 232/500 [58:01<44:11,  9.89s/it]FAMLSTM 0:  47%|████▋     | 233/500 [58:10<43:41,  9.82s/it]FAMLSTM 0:  47%|████▋     | 233/500 [58:10<43:41,  9.82s/it]FAMLSTM 0:  47%|████▋     | 234/500 [58:20<43:18,  9.77s/it]FAMLSTM 0:  47%|████▋     | 234/500 [58:20<43:18,  9.77s/it]FAMLSTM 0:  47%|████▋     | 235/500 [58:30<43:01,  9.74s/it]FAMLSTM 0:  47%|████▋     | 235/500 [58:30<43:01,  9.74s/it]FAMLSTM 0:  47%|████▋     | 236/500 [58:40<43:03,  9.79s/it]FAMLSTM 0:  47%|████▋     | 236/500 [58:40<43:03,  9.79s/it]FAMLSTM 0:  47%|████▋     | 237/500 [58:49<42:37,  9.72s/it]FAMLSTM 0:  47%|████▋     | 237/500 [58:49<42:37,  9.72s/it]FAMLSTM 0:  48%|████▊     | 238/500 [58:59<42:11,  9.66s/it]FAMLSTM 0:  48%|████▊     | 238/500 [58:59<42:11,  9.66s/it]FAMLSTM 0:  48%|████▊     | 239/500 [59:08<42:05,  9.68s/it]FAMLSTM 0:  48%|████▊     | 239/500 [59:08<42:05,  9.68s/it]FAMLSTM 0:  48%|████▊     | 240/500 [59:20<44:19, 10.23s/it]FAMLSTM 0:  48%|████▊     | 240/500 [59:20<44:19, 10.23s/it]FAMLSTM 0:  48%|████▊     | 241/500 [59:30<43:44, 10.13s/it]FAMLSTM 0:  48%|████▊     | 241/500 [59:30<43:44, 10.13s/it]FAMLSTM 0:  48%|████▊     | 242/500 [59:40<43:55, 10.22s/it]FAMLSTM 0:  48%|████▊     | 242/500 [59:40<43:55, 10.22s/it]FAMLSTM 0:  49%|████▊     | 243/500 [59:51<44:07, 10.30s/it]FAMLSTM 0:  49%|████▊     | 243/500 [59:51<44:07, 10.30s/it]FAMLSTM 0:  49%|████▉     | 244/500 [1:00:02<44:43, 10.48s/it]FAMLSTM 0:  49%|████▉     | 244/500 [1:00:02<44:43, 10.48s/it]FAMLSTM 0:  49%|████▉     | 245/500 [1:00:12<43:50, 10.32s/it]FAMLSTM 0:  49%|████▉     | 245/500 [1:00:12<43:50, 10.32s/it]FAMLSTM 0:  49%|████▉     | 246/500 [1:00:22<43:18, 10.23s/it]FAMLSTM 0:  49%|████▉     | 246/500 [1:00:22<43:18, 10.23s/it]FAMLSTM 0:  49%|████▉     | 247/500 [1:00:32<42:37, 10.11s/it]FAMLSTM 0:  49%|████▉     | 247/500 [1:00:32<42:37, 10.11s/it]FAMLSTM 0:  50%|████▉     | 248/500 [1:00:41<42:05, 10.02s/it]FAMLSTM 0:  50%|████▉     | 248/500 [1:00:41<42:05, 10.02s/it]FAMLSTM 0:  50%|████▉     | 249/500 [1:00:51<41:07,  9.83s/it]FAMLSTM 0:  50%|████▉     | 249/500 [1:00:51<41:07,  9.83s/it]FAMLSTM 0:  50%|█████     | 250/500 [1:01:02<43:03, 10.33s/it]FAMLSTM 0:  50%|█████     | 250/500 [1:01:02<43:03, 10.33s/it]FAMLSTM 0:  50%|█████     | 251/500 [1:01:12<42:07, 10.15s/it]FAMLSTM 0:  50%|█████     | 251/500 [1:01:12<42:07, 10.15s/it]FAMLSTM 0:  50%|█████     | 252/500 [1:01:22<41:31, 10.05s/it]FAMLSTM 0:  50%|█████     | 252/500 [1:01:22<41:31, 10.05s/it]FAMLSTM 0:  51%|█████     | 253/500 [1:01:32<41:13, 10.01s/it]FAMLSTM 0:  51%|█████     | 253/500 [1:01:32<41:13, 10.01s/it]
+gt_list.len= 15
+0.11250293552875519
+[1;31mSave Epoch 210 Model[0m
+Epoch 212, Losses: Task 1: 0.0819 | Task 2: 0.0864 | Task 3: 0.1466 | Task 4: 0.0877 | Time: -11.20 seconds
+Epoch 213, Losses: Task 1: 0.1109 | Task 2: 0.1148 | Task 3: 0.1796 | Task 4: 0.1144 | Time: -9.93 seconds
+Epoch 214, Losses: Task 1: 0.1075 | Task 2: 0.1555 | Task 3: 0.1586 | Task 4: 0.0981 | Time: -10.35 seconds
+Epoch 215, Losses: Task 1: 0.0899 | Task 2: 0.1080 | Task 3: 0.1087 | Task 4: 0.1030 | Time: -9.47 seconds
+Epoch 216, Losses: Task 1: 0.1184 | Task 2: 0.1414 | Task 3: 0.2095 | Task 4: 0.1334 | Time: -9.86 seconds
+Epoch 217, Losses: Task 1: 0.1462 | Task 2: 0.1214 | Task 3: 0.1563 | Task 4: 0.1153 | Time: -10.06 seconds
+Epoch 218, Losses: Task 1: 0.0946 | Task 2: 0.1009 | Task 3: 0.1449 | Task 4: 0.1297 | Time: -9.86 seconds
+Epoch 219, Losses: Task 1: 0.0771 | Task 2: 0.1000 | Task 3: 0.1998 | Task 4: 0.0922 | Time: -9.50 seconds
+Epoch 220, Losses: Task 1: 0.0868 | Task 2: 0.1413 | Task 3: 0.1108 | Task 4: 0.0915 | Time: -9.55 seconds
+Epoch 221, Losses: Task 1: 0.0855 | Task 2: 0.0850 | Task 3: 0.1984 | Task 4: 0.1121 | Time: -9.72 seconds
+after_mse_valid_loss tensor(0.1230, device='cuda:1')
+after_mse_valid_loss tensor(0.1186, device='cuda:1')
+after_mse_valid_loss tensor(0.1200, device='cuda:1')
+after_mse_valid_loss tensor(0.1146, device='cuda:1')
+after_mse_valid_loss tensor(0.1239, device='cuda:1')
+after_mse_valid_loss tensor(0.1162, device='cuda:1')
+after_mse_valid_loss tensor(0.1207, device='cuda:1')
+after_mse_valid_loss tensor(0.1239, device='cuda:1')
+after_mse_valid_loss tensor(0.1404, device='cuda:1')
+after_mse_valid_loss tensor(0.1268, device='cuda:1')
+after_mse_valid_loss tensor(0.1240, device='cuda:1')
+after_mse_valid_loss tensor(0.1234, device='cuda:1')
+after_mse_valid_loss tensor(0.1233, device='cuda:1')
+after_mse_valid_loss tensor(0.1271, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.1150672381122907
+it is wait 1
+Epoch 222, Losses: Task 1: 0.0954 | Task 2: 0.1141 | Task 3: 0.1262 | Task 4: 0.0935 | Time: -9.78 seconds
+Epoch 223, Losses: Task 1: 0.0732 | Task 2: 0.1482 | Task 3: 0.1603 | Task 4: 0.1032 | Time: -9.84 seconds
+Epoch 224, Losses: Task 1: 0.0786 | Task 2: 0.1057 | Task 3: 0.1878 | Task 4: 0.0863 | Time: -9.64 seconds
+Epoch 225, Losses: Task 1: 0.1076 | Task 2: 0.1297 | Task 3: 0.1337 | Task 4: 0.1045 | Time: -9.49 seconds
+Epoch 226, Losses: Task 1: 0.1355 | Task 2: 0.1750 | Task 3: 0.1909 | Task 4: 0.0965 | Time: -9.52 seconds
+Epoch 227, Losses: Task 1: 0.0900 | Task 2: 0.0876 | Task 3: 0.1123 | Task 4: 0.1150 | Time: -9.56 seconds
+Epoch 228, Losses: Task 1: 0.0829 | Task 2: 0.1141 | Task 3: 0.1782 | Task 4: 0.1004 | Time: -9.82 seconds
+Epoch 229, Losses: Task 1: 0.0746 | Task 2: 0.0970 | Task 3: 0.1151 | Task 4: 0.0866 | Time: -9.64 seconds
+Epoch 230, Losses: Task 1: 0.0706 | Task 2: 0.0805 | Task 3: 0.1370 | Task 4: 0.0972 | Time: -9.66 seconds
+Epoch 231, Losses: Task 1: 0.0622 | Task 2: 0.1531 | Task 3: 0.1412 | Task 4: 0.0860 | Time: -9.69 seconds
+after_mse_valid_loss tensor(0.1212, device='cuda:1')
+after_mse_valid_loss tensor(0.1176, device='cuda:1')
+after_mse_valid_loss tensor(0.1277, device='cuda:1')
+after_mse_valid_loss tensor(0.1232, device='cuda:1')
+after_mse_valid_loss tensor(0.1295, device='cuda:1')
+after_mse_valid_loss tensor(0.1151, device='cuda:1')
+after_mse_valid_loss tensor(0.1232, device='cuda:1')
+after_mse_valid_loss tensor(0.1152, device='cuda:1')
+after_mse_valid_loss tensor(0.1257, device='cuda:1')
+after_mse_valid_loss tensor(0.1188, device='cuda:1')
+after_mse_valid_loss tensor(0.1232, device='cuda:1')
+after_mse_valid_loss tensor(0.1172, device='cuda:1')
+after_mse_valid_loss tensor(0.1244, device='cuda:1')
+after_mse_valid_loss tensor(0.1198, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11344850311676662
+it is wait 2
+Epoch 232, Losses: Task 1: 0.0900 | Task 2: 0.1623 | Task 3: 0.1868 | Task 4: 0.1391 | Time: -9.46 seconds
+Epoch 233, Losses: Task 1: 0.0801 | Task 2: 0.1253 | Task 3: 0.1633 | Task 4: 0.1137 | Time: -9.62 seconds
+Epoch 234, Losses: Task 1: 0.1172 | Task 2: 0.0923 | Task 3: 0.1774 | Task 4: 0.0911 | Time: -9.64 seconds
+Epoch 235, Losses: Task 1: 0.1651 | Task 2: 0.1547 | Task 3: 0.1410 | Task 4: 0.1056 | Time: -9.65 seconds
+Epoch 236, Losses: Task 1: 0.1113 | Task 2: 0.0608 | Task 3: 0.1215 | Task 4: 0.1224 | Time: -9.67 seconds
+Epoch 237, Losses: Task 1: 0.0816 | Task 2: 0.1128 | Task 3: 0.1729 | Task 4: 0.0959 | Time: -9.89 seconds
+Epoch 238, Losses: Task 1: 0.1035 | Task 2: 0.1177 | Task 3: 0.1708 | Task 4: 0.1015 | Time: -9.58 seconds
+Epoch 239, Losses: Task 1: 0.0841 | Task 2: 0.0843 | Task 3: 0.1488 | Task 4: 0.1009 | Time: -9.52 seconds
+Epoch 240, Losses: Task 1: 0.0938 | Task 2: 0.1237 | Task 3: 0.1634 | Task 4: 0.1082 | Time: -9.71 seconds
+Epoch 241, Losses: Task 1: 0.0929 | Task 2: 0.0846 | Task 3: 0.1114 | Task 4: 0.1060 | Time: -9.80 seconds
+after_mse_valid_loss tensor(0.1212, device='cuda:1')
+after_mse_valid_loss tensor(0.1320, device='cuda:1')
+after_mse_valid_loss tensor(0.1209, device='cuda:1')
+after_mse_valid_loss tensor(0.1302, device='cuda:1')
+after_mse_valid_loss tensor(0.1261, device='cuda:1')
+after_mse_valid_loss tensor(0.1173, device='cuda:1')
+after_mse_valid_loss tensor(0.1242, device='cuda:1')
+after_mse_valid_loss tensor(0.1315, device='cuda:1')
+after_mse_valid_loss tensor(0.1293, device='cuda:1')
+after_mse_valid_loss tensor(0.1215, device='cuda:1')
+after_mse_valid_loss tensor(0.1155, device='cuda:1')
+after_mse_valid_loss tensor(0.1093, device='cuda:1')
+after_mse_valid_loss tensor(0.1211, device='cuda:1')
+after_mse_valid_loss tensor(0.1276, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.1151857078075409
+it is wait 3
+Epoch 242, Losses: Task 1: 0.0725 | Task 2: 0.1083 | Task 3: 0.1425 | Task 4: 0.1237 | Time: -9.91 seconds
+Epoch 243, Losses: Task 1: 0.0718 | Task 2: 0.1051 | Task 3: 0.1471 | Task 4: 0.1153 | Time: -10.41 seconds
+Epoch 244, Losses: Task 1: 0.0899 | Task 2: 0.1025 | Task 3: 0.1251 | Task 4: 0.0782 | Time: -10.50 seconds
+Epoch 245, Losses: Task 1: 0.0991 | Task 2: 0.1339 | Task 3: 0.1301 | Task 4: 0.0988 | Time: -10.91 seconds
+Epoch 246, Losses: Task 1: 0.1114 | Task 2: 0.1305 | Task 3: 0.1767 | Task 4: 0.1048 | Time: -9.93 seconds
+Epoch 247, Losses: Task 1: 0.0792 | Task 2: 0.1113 | Task 3: 0.1847 | Task 4: 0.0966 | Time: -10.02 seconds
+Epoch 248, Losses: Task 1: 0.0678 | Task 2: 0.0772 | Task 3: 0.1195 | Task 4: 0.0921 | Time: -9.82 seconds
+Epoch 249, Losses: Task 1: 0.0846 | Task 2: 0.1022 | Task 3: 0.1669 | Task 4: 0.1300 | Time: -9.82 seconds
+Epoch 250, Losses: Task 1: 0.0821 | Task 2: 0.1155 | Task 3: 0.1803 | Task 4: 0.0919 | Time: -9.39 seconds
+Epoch 251, Losses: Task 1: 0.1194 | Task 2: 0.1574 | Task 3: 0.1907 | Task 4: 0.1171 | Time: -9.77 seconds
+after_mse_valid_loss tensor(0.1193, device='cuda:1')
+after_mse_valid_loss tensor(0.1208, device='cuda:1')
+after_mse_valid_loss tensor(0.1169, device='cuda:1')
+after_mse_valid_loss tensor(0.1156, device='cuda:1')
+after_mse_valid_loss tensor(0.1180, device='cuda:1')
+after_mse_valid_loss tensor(0.1236, device='cuda:1')
+after_mse_valid_loss tensor(0.1215, device='cuda:1')
+after_mse_valid_loss tensor(0.1192, device='cuda:1')
+after_mse_valid_loss tensor(0.1206, device='cuda:1')
+after_mse_valid_loss tensor(0.1238, device='cuda:1')
+after_mse_valid_loss tensor(0.1151, device='cuda:1')
+after_mse_valid_loss tensor(0.1136, device='cuda:1')
+after_mse_valid_loss tensor(0.1169, device='cuda:1')
+after_mse_valid_loss tensor(0.1226, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11116789778073628
+[1;31mSave Epoch 250 Model[0m
+Epoch 252, Losses: Task 1: 0.1566 | Task 2: 0.1170 | Task 3: 0.1415 | Task 4: 0.0873 | Time: -9.72 seconds
+Epoch 253, Losses: Task 1: 0.0891 | Task 2: 0.0845 | Task 3: 0.1766 | Task 4: 0.0962 | Time: -9.80 seconds
+Epoch 254, Losses: Task 1: 0.1018 | Task 2: 0.1268 | Task 3: 0.1752 | Task 4: 0.1461 | Time: -9.94 seconds
+Epoch 255, Losses: FAMLSTM 0:  51%|█████     | 254/500 [1:01:41<40:31,  9.89s/it]FAMLSTM 0:  51%|█████     | 254/500 [1:01:41<40:31,  9.89s/it]FAMLSTM 0:  51%|█████     | 255/500 [1:01:51<39:48,  9.75s/it]FAMLSTM 0:  51%|█████     | 255/500 [1:01:51<39:48,  9.75s/it]FAMLSTM 0:  51%|█████     | 256/500 [1:02:00<39:20,  9.67s/it]FAMLSTM 0:  51%|█████     | 256/500 [1:02:00<39:20,  9.67s/it]FAMLSTM 0:  51%|█████▏    | 257/500 [1:02:10<39:05,  9.65s/it]FAMLSTM 0:  51%|█████▏    | 257/500 [1:02:10<39:05,  9.65s/it]FAMLSTM 0:  52%|█████▏    | 258/500 [1:02:19<38:49,  9.63s/it]FAMLSTM 0:  52%|█████▏    | 258/500 [1:02:19<38:49,  9.63s/it]FAMLSTM 0:  52%|█████▏    | 259/500 [1:02:29<38:38,  9.62s/it]FAMLSTM 0:  52%|█████▏    | 259/500 [1:02:29<38:38,  9.62s/it]FAMLSTM 0:  52%|█████▏    | 260/500 [1:02:41<40:45, 10.19s/it]FAMLSTM 0:  52%|█████▏    | 260/500 [1:02:41<40:45, 10.19s/it]FAMLSTM 0:  52%|█████▏    | 261/500 [1:02:50<39:53, 10.01s/it]FAMLSTM 0:  52%|█████▏    | 261/500 [1:02:50<39:53, 10.01s/it]FAMLSTM 0:  52%|█████▏    | 262/500 [1:03:00<39:09,  9.87s/it]FAMLSTM 0:  52%|█████▏    | 262/500 [1:03:00<39:09,  9.87s/it]FAMLSTM 0:  53%|█████▎    | 263/500 [1:03:09<38:23,  9.72s/it]FAMLSTM 0:  53%|█████▎    | 263/500 [1:03:09<38:23,  9.72s/it]FAMLSTM 0:  53%|█████▎    | 264/500 [1:03:19<38:00,  9.66s/it]FAMLSTM 0:  53%|█████▎    | 264/500 [1:03:19<38:00,  9.66s/it]FAMLSTM 0:  53%|█████▎    | 265/500 [1:03:28<37:52,  9.67s/it]FAMLSTM 0:  53%|█████▎    | 265/500 [1:03:28<37:52,  9.67s/it]FAMLSTM 0:  53%|█████▎    | 266/500 [1:03:38<37:39,  9.65s/it]FAMLSTM 0:  53%|█████▎    | 266/500 [1:03:38<37:39,  9.65s/it]FAMLSTM 0:  53%|█████▎    | 267/500 [1:03:47<37:21,  9.62s/it]FAMLSTM 0:  53%|█████▎    | 267/500 [1:03:47<37:21,  9.62s/it]FAMLSTM 0:  54%|█████▎    | 268/500 [1:03:57<36:50,  9.53s/it]FAMLSTM 0:  54%|█████▎    | 268/500 [1:03:57<36:50,  9.53s/it]FAMLSTM 0:  54%|█████▍    | 269/500 [1:04:06<36:07,  9.38s/it]FAMLSTM 0:  54%|█████▍    | 269/500 [1:04:06<36:07,  9.38s/it]FAMLSTM 0:  54%|█████▍    | 270/500 [1:04:17<38:11,  9.96s/it]FAMLSTM 0:  54%|█████▍    | 270/500 [1:04:17<38:11,  9.96s/it]FAMLSTM 0:  54%|█████▍    | 271/500 [1:04:26<37:24,  9.80s/it]FAMLSTM 0:  54%|█████▍    | 271/500 [1:04:26<37:24,  9.80s/it]FAMLSTM 0:  54%|█████▍    | 272/500 [1:04:36<36:51,  9.70s/it]FAMLSTM 0:  54%|█████▍    | 272/500 [1:04:36<36:51,  9.70s/it]FAMLSTM 0:  55%|█████▍    | 273/500 [1:04:45<36:27,  9.64s/it]FAMLSTM 0:  55%|█████▍    | 273/500 [1:04:45<36:27,  9.64s/it]FAMLSTM 0:  55%|█████▍    | 274/500 [1:04:55<36:10,  9.60s/it]FAMLSTM 0:  55%|█████▍    | 274/500 [1:04:55<36:10,  9.60s/it]FAMLSTM 0:  55%|█████▌    | 275/500 [1:05:04<35:42,  9.52s/it]FAMLSTM 0:  55%|█████▌    | 275/500 [1:05:04<35:42,  9.52s/it]FAMLSTM 0:  55%|█████▌    | 276/500 [1:05:14<35:27,  9.50s/it]FAMLSTM 0:  55%|█████▌    | 276/500 [1:05:14<35:27,  9.50s/it]FAMLSTM 0:  55%|█████▌    | 277/500 [1:05:23<35:22,  9.52s/it]FAMLSTM 0:  55%|█████▌    | 277/500 [1:05:23<35:22,  9.52s/it]FAMLSTM 0:  56%|█████▌    | 278/500 [1:05:33<35:12,  9.52s/it]FAMLSTM 0:  56%|█████▌    | 278/500 [1:05:33<35:12,  9.52s/it]FAMLSTM 0:  56%|█████▌    | 279/500 [1:05:42<34:57,  9.49s/it]FAMLSTM 0:  56%|█████▌    | 279/500 [1:05:42<34:57,  9.49s/it]FAMLSTM 0:  56%|█████▌    | 280/500 [1:05:53<36:38,  9.99s/it]FAMLSTM 0:  56%|█████▌    | 280/500 [1:05:53<36:38,  9.99s/it]FAMLSTM 0:  56%|█████▌    | 281/500 [1:06:03<35:46,  9.80s/it]FAMLSTM 0:  56%|█████▌    | 281/500 [1:06:03<35:46,  9.80s/it]FAMLSTM 0:  56%|█████▋    | 282/500 [1:06:12<35:00,  9.63s/it]FAMLSTM 0:  56%|█████▋    | 282/500 [1:06:12<35:00,  9.63s/it]FAMLSTM 0:  57%|█████▋    | 283/500 [1:06:21<34:33,  9.55s/it]FAMLSTM 0:  57%|█████▋    | 283/500 [1:06:21<34:33,  9.55s/it]FAMLSTM 0:  57%|█████▋    | 284/500 [1:06:31<34:18,  9.53s/it]FAMLSTM 0:  57%|█████▋    | 284/500 [1:06:31<34:18,  9.53s/it]FAMLSTM 0:  57%|█████▋    | 285/500 [1:06:40<34:05,  9.51s/it]FAMLSTM 0:  57%|█████▋    | 285/500 [1:06:40<34:05,  9.51s/it]FAMLSTM 0:  57%|█████▋    | 286/500 [1:06:50<33:57,  9.52s/it]FAMLSTM 0:  57%|█████▋    | 286/500 [1:06:50<33:57,  9.52s/it]FAMLSTM 0:  57%|█████▋    | 287/500 [1:06:59<33:52,  9.54s/it]FAMLSTM 0:  57%|█████▋    | 287/500 [1:06:59<33:52,  9.54s/it]FAMLSTM 0:  58%|█████▊    | 288/500 [1:07:09<33:32,  9.49s/it]FAMLSTM 0:  58%|█████▊    | 288/500 [1:07:09<33:32,  9.49s/it]FAMLSTM 0:  58%|█████▊    | 289/500 [1:07:18<33:05,  9.41s/it]FAMLSTM 0:  58%|█████▊    | 289/500 [1:07:18<33:05,  9.41s/it]FAMLSTM 0:  58%|█████▊    | 290/500 [1:07:29<34:46,  9.94s/it]FAMLSTM 0:  58%|█████▊    | 290/500 [1:07:29<34:46,  9.94s/it]FAMLSTM 0:  58%|█████▊    | 291/500 [1:07:39<34:18,  9.85s/it]FAMLSTM 0:  58%|█████▊    | 291/500 [1:07:39<34:18,  9.85s/it]FAMLSTM 0:  58%|█████▊    | 292/500 [1:07:49<34:10,  9.86s/it]FAMLSTM 0:  58%|█████▊    | 292/500 [1:07:49<34:10,  9.86s/it]FAMLSTM 0:  59%|█████▊    | 293/500 [1:07:58<33:44,  9.78s/it]FAMLSTM 0:  59%|█████▊    | 293/500 [1:07:58<33:44,  9.78s/it]FAMLSTM 0:  59%|█████▉    | 294/500 [1:08:08<33:31,  9.77s/it]FAMLSTM 0:  59%|█████▉    | 294/500 [1:08:08<33:31,  9.77s/it]FAMLSTM 0:  59%|█████▉    | 295/500 [1:08:18<33:07,  9.70s/it]FAMLSTM 0:  59%|█████▉    | 295/500 [1:08:18<33:07,  9.70s/it]FAMLSTM 0:  59%|█████▉    | 296/500 [1:08:27<32:38,  9.60s/it]FAMLSTM 0:  59%|█████▉    | 296/500 [1:08:27<32:38,  9.60s/it]Task 1: 0.0971 | Task 2: 0.1449 | Task 3: 0.1683 | Task 4: 0.1232 | Time: -9.59 seconds
+Epoch 256, Losses: Task 1: 0.0838 | Task 2: 0.1129 | Task 3: 0.1229 | Task 4: 0.0940 | Time: -9.43 seconds
+Epoch 257, Losses: Task 1: 0.0858 | Task 2: 0.0754 | Task 3: 0.1175 | Task 4: 0.1232 | Time: -9.50 seconds
+Epoch 258, Losses: Task 1: 0.0943 | Task 2: 0.1202 | Task 3: 0.1816 | Task 4: 0.0880 | Time: -9.61 seconds
+Epoch 259, Losses: Task 1: 0.0796 | Task 2: 0.0967 | Task 3: 0.1419 | Task 4: 0.0939 | Time: -9.56 seconds
+Epoch 260, Losses: Task 1: 0.0716 | Task 2: 0.1007 | Task 3: 0.1144 | Task 4: 0.0867 | Time: -9.61 seconds
+Epoch 261, Losses: Task 1: 0.0796 | Task 2: 0.0978 | Task 3: 0.1394 | Task 4: 0.1127 | Time: -9.83 seconds
+after_mse_valid_loss tensor(0.1146, device='cuda:1')
+after_mse_valid_loss tensor(0.1161, device='cuda:1')
+after_mse_valid_loss tensor(0.1217, device='cuda:1')
+after_mse_valid_loss tensor(0.1132, device='cuda:1')
+after_mse_valid_loss tensor(0.1116, device='cuda:1')
+after_mse_valid_loss tensor(0.1141, device='cuda:1')
+after_mse_valid_loss tensor(0.1228, device='cuda:1')
+after_mse_valid_loss tensor(0.1212, device='cuda:1')
+after_mse_valid_loss tensor(0.1293, device='cuda:1')
+after_mse_valid_loss tensor(0.1276, device='cuda:1')
+after_mse_valid_loss tensor(0.1197, device='cuda:1')
+after_mse_valid_loss tensor(0.1151, device='cuda:1')
+after_mse_valid_loss tensor(0.1178, device='cuda:1')
+after_mse_valid_loss tensor(0.1173, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11081376274426778
+[1;31mSave Epoch 260 Model[0m
+Epoch 262, Losses: Task 1: 0.0965 | Task 2: 0.1071 | Task 3: 0.1577 | Task 4: 0.0861 | Time: -9.60 seconds
+Epoch 263, Losses: Task 1: 0.0732 | Task 2: 0.1928 | Task 3: 0.1636 | Task 4: 0.1137 | Time: -9.54 seconds
+Epoch 264, Losses: Task 1: 0.0923 | Task 2: 0.1982 | Task 3: 0.1357 | Task 4: 0.1413 | Time: -9.36 seconds
+Epoch 265, Losses: Task 1: 0.0621 | Task 2: 0.1176 | Task 3: 0.1846 | Task 4: 0.1220 | Time: -9.53 seconds
+Epoch 266, Losses: Task 1: 0.0853 | Task 2: 0.1171 | Task 3: 0.2071 | Task 4: 0.0790 | Time: -9.68 seconds
+Epoch 267, Losses: Task 1: 0.0928 | Task 2: 0.0921 | Task 3: 0.1488 | Task 4: 0.1271 | Time: -9.62 seconds
+Epoch 268, Losses: Task 1: 0.0883 | Task 2: 0.1104 | Task 3: 0.1358 | Task 4: 0.0802 | Time: -9.54 seconds
+Epoch 269, Losses: Task 1: 0.0952 | Task 2: 0.1028 | Task 3: 0.1570 | Task 4: 0.0892 | Time: -9.32 seconds
+Epoch 270, Losses: Task 1: 0.0639 | Task 2: 0.0692 | Task 3: 0.0984 | Task 4: 0.0954 | Time: -9.04 seconds
+Epoch 271, Losses: Task 1: 0.0609 | Task 2: 0.0738 | Task 3: 0.1346 | Task 4: 0.0894 | Time: -9.56 seconds
+after_mse_valid_loss tensor(0.1192, device='cuda:1')
+after_mse_valid_loss tensor(0.1143, device='cuda:1')
+after_mse_valid_loss tensor(0.1201, device='cuda:1')
+after_mse_valid_loss tensor(0.1136, device='cuda:1')
+after_mse_valid_loss tensor(0.1191, device='cuda:1')
+after_mse_valid_loss tensor(0.1179, device='cuda:1')
+after_mse_valid_loss tensor(0.1100, device='cuda:1')
+after_mse_valid_loss tensor(0.1159, device='cuda:1')
+after_mse_valid_loss tensor(0.1210, device='cuda:1')
+after_mse_valid_loss tensor(0.1344, device='cuda:1')
+after_mse_valid_loss tensor(0.1217, device='cuda:1')
+after_mse_valid_loss tensor(0.1145, device='cuda:1')
+after_mse_valid_loss tensor(0.1157, device='cuda:1')
+after_mse_valid_loss tensor(0.1216, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11059280832608541
+[1;31mSave Epoch 270 Model[0m
+Epoch 272, Losses: Task 1: 0.0505 | Task 2: 0.0755 | Task 3: 0.1393 | Task 4: 0.0876 | Time: -9.42 seconds
+Epoch 273, Losses: Task 1: 0.0525 | Task 2: 0.1090 | Task 3: 0.1438 | Task 4: 0.1026 | Time: -9.46 seconds
+Epoch 274, Losses: Task 1: 0.0720 | Task 2: 0.0806 | Task 3: 0.1631 | Task 4: 0.1019 | Time: -9.50 seconds
+Epoch 275, Losses: Task 1: 0.1197 | Task 2: 0.1226 | Task 3: 0.1566 | Task 4: 0.1085 | Time: -9.52 seconds
+Epoch 276, Losses: Task 1: 0.0953 | Task 2: 0.0678 | Task 3: 0.1470 | Task 4: 0.0998 | Time: -9.34 seconds
+Epoch 277, Losses: Task 1: 0.0785 | Task 2: 0.1044 | Task 3: 0.1679 | Task 4: 0.0845 | Time: -9.44 seconds
+Epoch 278, Losses: Task 1: 0.1104 | Task 2: 0.0903 | Task 3: 0.0935 | Task 4: 0.1024 | Time: -9.57 seconds
+Epoch 279, Losses: Task 1: 0.0650 | Task 2: 0.1089 | Task 3: 0.1359 | Task 4: 0.0935 | Time: -9.51 seconds
+Epoch 280, Losses: Task 1: 0.0792 | Task 2: 0.0835 | Task 3: 0.1456 | Task 4: 0.1074 | Time: -9.43 seconds
+Epoch 281, Losses: Task 1: 0.0639 | Task 2: 0.1056 | Task 3: 0.1983 | Task 4: 0.0989 | Time: -9.45 seconds
+after_mse_valid_loss tensor(0.1173, device='cuda:1')
+after_mse_valid_loss tensor(0.1215, device='cuda:1')
+after_mse_valid_loss tensor(0.1191, device='cuda:1')
+after_mse_valid_loss tensor(0.1163, device='cuda:1')
+after_mse_valid_loss tensor(0.1137, device='cuda:1')
+after_mse_valid_loss tensor(0.1210, device='cuda:1')
+after_mse_valid_loss tensor(0.1220, device='cuda:1')
+after_mse_valid_loss tensor(0.1212, device='cuda:1')
+after_mse_valid_loss tensor(0.1214, device='cuda:1')
+after_mse_valid_loss tensor(0.1284, device='cuda:1')
+after_mse_valid_loss tensor(0.1204, device='cuda:1')
+after_mse_valid_loss tensor(0.1145, device='cuda:1')
+after_mse_valid_loss tensor(0.1120, device='cuda:1')
+after_mse_valid_loss tensor(0.1232, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.1114713783065478
+it is wait 1
+Epoch 282, Losses: Task 1: 0.0643 | Task 2: 0.0774 | Task 3: 0.1478 | Task 4: 0.1021 | Time: -9.35 seconds
+Epoch 283, Losses: Task 1: 0.0737 | Task 2: 0.0837 | Task 3: 0.1217 | Task 4: 0.1366 | Time: -9.24 seconds
+Epoch 284, Losses: Task 1: 0.0867 | Task 2: 0.0898 | Task 3: 0.1249 | Task 4: 0.1158 | Time: -9.37 seconds
+Epoch 285, Losses: Task 1: 0.0725 | Task 2: 0.1129 | Task 3: 0.1502 | Task 4: 0.1070 | Time: -9.47 seconds
+Epoch 286, Losses: Task 1: 0.1604 | Task 2: 0.0866 | Task 3: 0.1105 | Task 4: 0.1016 | Time: -9.47 seconds
+Epoch 287, Losses: Task 1: 0.0814 | Task 2: 0.1355 | Task 3: 0.1685 | Task 4: 0.1134 | Time: -9.54 seconds
+Epoch 288, Losses: Task 1: 0.0617 | Task 2: 0.1033 | Task 3: 0.1647 | Task 4: 0.1229 | Time: -9.59 seconds
+Epoch 289, Losses: Task 1: 0.0878 | Task 2: 0.1262 | Task 3: 0.1869 | Task 4: 0.0891 | Time: -9.37 seconds
+Epoch 290, Losses: Task 1: 0.0765 | Task 2: 0.0895 | Task 3: 0.1400 | Task 4: 0.1281 | Time: -9.22 seconds
+Epoch 291, Losses: Task 1: 0.0860 | Task 2: 0.0963 | Task 3: 0.1039 | Task 4: 0.1125 | Time: -9.47 seconds
+after_mse_valid_loss tensor(0.1223, device='cuda:1')
+after_mse_valid_loss tensor(0.1149, device='cuda:1')
+after_mse_valid_loss tensor(0.1181, device='cuda:1')
+after_mse_valid_loss tensor(0.1120, device='cuda:1')
+after_mse_valid_loss tensor(0.1257, device='cuda:1')
+after_mse_valid_loss tensor(0.1180, device='cuda:1')
+after_mse_valid_loss tensor(0.1206, device='cuda:1')
+after_mse_valid_loss tensor(0.1205, device='cuda:1')
+after_mse_valid_loss tensor(0.1246, device='cuda:1')
+after_mse_valid_loss tensor(0.1227, device='cuda:1')
+after_mse_valid_loss tensor(0.1174, device='cuda:1')
+after_mse_valid_loss tensor(0.1251, device='cuda:1')
+after_mse_valid_loss tensor(0.1204, device='cuda:1')
+after_mse_valid_loss tensor(0.1139, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11174245029687882
+it is wait 2
+Epoch 292, Losses: Task 1: 0.0773 | Task 2: 0.1510 | Task 3: 0.1899 | Task 4: 0.1298 | Time: -9.64 seconds
+Epoch 293, Losses: Task 1: 0.0717 | Task 2: 0.0945 | Task 3: 0.1257 | Task 4: 0.1043 | Time: -9.88 seconds
+Epoch 294, Losses: Task 1: 0.1009 | Task 2: 0.1196 | Task 3: 0.1605 | Task 4: 0.0891 | Time: -9.60 seconds
+Epoch 295, Losses: Task 1: 0.0892 | Task 2: 0.1113 | Task 3: 0.1338 | Task 4: 0.0879 | Time: -9.56 seconds
+Epoch 296, Losses: Task 1: 0.0705 | Task 2: 0.0998 | Task 3: 0.1065 | Task 4: 0.1152 | Time: -9.53 seconds
+Epoch 297, Losses: Task 1: 0.0697 | Task 2: 0.1106 | Task 3: 0.1882 | Task 4: 0.1081 | Time: -9.39 seconds
+Epoch 298, Losses: Task 1: 0.0687 | Task 2: 0.0740 | Task 3: 0.1450 | Task 4: 0.1201 | Time: -11.49 secondsFAMLSTM 0:  59%|█████▉    | 297/500 [1:08:38<34:24, 10.17s/it]FAMLSTM 0:  59%|█████▉    | 297/500 [1:08:38<34:24, 10.17s/it]FAMLSTM 0:  60%|█████▉    | 298/500 [1:08:52<37:40, 11.19s/it]FAMLSTM 0:  60%|█████▉    | 298/500 [1:08:52<37:40, 11.19s/it]FAMLSTM 0:  60%|█████▉    | 299/500 [1:09:06<40:41, 12.15s/it]FAMLSTM 0:  60%|█████▉    | 299/500 [1:09:06<40:41, 12.15s/it]FAMLSTM 0:  60%|██████    | 300/500 [1:09:23<44:54, 13.47s/it]FAMLSTM 0:  60%|██████    | 300/500 [1:09:23<44:54, 13.47s/it]FAMLSTM 0:  60%|██████    | 301/500 [1:09:40<48:12, 14.53s/it]FAMLSTM 0:  60%|██████    | 301/500 [1:09:40<48:12, 14.53s/it]FAMLSTM 0:  60%|██████    | 302/500 [1:09:54<47:20, 14.34s/it]FAMLSTM 0:  60%|██████    | 302/500 [1:09:54<47:20, 14.34s/it]FAMLSTM 0:  61%|██████    | 303/500 [1:10:07<46:06, 14.04s/it]FAMLSTM 0:  61%|██████    | 303/500 [1:10:07<46:06, 14.04s/it]FAMLSTM 0:  61%|██████    | 304/500 [1:10:22<46:55, 14.36s/it]FAMLSTM 0:  61%|██████    | 304/500 [1:10:22<46:55, 14.36s/it]FAMLSTM 0:  61%|██████    | 305/500 [1:10:36<46:06, 14.19s/it]FAMLSTM 0:  61%|██████    | 305/500 [1:10:36<46:06, 14.19s/it]FAMLSTM 0:  61%|██████    | 306/500 [1:10:50<45:20, 14.02s/it]FAMLSTM 0:  61%|██████    | 306/500 [1:10:50<45:20, 14.02s/it]FAMLSTM 0:  61%|██████▏   | 307/500 [1:11:04<45:01, 14.00s/it]FAMLSTM 0:  61%|██████▏   | 307/500 [1:11:04<45:01, 14.00s/it]FAMLSTM 0:  62%|██████▏   | 308/500 [1:11:18<44:52, 14.02s/it]FAMLSTM 0:  62%|██████▏   | 308/500 [1:11:18<44:52, 14.02s/it]FAMLSTM 0:  62%|██████▏   | 309/500 [1:11:33<46:12, 14.52s/it]FAMLSTM 0:  62%|██████▏   | 309/500 [1:11:33<46:12, 14.52s/it]FAMLSTM 0:  62%|██████▏   | 310/500 [1:12:05<1:02:02, 19.59s/it]FAMLSTM 0:  62%|██████▏   | 310/500 [1:12:05<1:02:02, 19.59s/it]FAMLSTM 0:  62%|██████▏   | 311/500 [1:16:06<4:31:09, 86.08s/it]FAMLSTM 0:  62%|██████▏   | 311/500 [1:16:06<4:31:09, 86.08s/it]FAMLSTM 0:  62%|██████▏   | 312/500 [1:21:16<7:59:59, 153.19s/it]FAMLSTM 0:  62%|██████▏   | 312/500 [1:21:16<7:59:59, 153.19s/it]FAMLSTM 0:  63%|██████▎   | 313/500 [1:23:34<7:42:58, 148.55s/it]FAMLSTM 0:  63%|██████▎   | 313/500 [1:23:34<7:42:58, 148.55s/it]FAMLSTM 0:  63%|██████▎   | 314/500 [1:25:28<7:08:52, 138.35s/it]FAMLSTM 0:  63%|██████▎   | 314/500 [1:25:28<7:08:52, 138.35s/it]FAMLSTM 0:  63%|██████▎   | 315/500 [1:26:43<6:07:47, 119.29s/it]FAMLSTM 0:  63%|██████▎   | 315/500 [1:26:43<6:07:47, 119.29s/it]FAMLSTM 0:  63%|██████▎   | 316/500 [1:27:57<5:23:47, 105.59s/it]FAMLSTM 0:  63%|██████▎   | 316/500 [1:27:57<5:23:47, 105.59s/it]FAMLSTM 0:  63%|██████▎   | 317/500 [1:29:03<4:46:19, 93.88s/it] FAMLSTM 0:  63%|██████▎   | 317/500 [1:29:03<4:46:19, 93.88s/it]FAMLSTM 0:  64%|██████▎   | 318/500 [1:29:59<4:10:01, 82.43s/it]FAMLSTM 0:  64%|██████▎   | 318/500 [1:29:59<4:10:01, 82.43s/it]FAMLSTM 0:  64%|██████▍   | 319/500 [1:30:30<3:22:37, 67.17s/it]FAMLSTM 0:  64%|██████▍   | 319/500 [1:30:30<3:22:37, 67.17s/it]FAMLSTM 0:  64%|██████▍   | 320/500 [1:31:34<3:18:30, 66.17s/it]FAMLSTM 0:  64%|██████▍   | 320/500 [1:31:34<3:18:30, 66.17s/it]FAMLSTM 0:  64%|██████▍   | 321/500 [1:32:18<2:57:11, 59.39s/it]FAMLSTM 0:  64%|██████▍   | 321/500 [1:32:18<2:57:11, 59.39s/it]FAMLSTM 0:  64%|██████▍   | 322/500 [1:32:53<2:34:51, 52.20s/it]FAMLSTM 0:  64%|██████▍   | 322/500 [1:32:53<2:34:51, 52.20s/it]FAMLSTM 0:  65%|██████▍   | 323/500 [1:33:27<2:18:03, 46.80s/it]FAMLSTM 0:  65%|██████▍   | 323/500 [1:33:27<2:18:03, 46.80s/it]FAMLSTM 0:  65%|██████▍   | 324/500 [1:34:03<2:07:17, 43.40s/it]FAMLSTM 0:  65%|██████▍   | 324/500 [1:34:03<2:07:17, 43.40s/it]FAMLSTM 0:  65%|██████▌   | 325/500 [1:34:25<1:48:14, 37.11s/it]FAMLSTM 0:  65%|██████▌   | 325/500 [1:34:25<1:48:14, 37.11s/it]FAMLSTM 0:  65%|██████▌   | 326/500 [1:34:48<1:35:09, 32.81s/it]FAMLSTM 0:  65%|██████▌   | 326/500 [1:34:48<1:35:09, 32.81s/it]FAMLSTM 0:  65%|██████▌   | 327/500 [1:35:15<1:29:44, 31.12s/it]FAMLSTM 0:  65%|██████▌   | 327/500 [1:35:15<1:29:44, 31.12s/it]FAMLSTM 0:  66%|██████▌   | 328/500 [1:35:41<1:24:21, 29.42s/it]FAMLSTM 0:  66%|██████▌   | 328/500 [1:35:41<1:24:21, 29.42s/it]FAMLSTM 0:  66%|██████▌   | 329/500 [1:36:00<1:15:30, 26.49s/it]FAMLSTM 0:  66%|██████▌   | 329/500 [1:36:00<1:15:30, 26.49s/it]FAMLSTM 0:  66%|██████▌   | 330/500 [1:36:36<1:22:23, 29.08s/it]FAMLSTM 0:  66%|██████▌   | 330/500 [1:36:36<1:22:23, 29.08s/it]FAMLSTM 0:  66%|██████▌   | 331/500 [1:36:55<1:13:22, 26.05s/it]FAMLSTM 0:  66%|██████▌   | 331/500 [1:36:55<1:13:22, 26.05s/it]FAMLSTM 0:  66%|██████▋   | 332/500 [1:37:20<1:12:11, 25.78s/it]FAMLSTM 0:  66%|██████▋   | 332/500 [1:37:20<1:12:11, 25.78s/it]FAMLSTM 0:  67%|██████▋   | 333/500 [1:37:39<1:06:07, 23.76s/it]FAMLSTM 0:  67%|██████▋   | 333/500 [1:37:39<1:06:07, 23.76s/it]FAMLSTM 0:  67%|██████▋   | 334/500 [1:37:59<1:02:26, 22.57s/it]FAMLSTM 0:  67%|██████▋   | 334/500 [1:37:59<1:02:26, 22.57s/it]FAMLSTM 0:  67%|██████▋   | 335/500 [1:38:14<56:19, 20.48s/it]  FAMLSTM 0:  67%|██████▋   | 335/500 [1:38:14<56:19, 20.48s/it]FAMLSTM 0:  67%|██████▋   | 336/500 [1:38:27<50:00, 18.29s/it]FAMLSTM 0:  67%|██████▋   | 336/500 [1:38:27<50:00, 18.29s/it]FAMLSTM 0:  67%|██████▋   | 337/500 [1:38:44<48:02, 17.69s/it]FAMLSTM 0:  67%|██████▋   | 337/500 [1:38:44<48:02, 17.69s/it]FAMLSTM 0:  68%|██████▊   | 338/500 [1:38:58<45:01, 16.67s/it]FAMLSTM 0:  68%|██████▊   | 338/500 [1:38:58<45:01, 16.67s/it]FAMLSTM 0:  68%|██████▊   | 339/500 [1:39:17<46:23, 17.29s/it]FAMLSTM 0:  68%|██████▊   | 339/500 [1:39:17<46:23, 17.29s/it]
+Epoch 299, Losses: Task 1: 0.1005 | Task 2: 0.1182 | Task 3: 0.1790 | Task 4: 0.1183 | Time: -13.57 seconds
+Epoch 300, Losses: Task 1: 0.0831 | Task 2: 0.1636 | Task 3: 0.1266 | Task 4: 0.1152 | Time: -14.38 seconds
+Epoch 301, Losses: Task 1: 0.0892 | Task 2: 0.1017 | Task 3: 0.1929 | Task 4: 0.0908 | Time: -14.44 seconds
+after_mse_valid_loss tensor(0.1216, device='cuda:1')
+after_mse_valid_loss tensor(0.1121, device='cuda:1')
+after_mse_valid_loss tensor(0.1201, device='cuda:1')
+after_mse_valid_loss tensor(0.1191, device='cuda:1')
+after_mse_valid_loss tensor(0.1158, device='cuda:1')
+after_mse_valid_loss tensor(0.1214, device='cuda:1')
+after_mse_valid_loss tensor(0.1146, device='cuda:1')
+after_mse_valid_loss tensor(0.1211, device='cuda:1')
+after_mse_valid_loss tensor(0.1161, device='cuda:1')
+after_mse_valid_loss tensor(0.1276, device='cuda:1')
+after_mse_valid_loss tensor(0.1242, device='cuda:1')
+after_mse_valid_loss tensor(0.1141, device='cuda:1')
+after_mse_valid_loss tensor(0.1112, device='cuda:1')
+after_mse_valid_loss tensor(0.1229, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11079862068096796
+it is wait 3
+Epoch 302, Losses: Task 1: 0.0918 | Task 2: 0.0629 | Task 3: 0.0988 | Task 4: 0.0957 | Time: -17.01 seconds
+Epoch 303, Losses: Task 1: 0.0999 | Task 2: 0.1210 | Task 3: 0.1670 | Task 4: 0.0894 | Time: -13.90 seconds
+Epoch 304, Losses: Task 1: 0.0903 | Task 2: 0.1006 | Task 3: 0.1472 | Task 4: 0.1196 | Time: -13.34 seconds
+Epoch 305, Losses: Task 1: 0.0737 | Task 2: 0.0936 | Task 3: 0.1434 | Task 4: 0.1073 | Time: -15.11 seconds
+Epoch 306, Losses: Task 1: 0.0775 | Task 2: 0.0982 | Task 3: 0.1980 | Task 4: 0.0945 | Time: -13.77 seconds
+Epoch 307, Losses: Task 1: 0.1582 | Task 2: 0.1033 | Task 3: 0.1399 | Task 4: 0.0992 | Time: -13.64 seconds
+Epoch 308, Losses: Task 1: 0.1237 | Task 2: 0.1268 | Task 3: 0.1490 | Task 4: 0.1072 | Time: -13.94 seconds
+Epoch 309, Losses: Task 1: 0.0765 | Task 2: 0.0883 | Task 3: 0.1555 | Task 4: 0.1190 | Time: -14.08 seconds
+Epoch 310, Losses: Task 1: 0.0686 | Task 2: 0.1499 | Task 3: 0.2197 | Task 4: 0.1137 | Time: -15.67 seconds
+Epoch 311, Losses: Task 1: 0.0758 | Task 2: 0.0891 | Task 3: 0.1472 | Task 4: 0.1033 | Time: -29.41 seconds
+after_mse_valid_loss tensor(0.1162, device='cuda:1')
+after_mse_valid_loss tensor(0.1157, device='cuda:1')
+after_mse_valid_loss tensor(0.1165, device='cuda:1')
+after_mse_valid_loss tensor(0.1193, device='cuda:1')
+after_mse_valid_loss tensor(0.1283, device='cuda:1')
+after_mse_valid_loss tensor(0.1196, device='cuda:1')
+after_mse_valid_loss tensor(0.1237, device='cuda:1')
+after_mse_valid_loss tensor(0.1190, device='cuda:1')
+after_mse_valid_loss tensor(0.1287, device='cuda:1')
+after_mse_valid_loss tensor(0.1150, device='cuda:1')
+after_mse_valid_loss tensor(0.1205, device='cuda:1')
+after_mse_valid_loss tensor(0.1210, device='cuda:1')
+after_mse_valid_loss tensor(0.1197, device='cuda:1')
+after_mse_valid_loss tensor(0.1248, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11253603398799897
+it is wait 4
+Epoch 312, Losses: Task 1: 0.1302 | Task 2: 0.1122 | Task 3: 0.0996 | Task 4: 0.1134 | Time: -241.23 seconds
+Epoch 313, Losses: Task 1: 0.0773 | Task 2: 0.1117 | Task 3: 0.1735 | Task 4: 0.1048 | Time: -309.77 seconds
+Epoch 314, Losses: Task 1: 0.1743 | Task 2: 0.1508 | Task 3: 0.1405 | Task 4: 0.0978 | Time: -137.71 seconds
+Epoch 315, Losses: Task 1: 0.0551 | Task 2: 0.0769 | Task 3: 0.1298 | Task 4: 0.1236 | Time: -114.56 seconds
+Epoch 316, Losses: Task 1: 0.0749 | Task 2: 0.1184 | Task 3: 0.1384 | Task 4: 0.0966 | Time: -74.81 seconds
+Epoch 317, Losses: Task 1: 0.1282 | Task 2: 0.1117 | Task 3: 0.1938 | Task 4: 0.0994 | Time: -73.62 seconds
+Epoch 318, Losses: Task 1: 0.0676 | Task 2: 0.0642 | Task 3: 0.1127 | Task 4: 0.1200 | Time: -66.56 seconds
+Epoch 319, Losses: Task 1: 0.0831 | Task 2: 0.1040 | Task 3: 0.1419 | Task 4: 0.1072 | Time: -55.71 seconds
+Epoch 320, Losses: Task 1: 0.0744 | Task 2: 0.0884 | Task 3: 0.1346 | Task 4: 0.1413 | Time: -31.56 seconds
+Epoch 321, Losses: Task 1: 0.1460 | Task 2: 0.0643 | Task 3: 0.1344 | Task 4: 0.0939 | Time: -44.16 seconds
+after_mse_valid_loss tensor(0.1117, device='cuda:1')
+after_mse_valid_loss tensor(0.1137, device='cuda:1')
+after_mse_valid_loss tensor(0.1146, device='cuda:1')
+after_mse_valid_loss tensor(0.1244, device='cuda:1')
+after_mse_valid_loss tensor(0.1187, device='cuda:1')
+after_mse_valid_loss tensor(0.1186, device='cuda:1')
+after_mse_valid_loss tensor(0.1157, device='cuda:1')
+after_mse_valid_loss tensor(0.1165, device='cuda:1')
+after_mse_valid_loss tensor(0.1164, device='cuda:1')
+after_mse_valid_loss tensor(0.1194, device='cuda:1')
+after_mse_valid_loss tensor(0.1156, device='cuda:1')
+after_mse_valid_loss tensor(0.1107, device='cuda:1')
+after_mse_valid_loss tensor(0.1219, device='cuda:1')
+after_mse_valid_loss tensor(0.1141, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10879431714614232
+[1;31mSave Epoch 320 Model[0m
+Epoch 322, Losses: Task 1: 0.0391 | Task 2: 0.0574 | Task 3: 0.1703 | Task 4: 0.0859 | Time: -43.58 seconds
+Epoch 323, Losses: Task 1: 0.0905 | Task 2: 0.1806 | Task 3: 0.1470 | Task 4: 0.1069 | Time: -35.41 seconds
+Epoch 324, Losses: Task 1: 0.0815 | Task 2: 0.0734 | Task 3: 0.1324 | Task 4: 0.1062 | Time: -34.20 seconds
+Epoch 325, Losses: Task 1: 0.0719 | Task 2: 0.0778 | Task 3: 0.1903 | Task 4: 0.1171 | Time: -35.46 seconds
+Epoch 326, Losses: Task 1: 0.1001 | Task 2: 0.1251 | Task 3: 0.1368 | Task 4: 0.1192 | Time: -22.45 seconds
+Epoch 327, Losses: Task 1: 0.0836 | Task 2: 0.1192 | Task 3: 0.1820 | Task 4: 0.0852 | Time: -22.78 seconds
+Epoch 328, Losses: Task 1: 0.0673 | Task 2: 0.0727 | Task 3: 0.1482 | Task 4: 0.0829 | Time: -27.18 seconds
+Epoch 329, Losses: Task 1: 0.0728 | Task 2: 0.0756 | Task 3: 0.1362 | Task 4: 0.0930 | Time: -25.46 seconds
+Epoch 330, Losses: Task 1: 0.1598 | Task 2: 0.1018 | Task 3: 0.1399 | Task 4: 0.1076 | Time: -19.66 seconds
+Epoch 331, Losses: Task 1: 0.0770 | Task 2: 0.0997 | Task 3: 0.1351 | Task 4: 0.0996 | Time: -23.41 seconds
+after_mse_valid_loss tensor(0.1178, device='cuda:1')
+after_mse_valid_loss tensor(0.1130, device='cuda:1')
+after_mse_valid_loss tensor(0.1135, device='cuda:1')
+after_mse_valid_loss tensor(0.1158, device='cuda:1')
+after_mse_valid_loss tensor(0.1178, device='cuda:1')
+after_mse_valid_loss tensor(0.1116, device='cuda:1')
+after_mse_valid_loss tensor(0.1144, device='cuda:1')
+after_mse_valid_loss tensor(0.1231, device='cuda:1')
+after_mse_valid_loss tensor(0.1234, device='cuda:1')
+after_mse_valid_loss tensor(0.1149, device='cuda:1')
+after_mse_valid_loss tensor(0.1176, device='cuda:1')
+after_mse_valid_loss tensor(0.1142, device='cuda:1')
+after_mse_valid_loss tensor(0.1162, device='cuda:1')
+after_mse_valid_loss tensor(0.1163, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10862352252006531
+[1;31mSave Epoch 330 Model[0m
+Epoch 332, Losses: Task 1: 0.0645 | Task 2: 0.0692 | Task 3: 0.1265 | Task 4: 0.0896 | Time: -18.98 seconds
+Epoch 333, Losses: Task 1: 0.0605 | Task 2: 0.0978 | Task 3: 0.1638 | Task 4: 0.0931 | Time: -25.16 seconds
+Epoch 334, Losses: Task 1: 0.0779 | Task 2: 0.1558 | Task 3: 0.1258 | Task 4: 0.0948 | Time: -19.04 seconds
+Epoch 335, Losses: Task 1: 0.0903 | Task 2: 0.1061 | Task 3: 0.1067 | Task 4: 0.1161 | Time: -19.80 seconds
+Epoch 336, Losses: Task 1: 0.0616 | Task 2: 0.0752 | Task 3: 0.1119 | Task 4: 0.1139 | Time: -15.61 seconds
+Epoch 337, Losses: Task 1: 0.0631 | Task 2: 0.0704 | Task 3: 0.1214 | Task 4: 0.1208 | Time: -13.19 seconds
+Epoch 338, Losses: Task 1: 0.0783 | Task 2: 0.1875 | Task 3: 0.2025 | Task 4: 0.0862 | Time: -16.26 seconds
+Epoch 339, Losses: Task 1: 0.0834 | Task 2: 0.0795 | Task 3: 0.1155 | Task 4: 0.0897 | Time: -14.32 seconds
+Epoch 340, Losses: Task 1: 0.0702 | Task 2: 0.0679 | Task 3: 0.1259 | Task 4: 0.1177 | Time: -18.71 seconds
+Epoch 341, Losses: Task 1: 0.0894 | Task 2: 0.1458 | Task 3: 0.1591 | Task 4: 0.1177 | Time: -16.87 seconds
+after_mse_valid_loss tensor(0.1108, device='cuda:1')FAMLSTM 0:  68%|██████▊   | 340/500 [1:39:37<48:11, 18.07s/it]FAMLSTM 0:  68%|██████▊   | 340/500 [1:39:37<48:11, 18.07s/it]FAMLSTM 0:  68%|██████▊   | 341/500 [1:39:50<44:12, 16.68s/it]FAMLSTM 0:  68%|██████▊   | 341/500 [1:39:50<44:12, 16.68s/it]FAMLSTM 0:  68%|██████▊   | 342/500 [1:40:09<45:25, 17.25s/it]FAMLSTM 0:  68%|██████▊   | 342/500 [1:40:09<45:25, 17.25s/it]FAMLSTM 0:  69%|██████▊   | 343/500 [1:40:24<43:33, 16.65s/it]FAMLSTM 0:  69%|██████▊   | 343/500 [1:40:24<43:33, 16.65s/it]FAMLSTM 0:  69%|██████▉   | 344/500 [1:40:39<42:09, 16.21s/it]FAMLSTM 0:  69%|██████▉   | 344/500 [1:40:39<42:09, 16.21s/it]FAMLSTM 0:  69%|██████▉   | 345/500 [1:40:53<40:17, 15.60s/it]FAMLSTM 0:  69%|██████▉   | 345/500 [1:40:53<40:17, 15.60s/it]FAMLSTM 0:  69%|██████▉   | 346/500 [1:41:07<39:00, 15.20s/it]FAMLSTM 0:  69%|██████▉   | 346/500 [1:41:07<39:00, 15.20s/it]FAMLSTM 0:  69%|██████▉   | 347/500 [1:41:24<39:59, 15.68s/it]FAMLSTM 0:  69%|██████▉   | 347/500 [1:41:24<39:59, 15.68s/it]FAMLSTM 0:  70%|██████▉   | 348/500 [1:41:38<38:22, 15.15s/it]FAMLSTM 0:  70%|██████▉   | 348/500 [1:41:38<38:22, 15.15s/it]FAMLSTM 0:  70%|██████▉   | 349/500 [1:41:52<37:25, 14.87s/it]FAMLSTM 0:  70%|██████▉   | 349/500 [1:41:52<37:25, 14.87s/it]FAMLSTM 0:  70%|███████   | 350/500 [1:42:20<46:50, 18.74s/it]FAMLSTM 0:  70%|███████   | 350/500 [1:42:20<46:50, 18.74s/it]FAMLSTM 0:  70%|███████   | 351/500 [1:42:34<43:16, 17.43s/it]FAMLSTM 0:  70%|███████   | 351/500 [1:42:34<43:16, 17.43s/it]FAMLSTM 0:  70%|███████   | 352/500 [1:42:47<39:32, 16.03s/it]FAMLSTM 0:  70%|███████   | 352/500 [1:42:47<39:32, 16.03s/it]FAMLSTM 0:  71%|███████   | 353/500 [1:43:05<40:50, 16.67s/it]FAMLSTM 0:  71%|███████   | 353/500 [1:43:05<40:50, 16.67s/it]FAMLSTM 0:  71%|███████   | 354/500 [1:43:23<41:21, 17.00s/it]FAMLSTM 0:  71%|███████   | 354/500 [1:43:23<41:21, 17.00s/it]FAMLSTM 0:  71%|███████   | 355/500 [1:43:36<38:10, 15.79s/it]FAMLSTM 0:  71%|███████   | 355/500 [1:43:36<38:10, 15.79s/it]FAMLSTM 0:  71%|███████   | 356/500 [1:43:49<35:55, 14.97s/it]FAMLSTM 0:  71%|███████   | 356/500 [1:43:49<35:55, 14.97s/it]FAMLSTM 0:  71%|███████▏  | 357/500 [1:44:07<38:02, 15.96s/it]FAMLSTM 0:  71%|███████▏  | 357/500 [1:44:07<38:02, 15.96s/it]FAMLSTM 0:  72%|███████▏  | 358/500 [1:44:23<37:20, 15.78s/it]FAMLSTM 0:  72%|███████▏  | 358/500 [1:44:23<37:20, 15.78s/it]FAMLSTM 0:  72%|███████▏  | 359/500 [1:44:35<34:23, 14.63s/it]FAMLSTM 0:  72%|███████▏  | 359/500 [1:44:35<34:23, 14.63s/it]FAMLSTM 0:  72%|███████▏  | 360/500 [1:44:52<35:48, 15.35s/it]FAMLSTM 0:  72%|███████▏  | 360/500 [1:44:52<35:48, 15.35s/it]FAMLSTM 0:  72%|███████▏  | 361/500 [1:45:06<35:03, 15.13s/it]FAMLSTM 0:  72%|███████▏  | 361/500 [1:45:06<35:03, 15.13s/it]FAMLSTM 0:  72%|███████▏  | 362/500 [1:45:23<35:41, 15.52s/it]FAMLSTM 0:  72%|███████▏  | 362/500 [1:45:23<35:41, 15.52s/it]FAMLSTM 0:  73%|███████▎  | 363/500 [1:45:34<32:42, 14.32s/it]FAMLSTM 0:  73%|███████▎  | 363/500 [1:45:34<32:42, 14.32s/it]FAMLSTM 0:  73%|███████▎  | 364/500 [1:45:45<29:45, 13.13s/it]FAMLSTM 0:  73%|███████▎  | 364/500 [1:45:45<29:45, 13.13s/it]FAMLSTM 0:  73%|███████▎  | 365/500 [1:45:59<30:03, 13.36s/it]FAMLSTM 0:  73%|███████▎  | 365/500 [1:45:59<30:03, 13.36s/it]FAMLSTM 0:  73%|███████▎  | 366/500 [1:46:14<31:08, 13.94s/it]FAMLSTM 0:  73%|███████▎  | 366/500 [1:46:14<31:08, 13.94s/it]FAMLSTM 0:  73%|███████▎  | 367/500 [1:46:24<28:33, 12.88s/it]FAMLSTM 0:  73%|███████▎  | 367/500 [1:46:24<28:33, 12.88s/it]FAMLSTM 0:  74%|███████▎  | 368/500 [1:46:36<27:28, 12.49s/it]FAMLSTM 0:  74%|███████▎  | 368/500 [1:46:36<27:28, 12.49s/it]FAMLSTM 0:  74%|███████▍  | 369/500 [1:46:48<27:13, 12.47s/it]FAMLSTM 0:  74%|███████▍  | 369/500 [1:46:48<27:13, 12.47s/it]FAMLSTM 0:  74%|███████▍  | 370/500 [1:47:01<26:55, 12.43s/it]FAMLSTM 0:  74%|███████▍  | 370/500 [1:47:01<26:55, 12.43s/it]FAMLSTM 0:  74%|███████▍  | 371/500 [1:47:12<26:13, 12.20s/it]FAMLSTM 0:  74%|███████▍  | 371/500 [1:47:12<26:13, 12.20s/it]FAMLSTM 0:  74%|███████▍  | 372/500 [1:47:23<24:48, 11.63s/it]FAMLSTM 0:  74%|███████▍  | 372/500 [1:47:23<24:48, 11.63s/it]FAMLSTM 0:  75%|███████▍  | 373/500 [1:47:33<23:58, 11.33s/it]FAMLSTM 0:  75%|███████▍  | 373/500 [1:47:33<23:58, 11.33s/it]FAMLSTM 0:  75%|███████▍  | 374/500 [1:47:44<23:11, 11.05s/it]FAMLSTM 0:  75%|███████▍  | 374/500 [1:47:44<23:11, 11.05s/it]FAMLSTM 0:  75%|███████▌  | 375/500 [1:47:55<23:06, 11.09s/it]FAMLSTM 0:  75%|███████▌  | 375/500 [1:47:55<23:06, 11.09s/it]FAMLSTM 0:  75%|███████▌  | 376/500 [1:48:06<22:59, 11.13s/it]FAMLSTM 0:  75%|███████▌  | 376/500 [1:48:06<22:59, 11.13s/it]FAMLSTM 0:  75%|███████▌  | 377/500 [1:48:17<22:47, 11.12s/it]FAMLSTM 0:  75%|███████▌  | 377/500 [1:48:17<22:47, 11.12s/it]FAMLSTM 0:  76%|███████▌  | 378/500 [1:48:27<21:38, 10.65s/it]FAMLSTM 0:  76%|███████▌  | 378/500 [1:48:27<21:38, 10.65s/it]FAMLSTM 0:  76%|███████▌  | 379/500 [1:48:37<21:22, 10.60s/it]FAMLSTM 0:  76%|███████▌  | 379/500 [1:48:37<21:22, 10.60s/it]
+after_mse_valid_loss tensor(0.1132, device='cuda:1')
+after_mse_valid_loss tensor(0.1140, device='cuda:1')
+after_mse_valid_loss tensor(0.1221, device='cuda:1')
+after_mse_valid_loss tensor(0.1220, device='cuda:1')
+after_mse_valid_loss tensor(0.1185, device='cuda:1')
+after_mse_valid_loss tensor(0.1217, device='cuda:1')
+after_mse_valid_loss tensor(0.1131, device='cuda:1')
+after_mse_valid_loss tensor(0.1268, device='cuda:1')
+after_mse_valid_loss tensor(0.1158, device='cuda:1')
+after_mse_valid_loss tensor(0.1168, device='cuda:1')
+after_mse_valid_loss tensor(0.1189, device='cuda:1')
+after_mse_valid_loss tensor(0.1116, device='cuda:1')
+after_mse_valid_loss tensor(0.1221, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10983743617932001
+it is wait 1
+Epoch 342, Losses: Task 1: 0.1608 | Task 2: 0.1214 | Task 3: 0.1308 | Task 4: 0.1046 | Time: -13.43 seconds
+Epoch 343, Losses: Task 1: 0.0816 | Task 2: 0.0878 | Task 3: 0.1494 | Task 4: 0.1028 | Time: -18.57 seconds
+Epoch 344, Losses: Task 1: 0.0775 | Task 2: 0.0730 | Task 3: 0.1678 | Task 4: 0.1203 | Time: -15.24 seconds
+Epoch 345, Losses: Task 1: 0.0968 | Task 2: 0.1061 | Task 3: 0.1291 | Task 4: 0.1026 | Time: -15.19 seconds
+Epoch 346, Losses: Task 1: 0.0593 | Task 2: 0.0909 | Task 3: 0.0924 | Task 4: 0.1014 | Time: -14.16 seconds
+Epoch 347, Losses: Task 1: 0.1009 | Task 2: 0.1371 | Task 3: 0.1567 | Task 4: 0.1004 | Time: -14.27 seconds
+Epoch 348, Losses: Task 1: 0.0820 | Task 2: 0.0754 | Task 3: 0.1445 | Task 4: 0.1386 | Time: -16.81 seconds
+Epoch 349, Losses: Task 1: 0.1076 | Task 2: 0.0922 | Task 3: 0.1267 | Task 4: 0.0921 | Time: -13.91 seconds
+Epoch 350, Losses: Task 1: 0.0952 | Task 2: 0.1061 | Task 3: 0.1325 | Task 4: 0.0959 | Time: -14.21 seconds
+Epoch 351, Losses: Task 1: 0.0965 | Task 2: 0.0828 | Task 3: 0.1355 | Task 4: 0.1085 | Time: -21.54 seconds
+after_mse_valid_loss tensor(0.1139, device='cuda:1')
+after_mse_valid_loss tensor(0.1235, device='cuda:1')
+after_mse_valid_loss tensor(0.1253, device='cuda:1')
+after_mse_valid_loss tensor(0.1188, device='cuda:1')
+after_mse_valid_loss tensor(0.1160, device='cuda:1')
+after_mse_valid_loss tensor(0.1087, device='cuda:1')
+after_mse_valid_loss tensor(0.1206, device='cuda:1')
+after_mse_valid_loss tensor(0.1224, device='cuda:1')
+after_mse_valid_loss tensor(0.1270, device='cuda:1')
+after_mse_valid_loss tensor(0.1176, device='cuda:1')
+after_mse_valid_loss tensor(0.1212, device='cuda:1')
+after_mse_valid_loss tensor(0.1246, device='cuda:1')
+after_mse_valid_loss tensor(0.1157, device='cuda:1')
+after_mse_valid_loss tensor(0.1192, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11163099507490794
+it is wait 2
+Epoch 352, Losses: Task 1: 0.0729 | Task 2: 0.0893 | Task 3: 0.1375 | Task 4: 0.1155 | Time: -14.37 seconds
+Epoch 353, Losses: Task 1: 0.0898 | Task 2: 0.1032 | Task 3: 0.1212 | Task 4: 0.0987 | Time: -12.76 seconds
+Epoch 354, Losses: Task 1: 0.0704 | Task 2: 0.0935 | Task 3: 0.1404 | Task 4: 0.1150 | Time: -18.16 seconds
+Epoch 355, Losses: Task 1: 0.0978 | Task 2: 0.1004 | Task 3: 0.1338 | Task 4: 0.0882 | Time: -17.76 seconds
+Epoch 356, Losses: Task 1: 0.0761 | Task 2: 0.0829 | Task 3: 0.1334 | Task 4: 0.0900 | Time: -12.99 seconds
+Epoch 357, Losses: Task 1: 0.0927 | Task 2: 0.0858 | Task 3: 0.1337 | Task 4: 0.1244 | Time: -13.04 seconds
+Epoch 358, Losses: Task 1: 0.0746 | Task 2: 0.1016 | Task 3: 0.1359 | Task 4: 0.0829 | Time: -18.28 seconds
+Epoch 359, Losses: Task 1: 0.0888 | Task 2: 0.1452 | Task 3: 0.1122 | Task 4: 0.1095 | Time: -15.35 seconds
+Epoch 360, Losses: Task 1: 0.0702 | Task 2: 0.1183 | Task 3: 0.1459 | Task 4: 0.1128 | Time: -11.97 seconds
+Epoch 361, Losses: Task 1: 0.0759 | Task 2: 0.0809 | Task 3: 0.1552 | Task 4: 0.0938 | Time: -14.60 seconds
+after_mse_valid_loss tensor(0.1078, device='cuda:1')
+after_mse_valid_loss tensor(0.1193, device='cuda:1')
+after_mse_valid_loss tensor(0.1140, device='cuda:1')
+after_mse_valid_loss tensor(0.1131, device='cuda:1')
+after_mse_valid_loss tensor(0.1181, device='cuda:1')
+after_mse_valid_loss tensor(0.1174, device='cuda:1')
+after_mse_valid_loss tensor(0.1117, device='cuda:1')
+after_mse_valid_loss tensor(0.1125, device='cuda:1')
+after_mse_valid_loss tensor(0.1217, device='cuda:1')
+after_mse_valid_loss tensor(0.1195, device='cuda:1')
+after_mse_valid_loss tensor(0.1151, device='cuda:1')
+after_mse_valid_loss tensor(0.1149, device='cuda:1')
+after_mse_valid_loss tensor(0.1133, device='cuda:1')
+after_mse_valid_loss tensor(0.1209, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10795044799645742
+[1;31mSave Epoch 360 Model[0m
+Epoch 362, Losses: Task 1: 0.0812 | Task 2: 0.1099 | Task 3: 0.1349 | Task 4: 0.1116 | Time: -14.64 seconds
+Epoch 363, Losses: Task 1: 0.1581 | Task 2: 0.0902 | Task 3: 0.0957 | Task 4: 0.1141 | Time: -16.41 seconds
+Epoch 364, Losses: Task 1: 0.0750 | Task 2: 0.1696 | Task 3: 0.1183 | Task 4: 0.1061 | Time: -11.54 seconds
+Epoch 365, Losses: Task 1: 0.0800 | Task 2: 0.1056 | Task 3: 0.1150 | Task 4: 0.1317 | Time: -10.34 seconds
+Epoch 366, Losses: Task 1: 0.0803 | Task 2: 0.0723 | Task 3: 0.1295 | Task 4: 0.0731 | Time: -13.91 seconds
+Epoch 367, Losses: Task 1: 0.0786 | Task 2: 0.1190 | Task 3: 0.1751 | Task 4: 0.1124 | Time: -15.29 seconds
+Epoch 368, Losses: Task 1: 0.1646 | Task 2: 0.1184 | Task 3: 0.1359 | Task 4: 0.0854 | Time: -10.41 seconds
+Epoch 369, Losses: Task 1: 0.0688 | Task 2: 0.0769 | Task 3: 0.1192 | Task 4: 0.0886 | Time: -11.57 seconds
+Epoch 370, Losses: Task 1: 0.0641 | Task 2: 0.1682 | Task 3: 0.1464 | Task 4: 0.0960 | Time: -12.44 seconds
+Epoch 371, Losses: Task 1: 0.0588 | Task 2: 0.0734 | Task 3: 0.1766 | Task 4: 0.0902 | Time: -10.05 seconds
+after_mse_valid_loss tensor(0.1168, device='cuda:1')
+after_mse_valid_loss tensor(0.1089, device='cuda:1')
+after_mse_valid_loss tensor(0.1183, device='cuda:1')
+after_mse_valid_loss tensor(0.1212, device='cuda:1')
+after_mse_valid_loss tensor(0.1179, device='cuda:1')
+after_mse_valid_loss tensor(0.1145, device='cuda:1')
+after_mse_valid_loss tensor(0.1206, device='cuda:1')
+after_mse_valid_loss tensor(0.1183, device='cuda:1')
+after_mse_valid_loss tensor(0.1212, device='cuda:1')
+after_mse_valid_loss tensor(0.1113, device='cuda:1')
+after_mse_valid_loss tensor(0.1158, device='cuda:1')
+after_mse_valid_loss tensor(0.1031, device='cuda:1')
+after_mse_valid_loss tensor(0.1174, device='cuda:1')
+after_mse_valid_loss tensor(0.1213, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10843405226866404
+it is wait 1
+Epoch 372, Losses: Task 1: 0.0749 | Task 2: 0.0913 | Task 3: 0.1419 | Task 4: 0.1163 | Time: -11.65 seconds
+Epoch 373, Losses: Task 1: 0.1077 | Task 2: 0.0970 | Task 3: 0.1049 | Task 4: 0.1149 | Time: -10.32 seconds
+Epoch 374, Losses: Task 1: 0.1135 | Task 2: 0.1155 | Task 3: 0.1459 | Task 4: 0.0973 | Time: -10.63 seconds
+Epoch 375, Losses: Task 1: 0.0905 | Task 2: 0.0956 | Task 3: 0.1644 | Task 4: 0.0902 | Time: -10.38 seconds
+Epoch 376, Losses: Task 1: 0.0688 | Task 2: 0.1447 | Task 3: 0.1159 | Task 4: 0.1195 | Time: -11.20 seconds
+Epoch 377, Losses: Task 1: 0.0919 | Task 2: 0.1044 | Task 3: 0.1134 | Task 4: 0.1137 | Time: -11.21 seconds
+Epoch 378, Losses: Task 1: 0.0871 | Task 2: 0.0876 | Task 3: 0.1216 | Task 4: 0.1444 | Time: -11.09 seconds
+Epoch 379, Losses: Task 1: 0.0603 | Task 2: 0.0806 | Task 3: 0.1482 | Task 4: 0.1036 | Time: -9.55 seconds
+Epoch 380, Losses: Task 1: 0.0914 | Task 2: 0.0748 | Task 3: 0.0966 | Task 4: 0.1387 | Time: -10.49 seconds
+Epoch 381, Losses: Task 1: 0.0756 | Task 2: 0.1218 | Task 3: 0.1308 | Task 4: 0.0851 | Time: -11.16 seconds
+after_mse_valid_loss tensor(0.1171, device='cuda:1')
+after_mse_valid_loss tensor(0.1231, device='cuda:1')
+after_mse_valid_loss tensor(0.1183, device='cuda:1')
+after_mse_valid_loss tensor(0.1195, device='cuda:1')
+after_mse_valid_loss tensor(0.1140, device='cuda:1')
+after_mse_valid_loss tensor(0.1222, device='cuda:1')
+after_mse_valid_loss tensor(0.1098, device='cuda:1')
+after_mse_valid_loss tensor(0.1147, device='cuda:1')
+after_mse_valid_lossFAMLSTM 0:  76%|███████▌  | 380/500 [1:48:50<22:35, 11.29s/it]FAMLSTM 0:  76%|███████▌  | 380/500 [1:48:50<22:35, 11.29s/it]FAMLSTM 0:  76%|███████▌  | 381/500 [1:49:00<21:50, 11.01s/it]FAMLSTM 0:  76%|███████▌  | 381/500 [1:49:00<21:50, 11.01s/it]FAMLSTM 0:  76%|███████▋  | 382/500 [1:49:11<21:27, 10.91s/it]FAMLSTM 0:  76%|███████▋  | 382/500 [1:49:11<21:27, 10.91s/it]FAMLSTM 0:  77%|███████▋  | 383/500 [1:49:26<23:45, 12.19s/it]FAMLSTM 0:  77%|███████▋  | 383/500 [1:49:26<23:45, 12.19s/it]FAMLSTM 0:  77%|███████▋  | 384/500 [1:49:41<24:55, 12.89s/it]FAMLSTM 0:  77%|███████▋  | 384/500 [1:49:41<24:55, 12.89s/it]FAMLSTM 0:  77%|███████▋  | 385/500 [1:49:51<22:56, 11.97s/it]FAMLSTM 0:  77%|███████▋  | 385/500 [1:49:51<22:56, 11.97s/it]FAMLSTM 0:  77%|███████▋  | 386/500 [1:50:02<22:13, 11.70s/it]FAMLSTM 0:  77%|███████▋  | 386/500 [1:50:02<22:13, 11.70s/it]FAMLSTM 0:  77%|███████▋  | 387/500 [1:50:15<23:00, 12.22s/it]FAMLSTM 0:  77%|███████▋  | 387/500 [1:50:15<23:00, 12.22s/it]FAMLSTM 0:  78%|███████▊  | 388/500 [1:50:25<21:31, 11.53s/it]FAMLSTM 0:  78%|███████▊  | 388/500 [1:50:25<21:31, 11.53s/it]FAMLSTM 0:  78%|███████▊  | 389/500 [1:50:36<21:14, 11.48s/it]FAMLSTM 0:  78%|███████▊  | 389/500 [1:50:36<21:14, 11.48s/it]FAMLSTM 0:  78%|███████▊  | 390/500 [1:50:48<21:12, 11.57s/it]FAMLSTM 0:  78%|███████▊  | 390/500 [1:50:48<21:12, 11.57s/it]FAMLSTM 0:  78%|███████▊  | 391/500 [1:50:58<19:48, 10.90s/it]FAMLSTM 0:  78%|███████▊  | 391/500 [1:50:58<19:48, 10.90s/it]FAMLSTM 0:  78%|███████▊  | 392/500 [1:51:07<18:46, 10.43s/it]FAMLSTM 0:  78%|███████▊  | 392/500 [1:51:07<18:46, 10.43s/it]FAMLSTM 0:  79%|███████▊  | 393/500 [1:51:17<18:21, 10.30s/it]FAMLSTM 0:  79%|███████▊  | 393/500 [1:51:17<18:21, 10.30s/it]FAMLSTM 0:  79%|███████▉  | 394/500 [1:51:27<18:00, 10.19s/it]FAMLSTM 0:  79%|███████▉  | 394/500 [1:51:27<18:00, 10.19s/it]FAMLSTM 0:  79%|███████▉  | 395/500 [1:51:37<17:35, 10.05s/it]FAMLSTM 0:  79%|███████▉  | 395/500 [1:51:37<17:35, 10.05s/it]FAMLSTM 0:  79%|███████▉  | 396/500 [1:51:47<17:44, 10.23s/it]FAMLSTM 0:  79%|███████▉  | 396/500 [1:51:47<17:44, 10.23s/it]FAMLSTM 0:  79%|███████▉  | 397/500 [1:52:00<18:49, 10.97s/it]FAMLSTM 0:  79%|███████▉  | 397/500 [1:52:00<18:49, 10.97s/it]FAMLSTM 0:  80%|███████▉  | 398/500 [1:52:10<18:17, 10.76s/it]FAMLSTM 0:  80%|███████▉  | 398/500 [1:52:10<18:17, 10.76s/it]FAMLSTM 0:  80%|███████▉  | 399/500 [1:52:21<17:58, 10.67s/it]FAMLSTM 0:  80%|███████▉  | 399/500 [1:52:21<17:58, 10.67s/it]FAMLSTM 0:  80%|████████  | 400/500 [1:52:33<18:28, 11.09s/it]FAMLSTM 0:  80%|████████  | 400/500 [1:52:33<18:28, 11.09s/it]FAMLSTM 0:  80%|████████  | 401/500 [1:52:43<17:41, 10.72s/it]FAMLSTM 0:  80%|████████  | 401/500 [1:52:43<17:41, 10.72s/it]FAMLSTM 0:  80%|████████  | 402/500 [1:52:53<17:11, 10.53s/it]FAMLSTM 0:  80%|████████  | 402/500 [1:52:53<17:11, 10.53s/it]FAMLSTM 0:  81%|████████  | 403/500 [1:53:02<16:23, 10.14s/it]FAMLSTM 0:  81%|████████  | 403/500 [1:53:02<16:23, 10.14s/it]FAMLSTM 0:  81%|████████  | 404/500 [1:53:11<15:56,  9.97s/it]FAMLSTM 0:  81%|████████  | 404/500 [1:53:11<15:56,  9.97s/it]FAMLSTM 0:  81%|████████  | 405/500 [1:53:22<15:50, 10.00s/it]FAMLSTM 0:  81%|████████  | 405/500 [1:53:22<15:50, 10.00s/it]FAMLSTM 0:  81%|████████  | 406/500 [1:53:31<15:37,  9.97s/it]FAMLSTM 0:  81%|████████  | 406/500 [1:53:31<15:37,  9.97s/it]FAMLSTM 0:  81%|████████▏ | 407/500 [1:53:42<15:39, 10.10s/it]FAMLSTM 0:  81%|████████▏ | 407/500 [1:53:44<15:39, 10.10s/it]FAMLSTM 0:  82%|████████▏ | 408/500 [1:53:55<16:40, 10.88s/it]FAMLSTM 0:  82%|████████▏ | 408/500 [1:53:55<16:40, 10.88s/it]FAMLSTM 0:  82%|████████▏ | 409/500 [1:54:04<16:02, 10.57s/it]FAMLSTM 0:  82%|████████▏ | 409/500 [1:54:04<16:02, 10.57s/it]FAMLSTM 0:  82%|████████▏ | 410/500 [1:54:16<16:26, 10.96s/it]FAMLSTM 0:  82%|████████▏ | 410/500 [1:54:16<16:26, 10.96s/it]FAMLSTM 0:  82%|████████▏ | 411/500 [1:54:27<16:02, 10.82s/it]FAMLSTM 0:  82%|████████▏ | 411/500 [1:54:27<16:02, 10.82s/it]FAMLSTM 0:  82%|████████▏ | 412/500 [1:54:36<15:15, 10.40s/it]FAMLSTM 0:  82%|████████▏ | 412/500 [1:54:36<15:15, 10.40s/it]FAMLSTM 0:  83%|████████▎ | 413/500 [1:54:46<14:39, 10.11s/it]FAMLSTM 0:  83%|████████▎ | 413/500 [1:54:46<14:39, 10.11s/it]FAMLSTM 0:  83%|████████▎ | 414/500 [1:54:55<14:05,  9.83s/it]FAMLSTM 0:  83%|████████▎ | 414/500 [1:54:55<14:05,  9.83s/it]FAMLSTM 0:  83%|████████▎ | 415/500 [1:55:08<15:18, 10.80s/it]FAMLSTM 0:  83%|████████▎ | 415/500 [1:55:08<15:18, 10.80s/it]FAMLSTM 0:  83%|████████▎ | 416/500 [1:55:18<14:59, 10.71s/it]FAMLSTM 0:  83%|████████▎ | 416/500 [1:55:18<14:59, 10.71s/it]FAMLSTM 0:  83%|████████▎ | 417/500 [1:55:28<14:22, 10.39s/it]FAMLSTM 0:  83%|████████▎ | 417/500 [1:55:28<14:22, 10.39s/it]FAMLSTM 0:  84%|████████▎ | 418/500 [1:55:45<16:55, 12.39s/it]FAMLSTM 0:  84%|████████▎ | 418/500 [1:55:45<16:55, 12.39s/it]FAMLSTM 0:  84%|████████▍ | 419/500 [1:56:04<19:31, 14.46s/it]FAMLSTM 0:  84%|████████▍ | 419/500 [1:56:04<19:31, 14.46s/it] tensor(0.1208, device='cuda:1')
+after_mse_valid_loss tensor(0.1199, device='cuda:1')
+after_mse_valid_loss tensor(0.1072, device='cuda:1')
+after_mse_valid_loss tensor(0.1145, device='cuda:1')
+after_mse_valid_loss tensor(0.1169, device='cuda:1')
+after_mse_valid_loss tensor(0.1151, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10886995196342468
+it is wait 2
+Epoch 382, Losses: Task 1: 0.0560 | Task 2: 0.0644 | Task 3: 0.0846 | Task 4: 0.0885 | Time: -10.36 seconds
+Epoch 383, Losses: Task 1: 0.0733 | Task 2: 0.0724 | Task 3: 0.1092 | Task 4: 0.0967 | Time: -10.66 seconds
+Epoch 384, Losses: Task 1: 0.0578 | Task 2: 0.0729 | Task 3: 0.1275 | Task 4: 0.0942 | Time: -15.17 seconds
+Epoch 385, Losses: Task 1: 0.0596 | Task 2: 0.1068 | Task 3: 0.2412 | Task 4: 0.0830 | Time: -14.54 seconds
+Epoch 386, Losses: Task 1: 0.0707 | Task 2: 0.1593 | Task 3: 0.1556 | Task 4: 0.1007 | Time: -9.81 seconds
+Epoch 387, Losses: Task 1: 0.1160 | Task 2: 0.1096 | Task 3: 0.1787 | Task 4: 0.1096 | Time: -11.08 seconds
+Epoch 388, Losses: Task 1: 0.0658 | Task 2: 0.1093 | Task 3: 0.1033 | Task 4: 0.0934 | Time: -13.43 seconds
+Epoch 389, Losses: Task 1: 0.0840 | Task 2: 0.0781 | Task 3: 0.1341 | Task 4: 0.1010 | Time: -9.91 seconds
+Epoch 390, Losses: Task 1: 0.0695 | Task 2: 0.0661 | Task 3: 0.1074 | Task 4: 0.1011 | Time: -11.37 seconds
+Epoch 391, Losses: Task 1: 0.0880 | Task 2: 0.1375 | Task 3: 0.1677 | Task 4: 0.1086 | Time: -10.32 seconds
+after_mse_valid_loss tensor(0.1071, device='cuda:1')
+after_mse_valid_loss tensor(0.1179, device='cuda:1')
+after_mse_valid_loss tensor(0.1160, device='cuda:1')
+after_mse_valid_loss tensor(0.1189, device='cuda:1')
+after_mse_valid_loss tensor(0.1200, device='cuda:1')
+after_mse_valid_loss tensor(0.1197, device='cuda:1')
+after_mse_valid_loss tensor(0.1084, device='cuda:1')
+after_mse_valid_loss tensor(0.1170, device='cuda:1')
+after_mse_valid_loss tensor(0.1167, device='cuda:1')
+after_mse_valid_loss tensor(0.1228, device='cuda:1')
+after_mse_valid_loss tensor(0.1167, device='cuda:1')
+after_mse_valid_loss tensor(0.1107, device='cuda:1')
+after_mse_valid_loss tensor(0.1141, device='cuda:1')
+after_mse_valid_loss tensor(0.1197, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.1083819568157196
+it is wait 3
+Epoch 392, Losses: Task 1: 0.1029 | Task 2: 0.0889 | Task 3: 0.1495 | Task 4: 0.0902 | Time: -9.34 seconds
+Epoch 393, Losses: Task 1: 0.0747 | Task 2: 0.0899 | Task 3: 0.1927 | Task 4: 0.1028 | Time: -9.34 seconds
+Epoch 394, Losses: Task 1: 0.0692 | Task 2: 0.1080 | Task 3: 0.1656 | Task 4: 0.0753 | Time: -9.98 seconds
+Epoch 395, Losses: Task 1: 0.1010 | Task 2: 0.1636 | Task 3: 0.1502 | Task 4: 0.1104 | Time: -9.94 seconds
+Epoch 396, Losses: Task 1: 0.0711 | Task 2: 0.1102 | Task 3: 0.1437 | Task 4: 0.1093 | Time: -9.74 seconds
+Epoch 397, Losses: Task 1: 0.0876 | Task 2: 0.0781 | Task 3: 0.0965 | Task 4: 0.0890 | Time: -10.66 seconds
+Epoch 398, Losses: Task 1: 0.0812 | Task 2: 0.0700 | Task 3: 0.1264 | Task 4: 0.0890 | Time: -12.68 seconds
+Epoch 399, Losses: Task 1: 0.0815 | Task 2: 0.0969 | Task 3: 0.1559 | Task 4: 0.1051 | Time: -10.26 seconds
+Epoch 400, Losses: Task 1: 0.0756 | Task 2: 0.0673 | Task 3: 0.1239 | Task 4: 0.1131 | Time: -10.48 seconds
+Epoch 401, Losses: Task 1: 0.0966 | Task 2: 0.0802 | Task 3: 0.0923 | Task 4: 0.1305 | Time: -10.36 seconds
+after_mse_valid_loss tensor(0.1179, device='cuda:1')
+after_mse_valid_loss tensor(0.1225, device='cuda:1')
+after_mse_valid_loss tensor(0.1156, device='cuda:1')
+after_mse_valid_loss tensor(0.1220, device='cuda:1')
+after_mse_valid_loss tensor(0.1237, device='cuda:1')
+after_mse_valid_loss tensor(0.1176, device='cuda:1')
+after_mse_valid_loss tensor(0.1192, device='cuda:1')
+after_mse_valid_loss tensor(0.1185, device='cuda:1')
+after_mse_valid_loss tensor(0.1196, device='cuda:1')
+after_mse_valid_loss tensor(0.1237, device='cuda:1')
+after_mse_valid_loss tensor(0.1165, device='cuda:1')
+after_mse_valid_loss tensor(0.1147, device='cuda:1')
+after_mse_valid_loss tensor(0.1106, device='cuda:1')
+after_mse_valid_loss tensor(0.1161, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.11053791691859563
+it is wait 4
+Epoch 402, Losses: Task 1: 0.0582 | Task 2: 0.0873 | Task 3: 0.0902 | Task 4: 0.1046 | Time: -9.88 seconds
+Epoch 403, Losses: Task 1: 0.0663 | Task 2: 0.0709 | Task 3: 0.1242 | Task 4: 0.0912 | Time: -10.07 seconds
+Epoch 404, Losses: Task 1: 0.0845 | Task 2: 0.1064 | Task 3: 0.1022 | Task 4: 0.1016 | Time: -9.25 seconds
+Epoch 405, Losses: Task 1: 0.0934 | Task 2: 0.1271 | Task 3: 0.1552 | Task 4: 0.0798 | Time: -9.16 seconds
+Epoch 406, Losses: Task 1: 0.0752 | Task 2: 0.0814 | Task 3: 0.1217 | Task 4: 0.0783 | Time: -10.08 seconds
+Epoch 407, Losses: Task 1: 0.0801 | Task 2: 0.0717 | Task 3: 0.1178 | Task 4: 0.1017 | Time: -9.91 seconds
+Epoch 408, Losses: Task 1: 0.0756 | Task 2: 0.0808 | Task 3: 0.1807 | Task 4: 0.0911 | Time: -10.41 seconds
+Epoch 409, Losses: Task 1: 0.0677 | Task 2: 0.1717 | Task 3: 0.1532 | Task 4: 0.0829 | Time: -10.06 seconds
+Epoch 410, Losses: Task 1: 0.0636 | Task 2: 0.0628 | Task 3: 0.1114 | Task 4: 0.1297 | Time: -9.86 seconds
+Epoch 411, Losses: Task 1: 0.0778 | Task 2: 0.1010 | Task 3: 0.1333 | Task 4: 0.0660 | Time: -10.04 seconds
+after_mse_valid_loss tensor(0.1124, device='cuda:1')
+after_mse_valid_loss tensor(0.1156, device='cuda:1')
+after_mse_valid_loss tensor(0.1070, device='cuda:1')
+after_mse_valid_loss tensor(0.1131, device='cuda:1')
+after_mse_valid_loss tensor(0.1220, device='cuda:1')
+after_mse_valid_loss tensor(0.1144, device='cuda:1')
+after_mse_valid_loss tensor(0.1159, device='cuda:1')
+after_mse_valid_loss tensor(0.1202, device='cuda:1')
+after_mse_valid_loss tensor(0.1263, device='cuda:1')
+after_mse_valid_loss tensor(0.1180, device='cuda:1')
+after_mse_valid_loss tensor(0.1166, device='cuda:1')
+after_mse_valid_loss tensor(0.1103, device='cuda:1')
+after_mse_valid_loss tensor(0.1204, device='cuda:1')
+after_mse_valid_loss tensor(0.1187, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10873159865538279
+it is wait 5
+Epoch 412, Losses: Task 1: 0.0768 | Task 2: 0.0842 | Task 3: 0.1020 | Task 4: 0.0880 | Time: -10.50 seconds
+Epoch 413, Losses: Task 1: 0.0729 | Task 2: 0.0949 | Task 3: 0.1134 | Task 4: 0.0769 | Time: -9.43 seconds
+Epoch 414, Losses: Task 1: 0.0682 | Task 2: 0.0807 | Task 3: 0.1050 | Task 4: 0.0995 | Time: -9.44 seconds
+Epoch 415, Losses: Task 1: 0.0927 | Task 2: 0.0965 | Task 3: 0.1416 | Task 4: 0.0854 | Time: -9.18 seconds
+Epoch 416, Losses: Task 1: 0.0924 | Task 2: 0.0919 | Task 3: 0.1446 | Task 4: 0.0992 | Time: -13.05 seconds
+Epoch 417, Losses: Task 1: 0.0694 | Task 2: 0.0895 | Task 3: 0.1695 | Task 4: 0.1160 | Time: -10.50 seconds
+Epoch 418, Losses: Task 1: 0.0898 | Task 2: 0.1162 | Task 3: 0.1619 | Task 4: 0.1047 | Time: -9.64 seconds
+Epoch 419, Losses: Task 1: 0.0961 | Task 2: 0.1000 | Task 3: 0.1239 | Task 4: 0.1236 | Time: -17.06 seconds
+Epoch 420, Losses: Task 1: 0.0766 | Task 2: 0.1145 | Task 3: 0.1758 | Task 4: 0.1005 | Time: -19.29 seconds
+Epoch 421, Losses: Task 1: 0.0692 | Task 2: 0.0831 | Task 3: 0.1413 | Task 4: 0.0946 | Time: -18.61 seconds
+after_mse_valid_loss tensor(0.1126, device='cuda:1')
+after_mse_valid_loss tensor(0.1180, device='cuda:1')
+after_mse_valid_loss tensor(0.1138, device='cuda:1')
+after_mse_valid_loss tensor(0.1206, device='cuda:1')
+after_mse_valid_loss tensor(0.1175, device='cuda:1')
+after_mse_valid_loss tensor(0.1143, device='cuda:1')
+after_mse_valid_loss tensor(0.1195, device='cuda:1')
+after_mse_valid_loss tensor(0.1228, device='cuda:1')
+after_mse_valid_loss tensor(0.1151, device='cuda:1')
+after_mse_valid_loss tensor(0.1219, device='cuda:1')
+after_mse_valid_loss tensor(0.1203, device='cuda:1')
+after_mse_valid_loss tensor(0.1195, device='cuda:1')
+after_mse_valid_loss tensor(0.1144, device='cuda:1')
+after_mse_valid_loss tensor(0.1148, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10968657582998276FAMLSTM 0:  84%|████████▍ | 420/500 [1:56:25<21:45, 16.32s/it]FAMLSTM 0:  84%|████████▍ | 420/500 [1:56:25<21:45, 16.32s/it]FAMLSTM 0:  84%|████████▍ | 421/500 [1:56:41<21:15, 16.15s/it]FAMLSTM 0:  84%|████████▍ | 421/500 [1:56:41<21:15, 16.15s/it]FAMLSTM 0:  84%|████████▍ | 422/500 [1:57:07<24:46, 19.06s/it]FAMLSTM 0:  84%|████████▍ | 422/500 [1:57:07<24:46, 19.06s/it]FAMLSTM 0:  85%|████████▍ | 423/500 [1:57:22<23:12, 18.08s/it]FAMLSTM 0:  85%|████████▍ | 423/500 [1:57:22<23:12, 18.08s/it]FAMLSTM 0:  85%|████████▍ | 424/500 [1:57:37<21:33, 17.02s/it]FAMLSTM 0:  85%|████████▍ | 424/500 [1:57:37<21:33, 17.02s/it]FAMLSTM 0:  85%|████████▌ | 425/500 [1:57:48<19:09, 15.32s/it]FAMLSTM 0:  85%|████████▌ | 425/500 [1:57:48<19:09, 15.32s/it]FAMLSTM 0:  85%|████████▌ | 426/500 [1:58:06<19:36, 15.90s/it]FAMLSTM 0:  85%|████████▌ | 426/500 [1:58:06<19:36, 15.90s/it]FAMLSTM 0:  85%|████████▌ | 427/500 [1:58:18<18:14, 14.99s/it]FAMLSTM 0:  85%|████████▌ | 427/500 [1:58:18<18:14, 14.99s/it]FAMLSTM 0:  86%|████████▌ | 428/500 [1:58:32<17:29, 14.58s/it]FAMLSTM 0:  86%|████████▌ | 428/500 [1:58:32<17:29, 14.58s/it]FAMLSTM 0:  86%|████████▌ | 429/500 [1:58:44<16:28, 13.92s/it]FAMLSTM 0:  86%|████████▌ | 429/500 [1:58:44<16:28, 13.92s/it]FAMLSTM 0:  86%|████████▌ | 430/500 [1:58:57<15:38, 13.40s/it]FAMLSTM 0:  86%|████████▌ | 430/500 [1:58:57<15:38, 13.40s/it]FAMLSTM 0:  86%|████████▌ | 431/500 [1:59:10<15:30, 13.49s/it]FAMLSTM 0:  86%|████████▌ | 431/500 [1:59:10<15:30, 13.49s/it]FAMLSTM 0:  86%|████████▋ | 432/500 [1:59:23<14:59, 13.23s/it]FAMLSTM 0:  86%|████████▋ | 432/500 [1:59:23<14:59, 13.23s/it]FAMLSTM 0:  87%|████████▋ | 433/500 [1:59:37<14:54, 13.35s/it]FAMLSTM 0:  87%|████████▋ | 433/500 [1:59:37<14:54, 13.35s/it]FAMLSTM 0:  87%|████████▋ | 434/500 [1:59:51<14:59, 13.62s/it]FAMLSTM 0:  87%|████████▋ | 434/500 [1:59:51<14:59, 13.62s/it]FAMLSTM 0:  87%|████████▋ | 435/500 [2:00:03<14:23, 13.28s/it]FAMLSTM 0:  87%|████████▋ | 435/500 [2:00:03<14:23, 13.28s/it]FAMLSTM 0:  87%|████████▋ | 436/500 [2:00:16<14:05, 13.21s/it]FAMLSTM 0:  87%|████████▋ | 436/500 [2:00:16<14:05, 13.21s/it]FAMLSTM 0:  87%|████████▋ | 437/500 [2:00:28<13:24, 12.78s/it]FAMLSTM 0:  87%|████████▋ | 437/500 [2:00:28<13:24, 12.78s/it]FAMLSTM 0:  88%|████████▊ | 438/500 [2:00:41<13:19, 12.89s/it]FAMLSTM 0:  88%|████████▊ | 438/500 [2:00:41<13:19, 12.89s/it]FAMLSTM 0:  88%|████████▊ | 439/500 [2:00:58<14:17, 14.05s/it]FAMLSTM 0:  88%|████████▊ | 439/500 [2:00:58<14:17, 14.05s/it]FAMLSTM 0:  88%|████████▊ | 440/500 [2:01:11<13:43, 13.72s/it]FAMLSTM 0:  88%|████████▊ | 440/500 [2:01:11<13:43, 13.72s/it]FAMLSTM 0:  88%|████████▊ | 441/500 [2:01:22<12:46, 12.99s/it]FAMLSTM 0:  88%|████████▊ | 441/500 [2:01:22<12:46, 12.99s/it]FAMLSTM 0:  88%|████████▊ | 442/500 [2:01:34<12:04, 12.49s/it]FAMLSTM 0:  88%|████████▊ | 442/500 [2:01:34<12:04, 12.49s/it]FAMLSTM 0:  89%|████████▊ | 443/500 [2:01:45<11:26, 12.04s/it]FAMLSTM 0:  89%|████████▊ | 443/500 [2:01:45<11:26, 12.04s/it]FAMLSTM 0:  89%|████████▉ | 444/500 [2:01:55<10:50, 11.61s/it]FAMLSTM 0:  89%|████████▉ | 444/500 [2:01:55<10:50, 11.61s/it]FAMLSTM 0:  89%|████████▉ | 445/500 [2:02:08<10:56, 11.93s/it]FAMLSTM 0:  89%|████████▉ | 445/500 [2:02:08<10:56, 11.93s/it]FAMLSTM 0:  89%|████████▉ | 446/500 [2:02:25<12:07, 13.47s/it]FAMLSTM 0:  89%|████████▉ | 446/500 [2:02:25<12:07, 13.47s/it]FAMLSTM 0:  89%|████████▉ | 447/500 [2:02:45<13:33, 15.34s/it]FAMLSTM 0:  89%|████████▉ | 447/500 [2:02:45<13:33, 15.34s/it]FAMLSTM 0:  90%|████████▉ | 448/500 [2:03:06<14:57, 17.26s/it]FAMLSTM 0:  90%|████████▉ | 448/500 [2:03:06<14:57, 17.26s/it]FAMLSTM 0:  90%|████████▉ | 449/500 [2:04:00<23:53, 28.11s/it]FAMLSTM 0:  90%|████████▉ | 449/500 [2:04:00<23:53, 28.11s/it]FAMLSTM 0:  90%|█████████ | 450/500 [2:09:35<1:40:11, 120.23s/it]FAMLSTM 0:  90%|█████████ | 450/500 [2:09:35<1:40:11, 120.23s/it]FAMLSTM 0:  90%|█████████ | 451/500 [2:13:37<2:08:00, 156.74s/it]FAMLSTM 0:  90%|█████████ | 451/500 [2:13:37<2:08:00, 156.74s/it]FAMLSTM 0:  90%|█████████ | 452/500 [2:14:56<1:46:42, 133.38s/it]FAMLSTM 0:  90%|█████████ | 452/500 [2:14:56<1:46:42, 133.38s/it]FAMLSTM 0:  91%|█████████ | 453/500 [2:16:08<1:30:12, 115.17s/it]FAMLSTM 0:  91%|█████████ | 453/500 [2:16:08<1:30:12, 115.17s/it]FAMLSTM 0:  91%|█████████ | 454/500 [2:16:51<1:11:39, 93.46s/it] FAMLSTM 0:  91%|█████████ | 454/500 [2:16:51<1:11:39, 93.46s/it]FAMLSTM 0:  91%|█████████ | 455/500 [2:17:17<54:51, 73.15s/it]  FAMLSTM 0:  91%|█████████ | 455/500 [2:17:17<54:51, 73.15s/it]FAMLSTM 0:  91%|█████████ | 456/500 [2:17:38<42:13, 57.58s/it]FAMLSTM 0:  91%|█████████ | 456/500 [2:17:38<42:13, 57.58s/it]FAMLSTM 0:  91%|█████████▏| 457/500 [2:17:59<33:26, 46.66s/it]FAMLSTM 0:  91%|█████████▏| 457/500 [2:17:59<33:26, 46.66s/it]FAMLSTM 0:  92%|█████████▏| 458/500 [2:18:18<26:50, 38.36s/it]FAMLSTM 0:  92%|█████████▏| 458/500 [2:18:18<26:50, 38.36s/it]FAMLSTM 0:  92%|█████████▏| 459/500 [2:18:36<21:57, 32.13s/it]FAMLSTM 0:  92%|█████████▏| 459/500 [2:18:36<21:57, 32.13s/it]FAMLSTM 0:  92%|█████████▏| 460/500 [2:19:03<20:23, 30.59s/it]FAMLSTM 0:  92%|█████████▏| 460/500 [2:19:03<20:23, 30.59s/it]FAMLSTM 0:  92%|█████████▏| 461/500 [2:19:19<17:05, 26.31s/it]FAMLSTM 0:  92%|█████████▏| 461/500 [2:19:19<17:05, 26.31s/it]FAMLSTM 0:  92%|█████████▏| 462/500 [2:19:35<14:35, 23.05s/it]FAMLSTM 0:  92%|█████████▏| 462/500 [2:19:35<14:35, 23.05s/it]FAMLSTM 0:  93%|█████████▎| 463/500 [2:19:50<12:43, 20.65s/it]FAMLSTM 0:  93%|█████████▎| 463/500 [2:19:50<12:43, 20.65s/it]
+it is wait 6
+Epoch 422, Losses: Task 1: 0.0779 | Task 2: 0.1253 | Task 3: 0.2098 | Task 4: 0.1341 | Time: -15.73 seconds
+Epoch 423, Losses: Task 1: 0.0606 | Task 2: 0.0800 | Task 3: 0.1319 | Task 4: 0.0831 | Time: -25.86 seconds
+Epoch 424, Losses: Task 1: 0.0844 | Task 2: 0.1098 | Task 3: 0.1791 | Task 4: 0.1007 | Time: -15.79 seconds
+Epoch 425, Losses: Task 1: 0.1008 | Task 2: 0.0971 | Task 3: 0.1441 | Task 4: 0.0823 | Time: -14.55 seconds
+Epoch 426, Losses: Task 1: 0.0664 | Task 2: 0.0888 | Task 3: 0.1356 | Task 4: 0.1133 | Time: -11.37 seconds
+Epoch 427, Losses: Task 1: 0.0637 | Task 2: 0.1103 | Task 3: 0.1119 | Task 4: 0.1081 | Time: -17.25 seconds
+Epoch 428, Losses: Task 1: 0.0975 | Task 2: 0.0884 | Task 3: 0.1712 | Task 4: 0.0992 | Time: -12.87 seconds
+Epoch 429, Losses: Task 1: 0.0773 | Task 2: 0.0764 | Task 3: 0.1413 | Task 4: 0.1439 | Time: -13.62 seconds
+Epoch 430, Losses: Task 1: 0.0661 | Task 2: 0.0563 | Task 3: 0.1656 | Task 4: 0.0775 | Time: -12.37 seconds
+Epoch 431, Losses: Task 1: 0.0931 | Task 2: 0.0977 | Task 3: 0.1056 | Task 4: 0.0869 | Time: -10.52 seconds
+after_mse_valid_loss tensor(0.1177, device='cuda:1')
+after_mse_valid_loss tensor(0.1177, device='cuda:1')
+after_mse_valid_loss tensor(0.1129, device='cuda:1')
+after_mse_valid_loss tensor(0.1163, device='cuda:1')
+after_mse_valid_loss tensor(0.1094, device='cuda:1')
+after_mse_valid_loss tensor(0.1081, device='cuda:1')
+after_mse_valid_loss tensor(0.1191, device='cuda:1')
+after_mse_valid_loss tensor(0.1121, device='cuda:1')
+after_mse_valid_loss tensor(0.1143, device='cuda:1')
+after_mse_valid_loss tensor(0.1178, device='cuda:1')
+after_mse_valid_loss tensor(0.1134, device='cuda:1')
+after_mse_valid_loss tensor(0.1063, device='cuda:1')
+after_mse_valid_loss tensor(0.1146, device='cuda:1')
+after_mse_valid_loss tensor(0.1124, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10614208827416102
+[1;31mSave Epoch 430 Model[0m
+Epoch 432, Losses: Task 1: 0.0868 | Task 2: 0.1115 | Task 3: 0.1427 | Task 4: 0.1109 | Time: -13.69 seconds
+Epoch 433, Losses: Task 1: 0.0791 | Task 2: 0.0987 | Task 3: 0.1616 | Task 4: 0.1164 | Time: -12.62 seconds
+Epoch 434, Losses: Task 1: 0.1758 | Task 2: 0.1210 | Task 3: 0.1454 | Task 4: 0.1092 | Time: -13.64 seconds
+Epoch 435, Losses: Task 1: 0.0586 | Task 2: 0.0819 | Task 3: 0.1104 | Task 4: 0.0972 | Time: -14.25 seconds
+Epoch 436, Losses: Task 1: 0.0565 | Task 2: 0.0768 | Task 3: 0.1440 | Task 4: 0.0976 | Time: -12.50 seconds
+Epoch 437, Losses: Task 1: 0.0994 | Task 2: 0.1256 | Task 3: 0.1245 | Task 4: 0.0969 | Time: -13.05 seconds
+Epoch 438, Losses: Task 1: 0.0817 | Task 2: 0.1056 | Task 3: 0.1309 | Task 4: 0.1267 | Time: -11.76 seconds
+Epoch 439, Losses: Task 1: 0.0958 | Task 2: 0.1760 | Task 3: 0.1386 | Task 4: 0.0860 | Time: -13.15 seconds
+Epoch 440, Losses: Task 1: 0.0652 | Task 2: 0.0821 | Task 3: 0.1165 | Task 4: 0.0810 | Time: -16.75 seconds
+Epoch 441, Losses: Task 1: 0.0593 | Task 2: 0.0894 | Task 3: 0.1172 | Task 4: 0.1062 | Time: -11.14 seconds
+after_mse_valid_loss tensor(0.1147, device='cuda:1')
+after_mse_valid_loss tensor(0.1084, device='cuda:1')
+after_mse_valid_loss tensor(0.1109, device='cuda:1')
+after_mse_valid_loss tensor(0.1100, device='cuda:1')
+after_mse_valid_loss tensor(0.1157, device='cuda:1')
+after_mse_valid_loss tensor(0.1182, device='cuda:1')
+after_mse_valid_loss tensor(0.1158, device='cuda:1')
+after_mse_valid_loss tensor(0.1094, device='cuda:1')
+after_mse_valid_loss tensor(0.1155, device='cuda:1')
+after_mse_valid_loss tensor(0.1221, device='cuda:1')
+after_mse_valid_loss tensor(0.1237, device='cuda:1')
+after_mse_valid_loss tensor(0.1159, device='cuda:1')
+after_mse_valid_loss tensor(0.1165, device='cuda:1')
+after_mse_valid_loss tensor(0.1222, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.1079295481244723
+it is wait 1
+Epoch 442, Losses: Task 1: 0.0675 | Task 2: 0.1081 | Task 3: 0.1381 | Task 4: 0.0954 | Time: -11.29 seconds
+Epoch 443, Losses: Task 1: 0.0655 | Task 2: 0.0681 | Task 3: 0.0929 | Task 4: 0.0879 | Time: -11.33 seconds
+Epoch 444, Losses: Task 1: 0.0750 | Task 2: 0.1211 | Task 3: 0.1296 | Task 4: 0.1209 | Time: -10.97 seconds
+Epoch 445, Losses: Task 1: 0.0736 | Task 2: 0.0832 | Task 3: 0.1351 | Task 4: 0.1376 | Time: -10.62 seconds
+Epoch 446, Losses: Task 1: 0.0903 | Task 2: 0.1228 | Task 3: 0.1517 | Task 4: 0.1102 | Time: -12.68 seconds
+Epoch 447, Losses: Task 1: 0.0777 | Task 2: 0.0885 | Task 3: 0.1786 | Task 4: 0.0846 | Time: -17.07 seconds
+Epoch 448, Losses: Task 1: 0.0766 | Task 2: 0.1042 | Task 3: 0.1507 | Task 4: 0.0943 | Time: -19.71 seconds
+Epoch 449, Losses: Task 1: 0.0643 | Task 2: 0.0915 | Task 3: 0.1408 | Task 4: 0.0910 | Time: -21.75 seconds
+Epoch 450, Losses: Task 1: 0.0780 | Task 2: 0.0959 | Task 3: 0.1214 | Task 4: 0.1043 | Time: -53.40 seconds
+Epoch 451, Losses: Task 1: 0.0755 | Task 2: 0.1606 | Task 3: 0.1488 | Task 4: 0.1120 | Time: -311.44 seconds
+after_mse_valid_loss tensor(0.1202, device='cuda:1')
+after_mse_valid_loss tensor(0.1114, device='cuda:1')
+after_mse_valid_loss tensor(0.1129, device='cuda:1')
+after_mse_valid_loss tensor(0.1096, device='cuda:1')
+after_mse_valid_loss tensor(0.1070, device='cuda:1')
+after_mse_valid_loss tensor(0.1084, device='cuda:1')
+after_mse_valid_loss tensor(0.1145, device='cuda:1')
+after_mse_valid_loss tensor(0.1099, device='cuda:1')
+after_mse_valid_loss tensor(0.1142, device='cuda:1')
+after_mse_valid_loss tensor(0.1249, device='cuda:1')
+after_mse_valid_loss tensor(0.1138, device='cuda:1')
+after_mse_valid_loss tensor(0.1052, device='cuda:1')
+after_mse_valid_loss tensor(0.1155, device='cuda:1')
+after_mse_valid_loss tensor(0.1047, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.1048280547062556
+[1;31mSave Epoch 450 Model[0m
+Epoch 452, Losses: Task 1: 0.0806 | Task 2: 0.1109 | Task 3: 0.1482 | Task 4: 0.1146 | Time: -241.89 seconds
+Epoch 453, Losses: Task 1: 0.0806 | Task 2: 0.0989 | Task 3: 0.1585 | Task 4: 0.1122 | Time: -78.88 seconds
+Epoch 454, Losses: Task 1: 0.0638 | Task 2: 0.0847 | Task 3: 0.1526 | Task 4: 0.1247 | Time: -72.67 seconds
+Epoch 455, Losses: Task 1: 0.0651 | Task 2: 0.0616 | Task 3: 0.1036 | Task 4: 0.0755 | Time: -42.80 seconds
+Epoch 456, Losses: Task 1: 0.0609 | Task 2: 0.1465 | Task 3: 0.1538 | Task 4: 0.0967 | Time: -25.78 seconds
+Epoch 457, Losses: Task 1: 0.0820 | Task 2: 0.1891 | Task 3: 0.1641 | Task 4: 0.1092 | Time: -21.25 seconds
+Epoch 458, Losses: Task 1: 0.0615 | Task 2: 0.1352 | Task 3: 0.1412 | Task 4: 0.1120 | Time: -21.19 seconds
+Epoch 459, Losses: Task 1: 0.0883 | Task 2: 0.1048 | Task 3: 0.1491 | Task 4: 0.1345 | Time: -18.97 seconds
+Epoch 460, Losses: Task 1: 0.0702 | Task 2: 0.0710 | Task 3: 0.1271 | Task 4: 0.1222 | Time: -17.59 seconds
+Epoch 461, Losses: Task 1: 0.0876 | Task 2: 0.1224 | Task 3: 0.1405 | Task 4: 0.0950 | Time: -16.56 seconds
+after_mse_valid_loss tensor(0.1155, device='cuda:1')
+after_mse_valid_loss tensor(0.1081, device='cuda:1')
+after_mse_valid_loss tensor(0.1198, device='cuda:1')
+after_mse_valid_loss tensor(0.1113, device='cuda:1')
+after_mse_valid_loss tensor(0.1160, device='cuda:1')
+after_mse_valid_loss tensor(0.1120, device='cuda:1')
+after_mse_valid_loss tensor(0.1215, device='cuda:1')
+after_mse_valid_loss tensor(0.1179, device='cuda:1')
+after_mse_valid_loss tensor(0.1198, device='cuda:1')
+after_mse_valid_loss tensor(0.1229, device='cuda:1')
+after_mse_valid_loss tensor(0.1246, device='cuda:1')
+after_mse_valid_loss tensor(0.1161, device='cuda:1')
+after_mse_valid_loss tensor(0.1163, device='cuda:1')
+after_mse_valid_loss tensor(0.1118, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10890511373678843
+it is wait 1
+Epoch 462, Losses: Task 1: 0.0764 | Task 2: 0.0696 | Task 3: 0.1339 | Task 4: 0.1114 | Time: -16.31 seconds
+Epoch 463, Losses: Task 1: 0.0590 | Task 2: 0.0779 | Task 3: 0.1253 | Task 4: 0.0991 | Time: -15.45 seconds
+Epoch 464, Losses: Task 1: 0.0787 | Task 2: 0.0683 | Task 3: 0.1613 | Task 4: 0.0827 | Time: -15.04 seconds
+Epoch 465, Losses: FAMLSTM 0:  93%|█████████▎| 464/500 [2:20:05<11:21, 18.93s/it]FAMLSTM 0:  93%|█████████▎| 464/500 [2:20:05<11:21, 18.93s/it]FAMLSTM 0:  93%|█████████▎| 465/500 [2:20:20<10:24, 17.86s/it]FAMLSTM 0:  93%|█████████▎| 465/500 [2:20:20<10:24, 17.86s/it]FAMLSTM 0:  93%|█████████▎| 466/500 [2:20:36<09:45, 17.22s/it]FAMLSTM 0:  93%|█████████▎| 466/500 [2:20:36<09:45, 17.22s/it]FAMLSTM 0:  93%|█████████▎| 467/500 [2:20:51<09:05, 16.54s/it]FAMLSTM 0:  93%|█████████▎| 467/500 [2:20:51<09:05, 16.54s/it]FAMLSTM 0:  94%|█████████▎| 468/500 [2:21:06<08:39, 16.22s/it]FAMLSTM 0:  94%|█████████▎| 468/500 [2:21:06<08:39, 16.22s/it]FAMLSTM 0:  94%|█████████▍| 469/500 [2:21:21<08:11, 15.87s/it]FAMLSTM 0:  94%|█████████▍| 469/500 [2:21:21<08:11, 15.87s/it]FAMLSTM 0:  94%|█████████▍| 470/500 [2:21:42<08:42, 17.43s/it]FAMLSTM 0:  94%|█████████▍| 470/500 [2:21:42<08:42, 17.43s/it]FAMLSTM 0:  94%|█████████▍| 471/500 [2:21:58<08:11, 16.93s/it]FAMLSTM 0:  94%|█████████▍| 471/500 [2:21:58<08:11, 16.93s/it]FAMLSTM 0:  94%|█████████▍| 472/500 [2:22:14<07:42, 16.52s/it]FAMLSTM 0:  94%|█████████▍| 472/500 [2:22:14<07:42, 16.52s/it]FAMLSTM 0:  95%|█████████▍| 473/500 [2:22:30<07:23, 16.44s/it]FAMLSTM 0:  95%|█████████▍| 473/500 [2:22:30<07:23, 16.44s/it]FAMLSTM 0:  95%|█████████▍| 474/500 [2:22:46<07:07, 16.44s/it]FAMLSTM 0:  95%|█████████▍| 474/500 [2:22:46<07:07, 16.44s/it]FAMLSTM 0:  95%|█████████▌| 475/500 [2:23:03<06:52, 16.50s/it]FAMLSTM 0:  95%|█████████▌| 475/500 [2:23:03<06:52, 16.50s/it]FAMLSTM 0:  95%|█████████▌| 476/500 [2:23:18<06:27, 16.14s/it]FAMLSTM 0:  95%|█████████▌| 476/500 [2:23:18<06:27, 16.14s/it]FAMLSTM 0:  95%|█████████▌| 477/500 [2:23:34<06:08, 16.01s/it]FAMLSTM 0:  95%|█████████▌| 477/500 [2:23:34<06:08, 16.01s/it]FAMLSTM 0:  96%|█████████▌| 478/500 [2:23:49<05:48, 15.83s/it]FAMLSTM 0:  96%|█████████▌| 478/500 [2:23:49<05:48, 15.83s/it]FAMLSTM 0:  96%|█████████▌| 479/500 [2:24:05<05:28, 15.64s/it]FAMLSTM 0:  96%|█████████▌| 479/500 [2:24:05<05:28, 15.64s/it]FAMLSTM 0:  96%|█████████▌| 480/500 [2:24:24<05:32, 16.65s/it]FAMLSTM 0:  96%|█████████▌| 480/500 [2:24:24<05:32, 16.65s/it]FAMLSTM 0:  96%|█████████▌| 481/500 [2:24:39<05:09, 16.27s/it]FAMLSTM 0:  96%|█████████▌| 481/500 [2:24:39<05:09, 16.27s/it]FAMLSTM 0:  96%|█████████▋| 482/500 [2:24:54<04:45, 15.86s/it]FAMLSTM 0:  96%|█████████▋| 482/500 [2:24:54<04:45, 15.86s/it]FAMLSTM 0:  97%|█████████▋| 483/500 [2:25:09<04:23, 15.50s/it]FAMLSTM 0:  97%|█████████▋| 483/500 [2:25:09<04:23, 15.50s/it]FAMLSTM 0:  97%|█████████▋| 484/500 [2:25:24<04:06, 15.41s/it]FAMLSTM 0:  97%|█████████▋| 484/500 [2:25:24<04:06, 15.41s/it]FAMLSTM 0:  97%|█████████▋| 485/500 [2:25:39<03:49, 15.32s/it]FAMLSTM 0:  97%|█████████▋| 485/500 [2:25:39<03:49, 15.32s/it]FAMLSTM 0:  97%|█████████▋| 486/500 [2:25:54<03:33, 15.24s/it]FAMLSTM 0:  97%|█████████▋| 486/500 [2:25:54<03:33, 15.24s/it]FAMLSTM 0:  97%|█████████▋| 487/500 [2:26:08<03:14, 14.98s/it]FAMLSTM 0:  97%|█████████▋| 487/500 [2:26:08<03:14, 14.98s/it]FAMLSTM 0:  98%|█████████▊| 488/500 [2:26:23<02:58, 14.88s/it]FAMLSTM 0:  98%|█████████▊| 488/500 [2:26:23<02:58, 14.88s/it]FAMLSTM 0:  98%|█████████▊| 489/500 [2:26:38<02:43, 14.90s/it]FAMLSTM 0:  98%|█████████▊| 489/500 [2:26:38<02:43, 14.90s/it]FAMLSTM 0:  98%|█████████▊| 490/500 [2:26:55<02:34, 15.44s/it]FAMLSTM 0:  98%|█████████▊| 490/500 [2:26:55<02:34, 15.44s/it]FAMLSTM 0:  98%|█████████▊| 491/500 [2:27:10<02:20, 15.56s/it]FAMLSTM 0:  98%|█████████▊| 491/500 [2:27:10<02:20, 15.56s/it]FAMLSTM 0:  98%|█████████▊| 492/500 [2:27:25<02:01, 15.16s/it]FAMLSTM 0:  98%|█████████▊| 492/500 [2:27:25<02:01, 15.16s/it]FAMLSTM 0:  99%|█████████▊| 493/500 [2:27:39<01:44, 14.95s/it]FAMLSTM 0:  99%|█████████▊| 493/500 [2:27:39<01:44, 14.95s/it]FAMLSTM 0:  99%|█████████▉| 494/500 [2:27:54<01:28, 14.77s/it]FAMLSTM 0:  99%|█████████▉| 494/500 [2:27:54<01:28, 14.77s/it]FAMLSTM 0:  99%|█████████▉| 495/500 [2:28:08<01:13, 14.60s/it]FAMLSTM 0:  99%|█████████▉| 495/500 [2:28:08<01:13, 14.60s/it]FAMLSTM 0:  99%|█████████▉| 496/500 [2:28:18<00:53, 13.26s/it]FAMLSTM 0:  99%|█████████▉| 496/500 [2:28:18<00:53, 13.26s/it]FAMLSTM 0:  99%|█████████▉| 497/500 [2:28:28<00:36, 12.23s/it]FAMLSTM 0:  99%|█████████▉| 497/500 [2:28:28<00:36, 12.23s/it]FAMLSTM 0: 100%|█████████▉| 498/500 [2:28:38<00:23, 11.59s/it]FAMLSTM 0: 100%|█████████▉| 498/500 [2:28:38<00:23, 11.59s/it]FAMLSTM 0: 100%|█████████▉| 499/500 [2:28:48<00:11, 11.15s/it]FAMLSTM 0: 100%|█████████▉| 499/500 [2:28:48<00:11, 11.15s/it]FAMLSTM 0: 100%|██████████| 500/500 [2:29:00<00:00, 11.44s/it]FAMLSTM 0: 100%|██████████| 500/500 [2:29:00<00:00, 17.88s/it]
+/home/wangyaning/Dr2/main.py:93: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model = torch.load(out_path+cfg['modelname']+'_para.pkl')
+Task 1: 0.0904 | Task 2: 0.1255 | Task 3: 0.1888 | Task 4: 0.1056 | Time: -14.94 seconds
+Epoch 466, Losses: Task 1: 0.0773 | Task 2: 0.0954 | Task 3: 0.1288 | Task 4: 0.1034 | Time: -15.34 seconds
+Epoch 467, Losses: Task 1: 0.0568 | Task 2: 0.0695 | Task 3: 0.1130 | Task 4: 0.1061 | Time: -15.74 seconds
+Epoch 468, Losses: Task 1: 0.0838 | Task 2: 0.0588 | Task 3: 0.1315 | Task 4: 0.1033 | Time: -14.96 seconds
+Epoch 469, Losses: Task 1: 0.0958 | Task 2: 0.1027 | Task 3: 0.1034 | Task 4: 0.1008 | Time: -15.46 seconds
+Epoch 470, Losses: Task 1: 0.0737 | Task 2: 0.0830 | Task 3: 0.1523 | Task 4: 0.0920 | Time: -15.04 seconds
+Epoch 471, Losses: Task 1: 0.0783 | Task 2: 0.0826 | Task 3: 0.1071 | Task 4: 0.0851 | Time: -16.16 seconds
+after_mse_valid_loss tensor(0.1158, device='cuda:1')
+after_mse_valid_loss tensor(0.1132, device='cuda:1')
+after_mse_valid_loss tensor(0.1132, device='cuda:1')
+after_mse_valid_loss tensor(0.1118, device='cuda:1')
+after_mse_valid_loss tensor(0.1196, device='cuda:1')
+after_mse_valid_loss tensor(0.1103, device='cuda:1')
+after_mse_valid_loss tensor(0.1178, device='cuda:1')
+after_mse_valid_loss tensor(0.1202, device='cuda:1')
+after_mse_valid_loss tensor(0.1215, device='cuda:1')
+after_mse_valid_loss tensor(0.1140, device='cuda:1')
+after_mse_valid_loss tensor(0.1149, device='cuda:1')
+after_mse_valid_loss tensor(0.1088, device='cuda:1')
+after_mse_valid_loss tensor(0.1133, device='cuda:1')
+after_mse_valid_loss tensor(0.1168, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10740881661574046
+it is wait 2
+Epoch 472, Losses: Task 1: 0.0930 | Task 2: 0.0875 | Task 3: 0.1197 | Task 4: 0.1023 | Time: -15.77 seconds
+Epoch 473, Losses: Task 1: 0.0688 | Task 2: 0.0844 | Task 3: 0.1078 | Task 4: 0.1232 | Time: -15.57 seconds
+Epoch 474, Losses: Task 1: 0.0806 | Task 2: 0.0835 | Task 3: 0.1440 | Task 4: 0.1297 | Time: -16.25 seconds
+Epoch 475, Losses: Task 1: 0.0935 | Task 2: 0.0844 | Task 3: 0.1544 | Task 4: 0.0973 | Time: -16.43 seconds
+Epoch 476, Losses: Task 1: 0.0747 | Task 2: 0.1010 | Task 3: 0.1941 | Task 4: 0.0998 | Time: -16.65 seconds
+Epoch 477, Losses: Task 1: 0.0744 | Task 2: 0.0868 | Task 3: 0.1930 | Task 4: 0.1100 | Time: -15.31 seconds
+Epoch 478, Losses: Task 1: 0.0687 | Task 2: 0.1032 | Task 3: 0.1633 | Task 4: 0.0808 | Time: -15.69 seconds
+Epoch 479, Losses: Task 1: 0.0660 | Task 2: 0.0762 | Task 3: 0.0933 | Task 4: 0.1114 | Time: -15.41 seconds
+Epoch 480, Losses: Task 1: 0.1145 | Task 2: 0.1036 | Task 3: 0.1249 | Task 4: 0.1104 | Time: -15.20 seconds
+Epoch 481, Losses: Task 1: 0.0820 | Task 2: 0.1044 | Task 3: 0.1124 | Task 4: 0.1246 | Time: -15.18 seconds
+after_mse_valid_loss tensor(0.1236, device='cuda:1')
+after_mse_valid_loss tensor(0.1124, device='cuda:1')
+after_mse_valid_loss tensor(0.1148, device='cuda:1')
+after_mse_valid_loss tensor(0.1211, device='cuda:1')
+after_mse_valid_loss tensor(0.1160, device='cuda:1')
+after_mse_valid_loss tensor(0.1117, device='cuda:1')
+after_mse_valid_loss tensor(0.1082, device='cuda:1')
+after_mse_valid_loss tensor(0.1110, device='cuda:1')
+after_mse_valid_loss tensor(0.1179, device='cuda:1')
+after_mse_valid_loss tensor(0.1217, device='cuda:1')
+after_mse_valid_loss tensor(0.1148, device='cuda:1')
+after_mse_valid_loss tensor(0.1116, device='cuda:1')
+after_mse_valid_loss tensor(0.1125, device='cuda:1')
+after_mse_valid_loss tensor(0.1067, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10693694005409876
+it is wait 3
+Epoch 482, Losses: Task 1: 0.0792 | Task 2: 0.0741 | Task 3: 0.1624 | Task 4: 0.1100 | Time: -15.39 seconds
+Epoch 483, Losses: Task 1: 0.1627 | Task 2: 0.0833 | Task 3: 0.1343 | Task 4: 0.0991 | Time: -14.90 seconds
+Epoch 484, Losses: Task 1: 0.0842 | Task 2: 0.1769 | Task 3: 0.2253 | Task 4: 0.1193 | Time: -14.67 seconds
+Epoch 485, Losses: Task 1: 0.1465 | Task 2: 0.0667 | Task 3: 0.1143 | Task 4: 0.0938 | Time: -15.19 seconds
+Epoch 486, Losses: Task 1: 0.0809 | Task 2: 0.0702 | Task 3: 0.0987 | Task 4: 0.1012 | Time: -15.10 seconds
+Epoch 487, Losses: Task 1: 0.0839 | Task 2: 0.1043 | Task 3: 0.2108 | Task 4: 0.0848 | Time: -15.05 seconds
+Epoch 488, Losses: Task 1: 0.0870 | Task 2: 0.1229 | Task 3: 0.1058 | Task 4: 0.1093 | Time: -14.39 seconds
+Epoch 489, Losses: Task 1: 0.0926 | Task 2: 0.0983 | Task 3: 0.1635 | Task 4: 0.1120 | Time: -14.62 seconds
+Epoch 490, Losses: Task 1: 0.0818 | Task 2: 0.0916 | Task 3: 0.1030 | Task 4: 0.0882 | Time: -14.97 seconds
+Epoch 491, Losses: Task 1: 0.0676 | Task 2: 0.1030 | Task 3: 0.1600 | Task 4: 0.0992 | Time: -14.44 seconds
+after_mse_valid_loss tensor(0.1105, device='cuda:1')
+after_mse_valid_loss tensor(0.1155, device='cuda:1')
+after_mse_valid_loss tensor(0.1146, device='cuda:1')
+after_mse_valid_loss tensor(0.1135, device='cuda:1')
+after_mse_valid_loss tensor(0.1118, device='cuda:1')
+after_mse_valid_loss tensor(0.1136, device='cuda:1')
+after_mse_valid_loss tensor(0.1109, device='cuda:1')
+after_mse_valid_loss tensor(0.1185, device='cuda:1')
+after_mse_valid_loss tensor(0.1142, device='cuda:1')
+after_mse_valid_loss tensor(0.1218, device='cuda:1')
+after_mse_valid_loss tensor(0.1117, device='cuda:1')
+after_mse_valid_loss tensor(0.1056, device='cuda:1')
+after_mse_valid_loss tensor(0.1125, device='cuda:1')
+after_mse_valid_loss tensor(0.1105, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.1056750680009524
+it is wait 4
+Epoch 492, Losses: Task 1: 0.0698 | Task 2: 0.0862 | Task 3: 0.1516 | Task 4: 0.1208 | Time: -15.82 seconds
+Epoch 493, Losses: Task 1: 0.0810 | Task 2: 0.0897 | Task 3: 0.1119 | Task 4: 0.0862 | Time: -14.23 seconds
+Epoch 494, Losses: Task 1: 0.0851 | Task 2: 0.1026 | Task 3: 0.1527 | Task 4: 0.1126 | Time: -14.45 seconds
+Epoch 495, Losses: Task 1: 0.0584 | Task 2: 0.0837 | Task 3: 0.1632 | Task 4: 0.0941 | Time: -14.35 seconds
+Epoch 496, Losses: Task 1: 0.0603 | Task 2: 0.0861 | Task 3: 0.1018 | Task 4: 0.0909 | Time: -14.21 seconds
+Epoch 497, Losses: Task 1: 0.0635 | Task 2: 0.0938 | Task 3: 0.1317 | Task 4: 0.0911 | Time: -10.14 seconds
+Epoch 498, Losses: Task 1: 0.0445 | Task 2: 0.0470 | Task 3: 0.1027 | Task 4: 0.1163 | Time: -9.82 seconds
+Epoch 499, Losses: Task 1: 0.0925 | Task 2: 0.0994 | Task 3: 0.1231 | Task 4: 0.1064 | Time: -10.10 seconds
+Epoch 500, Losses: Task 1: 0.0830 | Task 2: 0.1137 | Task 3: 0.1203 | Task 4: 0.1032 | Time: -10.12 seconds
+Epoch 501, Losses: Task 1: 0.0846 | Task 2: 0.0858 | Task 3: 0.1805 | Task 4: 0.1027 | Time: -9.75 seconds
+after_mse_valid_loss tensor(0.1181, device='cuda:1')
+after_mse_valid_loss tensor(0.1085, device='cuda:1')
+after_mse_valid_loss tensor(0.1114, device='cuda:1')
+after_mse_valid_loss tensor(0.1110, device='cuda:1')
+after_mse_valid_loss tensor(0.1157, device='cuda:1')
+after_mse_valid_loss tensor(0.1178, device='cuda:1')
+after_mse_valid_loss tensor(0.1179, device='cuda:1')
+after_mse_valid_loss tensor(0.1252, device='cuda:1')
+after_mse_valid_loss tensor(0.1148, device='cuda:1')
+after_mse_valid_loss tensor(0.1224, device='cuda:1')
+after_mse_valid_loss tensor(0.1163, device='cuda:1')
+after_mse_valid_loss tensor(0.1088, device='cuda:1')
+after_mse_valid_loss tensor(0.1063, device='cuda:1')
+after_mse_valid_loss tensor(0.1120, device='cuda:1')
+gt_list= [0, 20, 40, 60, 80, 100, 120, 140, 160, 180, 200, 220, 240, 260, 280]
+gt_list.len= 15
+0.10708466569582621
+it is wait 5
+[ATAI LandBench work ] finish training FAMLSTM model
+3 step:-----------------------------------------------------------------------------------------------------------------
+[ATAI LandBench work ] Make predictions by FAMLSTM Model
+x_test shape : (730, 180, 360, 10)
+y_test shape : (730, 180, 360, 4)
+static shape : (180, 360, 5)
+scaler_x shape is (2, 180, 360, 10)
+scaler_y shape is (2, 180, 360, 4)
+运行成功了 FAMLSTM(
+  (lstm1): LSTM(14, 128, batch_first=True)
+  (lstm2): LSTM(128, 128, batch_first=True)
+  (attention): Attention()
+  (drop): Dropout(p=0.15, inplace=False)
+  (dense): Linear(in_features=128, out_features=1, bias=True)
+  (fc): Linear(in_features=128, out_features=128, bias=True)
+  (relu): ReLU()
+  (head_layers): ModuleList(
+    (0-3): 4 x Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+x shape is (730, 180, 360, 10)
+y_true shape is (730, 180, 360, 4)
+2025-06-16 09:02:04
+Remain 63.8 thound predictions
+2025-06-16 09:02:38
+Remain 62.8 thound predictions
+2025-06-16 09:03:12
+Remain 61.8 thound predictions
+2025-06-16 09:03:46
+Remain 60.8 thound predictions
+2025-06-16 09:04:21
+Remain 59.8 thound predictions
+2025-06-16 09:04:55
+Remain 58.8 thound predictions
+2025-06-16 09:05:29
+Remain 57.8 thound predictions
+2025-06-16 09:06:03
+Remain 56.8 thound predictions
+2025-06-16 09:06:37
+Remain 55.8 thound predictions
+2025-06-16 09:07:12
+Remain 54.8 thound predictions
+2025-06-16 09:07:46
+Remain 53.8 thound predictions
+2025-06-16 09:08:20
+Remain 52.8 thound predictions
+2025-06-16 09:08:54
+Remain 51.8 thound predictions
+2025-06-16 09:09:27
+Remain 50.8 thound predictions
+2025-06-16 09:10:02
+Remain 49.8 thound predictions
+2025-06-16 09:10:36
+Remain 48.8 thound predictions
+2025-06-16 09:11:08
+Remain 47.8 thound predictions
+2025-06-16 09:11:40
+Remain 46.8 thound predictions
+2025-06-16 09:12:14
+Remain 45.8 thound predictions
+2025-06-16 09:12:47
+Remain 44.8 thound predictions
+2025-06-16 09:13:20
+Remain 43.8 thound predictions
+2025-06-16 09:13:52
+Remain 42.8 thound predictions
+2025-06-16 09:14:25
+Remain 41.8 thound predictions
+2025-06-16 09:14:57
+Remain 40.8 thound predictions
+2025-06-16 09:15:29
+Remain 39.8 thound predictions
+2025-06-16 09:16:02
+Remain 38.8 thound predictions
+2025-06-16 09:16:34
+Remain 37.8 thound predictions
+2025-06-16 09:17:07
+Remain 36.8 thound predictions
+2025-06-16 09:17:39
+Remain 35.8 thound predictions
+2025-06-16 09:18:12
+Remain 34.8 thound predictions
+2025-06-16 09:18:44
+Remain 33.8 thound predictions
+2025-06-16 09:19:16
+Remain 32.8 thound predictions
+2025-06-16 09:19:49
+Remain 31.8 thound predictions
+2025-06-16 09:20:22
+Remain 30.8 thound predictions
+2025-06-16 09:20:55
+Remain 29.8 thound predictions
+2025-06-16 09:21:28
+Remain 28.8 thound predictions
+2025-06-16 09:22:00
+Remain 27.8 thound predictions
+2025-06-16 09:22:34
+Remain 26.8 thound predictions
+2025-06-16 09:23:06
+Remain 25.8 thound predictions
+2025-06-16 09:23:39
+Remain 24.8 thound predictions
+2025-06-16 09:24:12
+Remain 23.8 thound predictions
+2025-06-16 09:24:44
+Remain 22.8 thound predictions
+2025-06-16 09:25:17
+Remain 21.8 thound predictions
+2025-06-16 09:25:49
+Remain 20.8 thound predictions
+2025-06-16 09:26:21
+Remain 19.8 thound predictions
+2025-06-16 09:26:53
+Remain 18.8 thound predictions
+2025-06-16 09:27:25
+Remain 17.8 thound predictions
+2025-06-16 09:27:57
+Remain 16.8 thound predictions
+2025-06-16 09:28:29
+Remain 15.8 thound predictions
+2025-06-16 09:29:02
+Remain 14.8 thound predictions
+2025-06-16 09:29:34
+Remain 13.8 thound predictions
+2025-06-16 09:30:06
+Remain 12.8 thound predictions
+2025-06-16 09:30:38
+Remain 11.8 thound predictions
+2025-06-16 09:31:11
+Remain 10.8 thound predictions
+2025-06-16 09:31:43
+Remain 9.8 thound predictions
+2025-06-16 09:32:16
+Remain 8.8 thound predictions
+2025-06-16 09:32:49
+Remain 7.8 thound predictions
+2025-06-16 09:33:22
+Remain 6.8 thound predictions
+2025-06-16 09:33:55
+Remain 5.8 thound predictions
+2025-06-16 09:34:28
+Remain 4.8 thound predictions
+2025-06-16 09:35:01
+Remain 3.8 thound predictions
+2025-06-16 09:35:35
+Remain 2.8 thound predictions
+2025-06-16 09:36:08
+Remain 1.8 thound predictions
+2025-06-16 09:36:41
+Remain 0.8 thound predictions
+y_pred_ens shape is (365, 180, 360)
+scaler shape is (2, 180, 360, 4)
+[ATAI LandBench work ] Saving predictions by FAMLSTM Model and we hope to use "postprocess" and "evaluate" codes for detailed analyzing
